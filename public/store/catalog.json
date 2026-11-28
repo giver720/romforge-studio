@@ -2155,31 +2155,6 @@
       "updated_at": "2026-08-05T07:02:25Z"
     },
     {
-      "id": "universal-db:StringJan/3ds-vJoy-controller",
-      "platforms": [
-        "3ds"
-      ],
-      "name": "3DS vJoy Controller",
-      "summary": "Use your 3DS as a vJoy controller for your PC",
-      "author": "memeToasty, StringJan",
-      "version": "v1.1",
-      "license": null,
-      "icon_url": "https://avatars.githubusercontent.com/u/76664723?v=4&size=128",
-      "release_url": "https://github.com/StringJan/3ds-vJoy-controller/releases",
-      "downloads": [
-        {
-          "format": "3dsx",
-          "filename": "vJoyController.3dsx",
-          "url": "https://github.com/StringJan/3ds-vJoy-controller/releases/download/v1.1/vJoyController.3dsx",
-          "size": 192676
-        }
-      ],
-      "source": "Universal-DB",
-      "source_url": "https://db.universal-team.net/",
-      "license_url": null,
-      "updated_at": "2024-05-04T11:14:06Z"
-    },
-    {
       "id": "universal-db:cmdada/3DS-CLI",
       "platforms": [
         "3ds"
@@ -64159,7 +64134,7 @@
       "name": "Indigo",
       "summary": "A native Bluesky client for the Nintendo 3DS.",
       "author": "Ewan Croft",
-      "version": "v0.18.1",
+      "version": "v0.21.0",
       "license": "GNU General Public License v3.0",
       "icon_url": "https://raw.githubusercontent.com/ewanc26/indigo/main/assets/icon.png",
       "release_url": "https://github.com/ewanc26/indigo/releases",
@@ -64167,14 +64142,14 @@
         {
           "format": "3dsx",
           "filename": "indigo.3dsx",
-          "url": "https://github.com/ewanc26/indigo/releases/download/v0.18.1/indigo.3dsx",
-          "size": 1696404
+          "url": "https://github.com/ewanc26/indigo/releases/download/v0.21.0/indigo.3dsx",
+          "size": 1740788
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-28T00:27:29Z"
+      "updated_at": "2026-11-28T07:20:59Z"
     },
     {
       "id": "vitadbtoo-psp:2898",
@@ -103684,7 +103659,7 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.4.3",
+      "version": "v1.5.0",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
@@ -103692,14 +103667,14 @@
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.4.3/PictoRelay.cia",
-          "size": 6780352
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.0/PictoRelay.cia",
+          "size": 7231424
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-25T23:51:55Z"
+      "updated_at": "2026-11-28T08:46:45Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -110519,7 +110494,7 @@
       "updated_at": "2008-06-13"
     },
     {
-      "id": "ps5-payloads-atlas:patch-bundle-orbis.elf",
+      "id": "ps5-payloads-atlas:patch-bundle-loader-prospero.elf",
       "platforms": [
         "ps5"
       ],
@@ -110533,9 +110508,9 @@
       "downloads": [
         {
           "format": "elf",
-          "filename": "patch-bundle-orbis.elf",
-          "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-orbis.elf",
-          "sha256": "de316e305dc64d658817718912d3b9e35d922f2922a8ae1e10379711acbdea6a"
+          "filename": "patch-bundle-loader-prospero.elf",
+          "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf",
+          "sha256": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589"
         }
       ],
       "source": "PS5 Payloads Atlas",
@@ -110715,7 +110690,7 @@
           "sha256": "a8fbf87de81b3e37ab6d23e15d5190dfc54facb4b8ed5be157ed3404592b2d9d"
         }
       ],
-      "popularity": 20177,
+      "popularity": 20227,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -110742,7 +110717,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3901,
+      "popularity": 3911,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -110769,7 +110744,7 @@
           "sha256": "7f02e3dc9fcc665727f7f835cb487c60fa83eec33eb6ffb60eab08cf025b9627"
         }
       ],
-      "popularity": 18334,
+      "popularity": 18504,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -110796,7 +110771,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7769,
+      "popularity": 7795,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -110823,7 +110798,7 @@
           "sha256": "7eab6de7d8542e0ce9b00656b42932ae7dd3d682d0008625ebd082fc996f32bc"
         }
       ],
-      "popularity": 107681,
+      "popularity": 109858,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -110850,7 +110825,7 @@
           "sha256": "44af7f94709355bc5c7b9cef78e83d83583d04be6b151d5f4eec683d4163fffb"
         }
       ],
-      "popularity": 474,
+      "popularity": 484,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -111044,30 +111019,30 @@
       "updated_at": "2026-08-24T22:44:14+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:disk-space-analyzer-v1.0.0-beta7.elf",
+      "id": "ps5-payloads-atlas:disk-space-analyzer-v1.0.0-beta9.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-disk-space-analyzer",
       "summary": "Disk Space Analyzer for PS5",
       "author": "",
-      "version": "v1.0.0-beta7",
+      "version": "v1.0.0-beta9",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/igorwojda/ps5-disk-space-analyzer",
       "downloads": [
         {
           "format": "elf",
-          "filename": "disk-space-analyzer-v1.0.0-beta7.elf",
-          "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.0-beta7/disk-space-analyzer-v1.0.0-beta7.elf",
-          "sha256": "521885ec48dd331f93af62570b087974e1dafe44a01b1de9459daf3e736971b9"
+          "filename": "disk-space-analyzer-v1.0.0-beta9.elf",
+          "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.0-beta9/disk-space-analyzer-v1.0.0-beta9.elf",
+          "sha256": "bafd35b01d845d1da62b14b3c3087c129aad8b846b68e3962aced1461e625fcd"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-28T06:49:46+08:00"
+      "updated_at": "2026-11-28T20:43:35+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-dump-forge-0.6.0-ps5.elf",
@@ -111174,30 +111149,30 @@
       "updated_at": "2026-06-19T20:34:09+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:gtavi.unlockfps_v1.16.elf",
+      "id": "ps5-payloads-atlas:gtavi.unlockfps_v1.18.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-fpsunlocker-gta6",
-      "summary": "Unlock FPS on Grand Theft Auto VI for jailbroken PS5",
+      "summary": "Unlock FPS on Grand Theft Auto VI for jailbroken PS5 [.elf]",
       "author": "",
-      "version": "v1.16",
+      "version": "v1.18",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/hsgod/ps5-fpsunlocker-gta6",
       "downloads": [
         {
           "format": "elf",
-          "filename": "gtavi.unlockfps_v1.16.elf",
-          "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.16/GTAVI.UnlockFPS_v1.16.elf",
-          "sha256": "6d294fa504b0526d720d8f3a53804eca5f8f813deae01a9de5588dfe228c03b1"
+          "filename": "gtavi.unlockfps_v1.18.elf",
+          "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.18/GTAVI.UnlockFPS_v1.18.elf",
+          "sha256": "40f4d7ca51a641efaab82b9b16df72c4c1aef6e8e8e106cdbb982eb36fb5a95f"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-28T03:28:30+08:00"
+      "updated_at": "2026-11-28T23:46:00+08:00"
     },
     {
       "id": "ps5-payloads-atlas:game-compressor.elf",
@@ -111276,6 +111251,32 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2026-10-23T18:00:14+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5-kbm-bridge-v0151.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "PS5-KBM-Bridge",
+      "summary": "Mouse and keyboard support for unsupported PS5 games",
+      "author": "",
+      "version": "v0.15.1",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/coru182/ps5-kbm-bridge",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5-kbm-bridge-v0151.elf",
+          "url": "https://github.com/coru182/PS5-KBM-Bridge/releases/download/v0.15.1/ps5-kbm-bridge-v0151.elf",
+          "sha256": "0c0a3214cab44e323e5f656863822cb36e8d950ffa9d094d82e7d808d7cfa631"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-28T00:20:38+08:00"
     },
     {
       "id": "ps5-payloads-atlas:lapy_jb_daemon-v1.2.elf",
@@ -111772,30 +111773,30 @@
       "updated_at": "2026-11-15T08:18:47+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-12.6.46.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.0.2.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v12.6.46",
+      "version": "v13.0.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-12.6.46.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.46/ps5upload-12.6.46.elf",
-          "sha256": "d762e1e3c65f36ed2d1cacce129a612c4777755684560b600a1e216dd445813a"
+          "filename": "ps5upload-13.0.2.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.2/ps5upload-13.0.2.elf",
+          "sha256": "50af546cdb423c4db816e04d9cf360183fe56948ad5d7a90b208a273a11d0309"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-28T12:42:04+08:00"
+      "updated_at": "2026-11-29T03:14:38+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -162153,7 +162154,7 @@
       "name": "TJAP_3DS",
       "summary": "TJAPlayer for 3DS - Music game of the TJA file.",
       "author": "TogeToge & MarioGames",
-      "version": "v2.4.4A",
+      "version": "v2.4.4B",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/LuMariGames/TJAP_3DS/main/resource/icon.png",
       "release_url": "https://github.com/LuMariGames/TJAP_3DS/releases",
@@ -162161,20 +162162,20 @@
         {
           "format": "3dsx",
           "filename": "TJAP_3DS.3dsx",
-          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.4A/TJAP_3DS.3dsx",
-          "size": 10263608
+          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.4B/TJAP_3DS.3dsx",
+          "size": 10263960
         },
         {
           "format": "cia",
           "filename": "TJAP_3DS.cia",
-          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.4A/TJAP_3DS.cia",
+          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.4B/TJAP_3DS.cia",
           "size": 10433472
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-21T04:46:19Z"
+      "updated_at": "2026-11-27T04:01:59Z"
     },
     {
       "id": "vitadbtoo-psp:984",
