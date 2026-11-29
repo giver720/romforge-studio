@@ -299,7 +299,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2009,
+      "popularity": 2016,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/100_Boxes_Wiiu/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -2153,6 +2153,31 @@
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
       "updated_at": "2026-08-05T07:02:25Z"
+    },
+    {
+      "id": "universal-db:StringJan/3ds-vJoy-controller",
+      "platforms": [
+        "3ds"
+      ],
+      "name": "3DS vJoy Controller",
+      "summary": "Use your 3DS as a vJoy controller for your PC",
+      "author": "memeToasty, StringJan",
+      "version": "v1.1",
+      "license": null,
+      "icon_url": "https://avatars.githubusercontent.com/u/76664723?v=4&size=128",
+      "release_url": "https://github.com/StringJan/3ds-vJoy-controller/releases",
+      "downloads": [
+        {
+          "format": "3dsx",
+          "filename": "vJoyController.3dsx",
+          "url": "https://github.com/StringJan/3ds-vJoy-controller/releases/download/v1.1/vJoyController.3dsx",
+          "size": 192676
+        }
+      ],
+      "source": "Universal-DB",
+      "source_url": "https://db.universal-team.net/",
+      "license_url": null,
+      "updated_at": "2024-05-04T11:14:06Z"
     },
     {
       "id": "universal-db:cmdada/3DS-CLI",
@@ -5760,7 +5785,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1242,
+      "popularity": 1263,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/AirAttack/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -6941,7 +6966,7 @@
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · SDHC",
       "author": "cmyksoda",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "title_id": "000100014E7B61B2",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/am2r/icon.png",
@@ -6951,14 +6976,14 @@
           "format": "zip",
           "filename": "am2r.zip",
           "url": "https://hbb1.oscwii.org/api/contents/am2r/am2r.zip",
-          "size": 54209053
+          "size": 54209839
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-24T00:00:00+00:00"
+      "updated_at": "2026-11-28T00:00:00+00:00"
     },
     {
       "id": "hbas-wiiu:AM64DSPatcher",
@@ -6984,7 +7009,7 @@
           "sha256": null
         }
       ],
-      "popularity": 21314,
+      "popularity": 21410,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/AM64DSPatcher/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -9682,7 +9707,7 @@
           "sha256": null
         }
       ],
-      "popularity": 23860,
+      "popularity": 24092,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/AromaUpdater/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -11228,7 +11253,7 @@
           "sha256": "f857cb417dafaa3d374e854ecd96e193adda097e48907a184ec600b70878e11c"
         }
       ],
-      "popularity": 2381,
+      "popularity": 2742,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/aurorachatforWiiU/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -16252,7 +16277,7 @@
           "sha256": "e17df7bb5c991a1504b1987dd37c28320100633ca66430eafd20e9a83eaa9fda"
         }
       ],
-      "popularity": 1373,
+      "popularity": 1392,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/BlockamokRemix/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -16720,7 +16745,7 @@
           "sha256": null
         }
       ],
-      "popularity": 157834,
+      "popularity": 159116,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/Bloopair-Tiramisu/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -16751,7 +16776,7 @@
           "sha256": null
         }
       ],
-      "popularity": 40326,
+      "popularity": 40444,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/Bloopair/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -20667,7 +20692,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3313,
+      "popularity": 3323,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/ButtonTester/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -21112,7 +21137,7 @@
           "sha256": "ae5c3c683d028e2552d29816efd0fb2c27227b425f2ba5cfc7295b96f9fb1b30"
         }
       ],
-      "popularity": 9984,
+      "popularity": 10610,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/CafXplorer/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -21145,7 +21170,7 @@
           "sha256": "990eb285fa400d823c3ca8d3d593774e0b7ebda8b03028a1e02152462f84253f"
         }
       ],
-      "popularity": 6011,
+      "popularity": 6100,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/cafmediaplayer/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -26690,7 +26715,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7224,
+      "popularity": 7244,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/CloseHBL/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -27690,7 +27715,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1671,
+      "popularity": 1690,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/Connect4/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -28002,7 +28027,7 @@
           "sha256": null
         }
       ],
-      "popularity": 16332,
+      "popularity": 16404,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/controller-test/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -28035,7 +28060,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2268,
+      "popularity": 2281,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/ConwaysGameofLife/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -29899,7 +29924,7 @@
           "sha256": null
         }
       ],
-      "popularity": 26148,
+      "popularity": 26189,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/Crispy-Doom/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -29932,7 +29957,7 @@
           "sha256": "689908a7d5b7878083187e7f33587e16bc84317204923938a2eac674b3949903"
         }
       ],
-      "popularity": 4955,
+      "popularity": 5311,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/CrispyDoomU/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -36198,7 +36223,7 @@
           "sha256": null
         }
       ],
-      "popularity": 17146,
+      "popularity": 17165,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/disc2appWUTPort/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -37133,7 +37158,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2997,
+      "popularity": 3049,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/DonkeyKongish/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -38352,7 +38377,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4777,
+      "popularity": 4786,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/drc-test/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -39434,7 +39459,7 @@
           "sha256": null
         }
       ],
-      "popularity": 63514,
+      "popularity": 63934,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/dumpling/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -40473,7 +40498,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2632,
+      "popularity": 2655,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/EasyRPG/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -41233,7 +41258,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3485,
+      "popularity": 3578,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/EjectDisc/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -42739,7 +42764,7 @@
           "sha256": null
         }
       ],
-      "popularity": 43881,
+      "popularity": 43986,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/EnvSwap/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -44302,7 +44327,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3490,
+      "popularity": 3503,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/Fake-08/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -46766,7 +46791,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4282,
+      "popularity": 4290,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/fireplace-nx-wiiu/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -46797,7 +46822,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3470,
+      "popularity": 3478,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/Fireplace-NXU/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -47357,7 +47382,7 @@
           "sha256": null
         }
       ],
-      "popularity": 21078,
+      "popularity": 21124,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/flappy_bird_3d/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -52053,7 +52078,7 @@
           "sha256": null
         }
       ],
-      "popularity": 9244,
+      "popularity": 9274,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/GamepadTester/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -58999,7 +59024,7 @@
           "sha256": null
         }
       ],
-      "popularity": 348729,
+      "popularity": 349260,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/appstore/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -63869,7 +63894,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1786,
+      "popularity": 1788,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/Immaterial/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -66739,7 +66764,7 @@
       "name": "Jazz² Resurrection",
       "summary": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "author": "deathkiller",
-      "version": "Nightly 2026-11-27 (ad2a9c6)",
+      "version": "Nightly 2026-11-28 (54245c2)",
       "title_id": "JAZZ20000",
       "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -66752,8 +66777,8 @@
           "format": "vpk",
           "filename": "jazz2-resurrection.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
-          "size": 9047459,
-          "md5": "af30e2b87e3c9722ddea400ff134b1ec"
+          "size": 9047854,
+          "md5": "c29a0c585d3c95d20a17bf31624d3f09"
         }
       ],
       "popularity": 0,
@@ -67197,7 +67222,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1574,
+      "popularity": 1579,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/jezzballu/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -71375,7 +71400,7 @@
           "sha256": null
         }
       ],
-      "popularity": 575,
+      "popularity": 597,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/Labyrinth/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -71561,7 +71586,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3566,
+      "popularity": 3577,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/lameIRCU/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -81474,7 +81499,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1470,
+      "popularity": 1477,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/MegaZeux/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -83230,7 +83255,7 @@
           "sha256": null
         }
       ],
-      "popularity": 11334,
+      "popularity": 11363,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/UsendMii_Client/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -83918,7 +83943,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7233,
+      "popularity": 7259,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/Minesweeper_WiiU/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -85748,7 +85773,7 @@
           "sha256": null
         }
       ],
-      "popularity": 38287,
+      "popularity": 38705,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/moonlight-wiiu/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -87105,7 +87130,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4173,
+      "popularity": 4194,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/MultiDRCSpaceDemo/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -93299,7 +93324,7 @@
           "sha256": null
         }
       ],
-      "popularity": 32829,
+      "popularity": 33324,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/NooDS/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -94441,7 +94466,7 @@
           "sha256": null
         }
       ],
-      "popularity": 8476,
+      "popularity": 8523,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/ntrview-wiiu/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -98278,7 +98303,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2915,
+      "popularity": 2928,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/Opensupaplex/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -100060,7 +100085,7 @@
           "sha256": null
         }
       ],
-      "popularity": 5016,
+      "popularity": 5091,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/PacManish/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -103621,6 +103646,70 @@
       "updated_at": "2022-03-08"
     },
     {
+      "id": "open-shop-channel-wii:PictoCard",
+      "platforms": [
+        "wii"
+      ],
+      "name": "PictoCard",
+      "summary": "Send PictoCards by email or to a Wii.",
+      "description": "Create a picture greeting card on your Wii and send it by email, or send a letter to a Wii Message Board with WiiLink - just like on pictocard.net.\n\nPick any photo from your SD card or USB drive, add a Mii from your Wii, choose a font and color, and preview the card before it's sent.\n\nWorks with the Wii Remote (pointer and buttons), Nunchuk, Classic Controller, GameCube controller, Wii U GamePad and Pro Controller, DualShock 3, and a USB keyboard.\n\nNeeds an Internet connection. https://pictocard.net",
+      "categories": [
+        "utilities"
+      ],
+      "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
+      "author": "Larsenv",
+      "version": "1.3.9",
+      "title_id": "000100014EB48850",
+      "license": null,
+      "icon_url": "https://hbb1.oscwii.org/api/contents/PictoCard/icon.png",
+      "release_url": null,
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "PictoCard.zip",
+          "url": "https://hbb1.oscwii.org/api/contents/PictoCard/PictoCard.zip",
+          "size": 1594602
+        }
+      ],
+      "source": "Open Shop Channel",
+      "source_url": "https://oscwii.org/",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-15T17:38:48+00:00"
+    },
+    {
+      "id": "open-shop-channel-wii:PictoChat",
+      "platforms": [
+        "wii"
+      ],
+      "name": "PictoChat",
+      "summary": "Chat on PictoChat Online from your Wii.",
+      "description": "A Wii client for PictoChat Online (https://pict.chat) by ayunami2000: join the chat rooms, write with the DS keyboards and draw with the Wii Remote pointer, just like PictoChat on the Nintendo DS.\n\nPictoChat Online asks for a captcha before you join. The app shows a code: solve the captcha on your phone or computer at pictocard.net/pictochat and your Wii joins the chat.\n\nWorks with the Wii Remote (pointer and buttons), Classic Controller, GameCube controller, Wii U GamePad and Pro Controller, DualShock 3, a USB mouse and a USB keyboard.\n\nPublic rooms are public and logged. Needs an Internet connection.",
+      "categories": [
+        "utilities"
+      ],
+      "requirements": "wii · vwii · wii_mini · Wii Remote · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
+      "author": "quatric",
+      "version": "1.4.5",
+      "title_id": "000100014EA34142",
+      "license": null,
+      "icon_url": "https://hbb1.oscwii.org/api/contents/PictoChat/icon.png",
+      "release_url": null,
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "PictoChat.zip",
+          "url": "https://hbb1.oscwii.org/api/contents/PictoChat/PictoChat.zip",
+          "size": 1777100
+        }
+      ],
+      "source": "Open Shop Channel",
+      "source_url": "https://oscwii.org/",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-17T01:09:20+00:00"
+    },
+    {
       "id": "vitadbtoo-psp:4039",
       "platforms": [
         "psp"
@@ -103659,7 +103748,7 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.5.0",
+      "version": "v1.5.3",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
@@ -103667,14 +103756,14 @@
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.0/PictoRelay.cia",
-          "size": 7231424
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.3/PictoRelay.cia",
+          "size": 7309760
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-28T08:46:45Z"
+      "updated_at": "2026-11-29T04:39:22Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -107603,29 +107692,29 @@
       "categories": [
         "games"
       ],
-      "description": "A simple, lightweigh (~500 kb size with metadata) pong clone written in C with SDL2. (Cross-platform. For more platforms check out my github.)\n\nFeatures:\nVery small size. (As I said, 524 kb with metadata)\n\nControls:\n| DPad |\nUp - Go up\nDown - Go down\nLeft - Go down\nRight - Go up\n\nWarning:\nDoes not support WiiMotes. (Tho the controls are made with those in mind in case I add the support)",
-      "added_at": "2026-08-29",
+      "description": "A simple, lightweight (~500 kb size with metadata) pong clone written in C with SDL2. (Cross-platform. For more platforms check out my github.)\n\nFeatures:\nVery small size. (As I said, 524 kb with metadata)\n\nControls:\n| DPad |\nUp - Go up\nDown - Go down\nLeft - Go down\nRight - Go up\n\nWarning:\nDoes not support WiiMotes. (Tho the controls are made with those in mind in case I add the support)",
+      "added_at": "2026-11-28",
       "summary": "1979 pong but worse!",
       "author": "SpookScoop93",
       "version": "1.4",
       "license": "GPLv3",
       "icon_url": null,
-      "release_url": "https://github.com/youdontknowmeaf/pong-sdl1.2/releases/latest/pong_u.wuhb",
+      "release_url": "https://github.com/youdontknowmeaf/pong-sdl1.2",
       "downloads": [
         {
           "format": "hbas",
           "filename": "PongU.hbas",
           "url": "https://wiiu.cdn.fortheusers.org/packages/PongU/manifest.install",
-          "size": 1038,
-          "sha256": "d9f1df8e05394d62b6b9b0319408af7762c1ba317727e92a41b2a8fa7a25ac73"
+          "size": 514,
+          "sha256": "3eeb5ea7ad7779d32a675b3a6514ce9d780cc2062906a55b02640f9447754f2a"
         }
       ],
-      "popularity": 109,
+      "popularity": 129,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/PongU/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
       "license_url": null,
-      "updated_at": "2026-09-23"
+      "updated_at": "2026-11-29"
     },
     {
       "id": "vitadbtoo-psp:4660",
@@ -110670,139 +110759,31 @@
       "updated_at": "2011-02-06"
     },
     {
-      "id": "ps4-store:268181309",
+      "id": "ps4-store:806548872",
       "platforms": [
         "ps4"
       ],
       "name": "PS4 Homebrew Store — homebrew.elf",
-      "summary": "Change log\r\n\r\n- Implemented C++\r\n- App will now check for database updates in the background automatically every 5 mins\r\n- Added the Updates section (BETA)\r\n- Added an Update thread (DB and App updates)\r\n- Added Icon pre-loading on startup (setting)\r\n- Added the ability to upload crash logs after crashing\r\n- Improved overall responsiveness\r\n- Improved the Search feature to not be case sensitive \r\n- Improved readability and memory safety \r\n- Improved background texture/icon loading\r\n- Bug fixes\r\n================= Changed Settings =============\r\n**Before**: Change Freetype  (font) Path | **After**: Pre-Load Icons on Startup\r\n\r\nHOT FIX 5/20/2023\r\n\r\n- Fixed Store categories for other langs",
+      "summary": "* Overhaul Modern Approach\r\n\r\n* Fixed Crashes, Bypass CDN update, Stable 60 fps base PS4\r\n\r\n* Re-enable the CDN self-update, add release signing script\r\n\r\nStore-Loader again always runs the CDN's /update/homebrew.elf after the\r\nrevocation and RSA checks; the pkg's own elf no longer bypasses them.\r\nOffline start reuses only the last Store.self that passed those checks.\r\n\r\ntools/sign-elf.py signs homebrew.elf with the mbedtls key in keys/ and\r\nwrites homebrew.elf.sig and remote.md5, checking against the shipped\r\nrsa.pub. keys/, release/ and the signing outputs are git-ignored.\r\n\r\n* Grid view, music, settings, extra sources and offline loader\r\n\r\nStore UI\r\n- Grid view next to the carousel (touchpad switches, choice is kept)\r\n- Generative lo-fi background music (R3 toggles); libSceAudioOut is\r\n  loaded at runtime so a missing library can't stop the Store starting\r\n- Settings screen on Options: music, layout, sources, version, exit\r\n- Extra store sources: PKG-Zone style hosts (store.db) and FPKGi lists\r\n  (GAMES.json etc.), merged into one catalog, added with the system\r\n  keyboard; the catalog reloads when the source list changes\r\n- Primary fonts linked into homebrew.elf, since the CDN update replaces\r\n  only the elf and older pkgs lack them\r\n- Cover budget raised to 32 for the grid\r\n\r\nLoader\r\n- Offline mode at every CDN step: last verified Store.self, or the\r\n  pkg's own build on a first launch without a connection\r\n- make SKIP_UPDATE=1 builds a test loader that runs the pkg's elf",
       "author": "LightningMods",
-      "version": "4.5",
+      "version": "4.7",
       "license": null,
       "icon_url": null,
-      "release_url": "https://github.com/LightningMods/PS4-Store/releases/tag/4.5",
+      "release_url": "https://github.com/LightningMods/PS4-Store/releases/tag/4.7",
       "downloads": [
         {
           "format": "elf",
           "filename": "homebrew.elf",
-          "url": "https://github.com/LightningMods/PS4-Store/releases/download/4.5/homebrew.elf",
-          "size": 4842768,
-          "sha256": "a8fbf87de81b3e37ab6d23e15d5190dfc54facb4b8ed5be157ed3404592b2d9d"
+          "url": "https://github.com/LightningMods/PS4-Store/releases/download/4.7/homebrew.elf",
+          "size": 4312016,
+          "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 20227,
+      "popularity": 148,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
-      "updated_at": "2023-05-19T20:41:59Z"
-    },
-    {
-      "id": "ps4-store:238357415",
-      "platforms": [
-        "ps4"
-      ],
-      "name": "PS4 Homebrew Store — PS5_Update_files.zip",
-      "summary": "Change log\r\n\r\n- Implemented C++\r\n- App will now check for database updates in the background automatically every 5 mins\r\n- Added the Updates section (BETA)\r\n- Added an Update thread (DB and App updates)\r\n- Added Icon pre-loading on startup (setting)\r\n- Added the ability to upload crash logs after crashing\r\n- Improved overall responsiveness\r\n- Improved the Search feature to not be case sensitive \r\n- Improved readability and memory safety \r\n- Improved background texture/icon loading\r\n- Bug fixes\r\n================= Changed Settings =============\r\n**Before**: Change Freetype  (font) Path | **After**: Pre-Load Icons on Startup\r\n\r\nHOT FIX 5/20/2023\r\n\r\n- Fixed Store categories for other langs",
-      "author": "LightningMods",
-      "version": "4.5",
-      "license": null,
-      "icon_url": null,
-      "release_url": "https://github.com/LightningMods/PS4-Store/releases/tag/4.5",
-      "downloads": [
-        {
-          "format": "zip",
-          "filename": "PS5_Update_files.zip",
-          "url": "https://github.com/LightningMods/PS4-Store/releases/download/4.5/PS5_Update_files.zip",
-          "size": 1488211,
-          "sha256": null
-        }
-      ],
-      "popularity": 3911,
-      "source": "PS4 Homebrew Store",
-      "source_url": "https://github.com/LightningMods/PS4-Store",
-      "license_url": null,
-      "updated_at": "2023-05-19T20:41:59Z"
-    },
-    {
-      "id": "ps4-store:268177439",
-      "platforms": [
-        "ps4"
-      ],
-      "name": "PS4 Homebrew Store — Store-R2-Legacy.pkg",
-      "summary": "Change log\r\n\r\n- Implemented C++\r\n- App will now check for database updates in the background automatically every 5 mins\r\n- Added the Updates section (BETA)\r\n- Added an Update thread (DB and App updates)\r\n- Added Icon pre-loading on startup (setting)\r\n- Added the ability to upload crash logs after crashing\r\n- Improved overall responsiveness\r\n- Improved the Search feature to not be case sensitive \r\n- Improved readability and memory safety \r\n- Improved background texture/icon loading\r\n- Bug fixes\r\n================= Changed Settings =============\r\n**Before**: Change Freetype  (font) Path | **After**: Pre-Load Icons on Startup\r\n\r\nHOT FIX 5/20/2023\r\n\r\n- Fixed Store categories for other langs",
-      "author": "LightningMods",
-      "version": "4.5",
-      "license": null,
-      "icon_url": null,
-      "release_url": "https://github.com/LightningMods/PS4-Store/releases/tag/4.5",
-      "downloads": [
-        {
-          "format": "pkg",
-          "filename": "Store-R2-Legacy.pkg",
-          "url": "https://github.com/LightningMods/PS4-Store/releases/download/4.5/Store-R2-Legacy.pkg",
-          "size": 24772608,
-          "sha256": "7f02e3dc9fcc665727f7f835cb487c60fa83eec33eb6ffb60eab08cf025b9627"
-        }
-      ],
-      "popularity": 18504,
-      "source": "PS4 Homebrew Store",
-      "source_url": "https://github.com/LightningMods/PS4-Store",
-      "license_url": null,
-      "updated_at": "2023-05-19T20:41:59Z"
-    },
-    {
-      "id": "ps4-store:167233612",
-      "platforms": [
-        "ps4"
-      ],
-      "name": "PS4 Homebrew Store — Store-R2-PS5.pkg",
-      "summary": "Change log\r\n\r\n- Implemented C++\r\n- App will now check for database updates in the background automatically every 5 mins\r\n- Added the Updates section (BETA)\r\n- Added an Update thread (DB and App updates)\r\n- Added Icon pre-loading on startup (setting)\r\n- Added the ability to upload crash logs after crashing\r\n- Improved overall responsiveness\r\n- Improved the Search feature to not be case sensitive \r\n- Improved readability and memory safety \r\n- Improved background texture/icon loading\r\n- Bug fixes\r\n================= Changed Settings =============\r\n**Before**: Change Freetype  (font) Path | **After**: Pre-Load Icons on Startup\r\n\r\nHOT FIX 5/20/2023\r\n\r\n- Fixed Store categories for other langs",
-      "author": "LightningMods",
-      "version": "4.5",
-      "license": null,
-      "icon_url": null,
-      "release_url": "https://github.com/LightningMods/PS4-Store/releases/tag/4.5",
-      "downloads": [
-        {
-          "format": "pkg",
-          "filename": "Store-R2-PS5.pkg",
-          "url": "https://github.com/LightningMods/PS4-Store/releases/download/4.5/Store-R2-PS5.pkg",
-          "size": 43450368,
-          "sha256": null
-        }
-      ],
-      "popularity": 7795,
-      "source": "PS4 Homebrew Store",
-      "source_url": "https://github.com/LightningMods/PS4-Store",
-      "license_url": null,
-      "updated_at": "2023-05-19T20:41:59Z"
-    },
-    {
-      "id": "ps4-store:268177642",
-      "platforms": [
-        "ps4"
-      ],
-      "name": "PS4 Homebrew Store — Store-R2.pkg",
-      "summary": "Change log\r\n\r\n- Implemented C++\r\n- App will now check for database updates in the background automatically every 5 mins\r\n- Added the Updates section (BETA)\r\n- Added an Update thread (DB and App updates)\r\n- Added Icon pre-loading on startup (setting)\r\n- Added the ability to upload crash logs after crashing\r\n- Improved overall responsiveness\r\n- Improved the Search feature to not be case sensitive \r\n- Improved readability and memory safety \r\n- Improved background texture/icon loading\r\n- Bug fixes\r\n================= Changed Settings =============\r\n**Before**: Change Freetype  (font) Path | **After**: Pre-Load Icons on Startup\r\n\r\nHOT FIX 5/20/2023\r\n\r\n- Fixed Store categories for other langs",
-      "author": "LightningMods",
-      "version": "4.5",
-      "license": null,
-      "icon_url": null,
-      "release_url": "https://github.com/LightningMods/PS4-Store/releases/tag/4.5",
-      "downloads": [
-        {
-          "format": "pkg",
-          "filename": "Store-R2.pkg",
-          "url": "https://github.com/LightningMods/PS4-Store/releases/download/4.5/Store-R2.pkg",
-          "size": 24772608,
-          "sha256": "7eab6de7d8542e0ce9b00656b42932ae7dd3d682d0008625ebd082fc996f32bc"
-        }
-      ],
-      "popularity": 109858,
-      "source": "PS4 Homebrew Store",
-      "source_url": "https://github.com/LightningMods/PS4-Store",
-      "license_url": null,
-      "updated_at": "2023-05-19T20:41:59Z"
+      "updated_at": "2026-11-29T00:46:15Z"
     },
     {
       "id": "ps4-hen:738334475",
@@ -110825,7 +110806,7 @@
           "sha256": "44af7f94709355bc5c7b9cef78e83d83583d04be6b151d5f4eec683d4163fffb"
         }
       ],
-      "popularity": 484,
+      "popularity": 487,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -111019,30 +111000,30 @@
       "updated_at": "2026-08-24T22:44:14+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:disk-space-analyzer-v1.0.0-beta9.elf",
+      "id": "ps5-payloads-atlas:disk-space-analyzer-v1.0.1.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-disk-space-analyzer",
       "summary": "Disk Space Analyzer for PS5",
       "author": "",
-      "version": "v1.0.0-beta9",
+      "version": "v1.0.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/igorwojda/ps5-disk-space-analyzer",
       "downloads": [
         {
           "format": "elf",
-          "filename": "disk-space-analyzer-v1.0.0-beta9.elf",
-          "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.0-beta9/disk-space-analyzer-v1.0.0-beta9.elf",
-          "sha256": "bafd35b01d845d1da62b14b3c3087c129aad8b846b68e3962aced1461e625fcd"
+          "filename": "disk-space-analyzer-v1.0.1.elf",
+          "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.1/disk-space-analyzer-v1.0.1.elf",
+          "sha256": "c83c85963b798f0a1a5d8774e732c02cabc1f5cb5855b285c08d585f290ac037"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-28T20:43:35+08:00"
+      "updated_at": "2026-11-29T08:20:10+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-dump-forge-0.6.0-ps5.elf",
@@ -111154,7 +111135,7 @@
         "ps5"
       ],
       "name": "ps5-fpsunlocker-gta6",
-      "summary": "Unlock FPS on Grand Theft Auto VI for jailbroken PS5 [.elf]",
+      "summary": "Unlock FPS on Vice City for jailbroken PS5 [.elf]",
       "author": "",
       "version": "v1.18",
       "license": null,
@@ -111383,30 +111364,30 @@
       "updated_at": "2026-11-14T20:10:44+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:pldmgr_v0.6.3.elf",
+      "id": "ps5-payloads-atlas:pldmgr_v0.6.4.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-payload-manager",
       "summary": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "author": "",
-      "version": "v0.6.3",
+      "version": "v0.6.4",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/itsplk/ps5-payload-manager",
       "downloads": [
         {
           "format": "elf",
-          "filename": "pldmgr_v0.6.3.elf",
-          "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.3/pldmgr_v0.6.3.elf",
-          "sha256": "2a42054fd9725e1d9595ff4add95abc30e5b49446fcdcb96c06775a376a841c4"
+          "filename": "pldmgr_v0.6.4.elf",
+          "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
+          "sha256": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-10-19T21:42:55+08:00"
+      "updated_at": "2026-11-29T04:14:22+08:00"
     },
     {
       "id": "ps5-payloads-atlas:pkg-manager_v1.5.1.elf",
@@ -111773,30 +111754,30 @@
       "updated_at": "2026-11-15T08:18:47+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.0.2.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.0.6.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.0.2",
+      "version": "v13.0.6",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.0.2.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.2/ps5upload-13.0.2.elf",
-          "sha256": "50af546cdb423c4db816e04d9cf360183fe56948ad5d7a90b208a273a11d0309"
+          "filename": "ps5upload-13.0.6.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.6/ps5upload-13.0.6.elf",
+          "sha256": "535bbe7583a0da07e74ee85e9adf797c0f8fddb5885947a36fc3384bfd6dfaec"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-29T03:14:38+08:00"
+      "updated_at": "2026-11-29T11:20:38+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -132012,7 +131993,7 @@
           "sha256": "0efb679f0938fc462d10c664b0a6709dcd9fb7d3452025786d11af3557a24ecc"
         }
       ],
-      "popularity": 280410,
+      "popularity": 281757,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/retroarch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -136823,7 +136804,7 @@
           "sha256": null
         }
       ],
-      "popularity": 18832,
+      "popularity": 18889,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/savemii/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -136856,7 +136837,7 @@
           "sha256": "4845a382e65ec1c0c94eb6f6804595a61ff92293e03c0ec58412d9121a35162f"
         }
       ],
-      "popularity": 16924,
+      "popularity": 19501,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/SaveMiiProcessMod/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -136889,7 +136870,7 @@
           "sha256": null
         }
       ],
-      "popularity": 260106,
+      "popularity": 260587,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/SaveMiiModWUTPort/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -137013,7 +136994,7 @@
           "sha256": null
         }
       ],
-      "popularity": 974,
+      "popularity": 980,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/schismtracker/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -137363,7 +137344,7 @@
           "sha256": "26a4f288b33adcf6deee783e16d05c322afd341d37dd35c02674052a70c8c5c7"
         }
       ],
-      "popularity": 9583,
+      "popularity": 9836,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/ScratchWiiU/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -140125,7 +140106,7 @@
           "sha256": "819d0b6176062ac1889c2a8db3b878915d8ffd06d405128954d6e854d6d7b6e5"
         }
       ],
-      "popularity": 2475,
+      "popularity": 2510,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/ShoWiFi/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -140337,7 +140318,7 @@
           "sha256": null
         }
       ],
-      "popularity": 9880,
+      "popularity": 9921,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/shutdown-hbl/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -141209,7 +141190,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3640,
+      "popularity": 3648,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/Simple_SDL_Snake/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -151044,7 +151025,7 @@
           "sha256": "758a8c62ca3a8787ec6d3d3e310b2a4ae03349651d8a87cf743b93da534daf5d"
         }
       ],
-      "popularity": 3379,
+      "popularity": 3397,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/SuDokuL/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -156223,7 +156204,7 @@
           "sha256": null
         }
       ],
-      "popularity": 935,
+      "popularity": 955,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/TankTrap/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -157977,7 +157958,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4960,
+      "popularity": 4969,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/TetrisU/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -161138,7 +161119,7 @@
           "sha256": null
         }
       ],
-      "popularity": 6026,
+      "popularity": 6038,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/TicketCleaner/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -164675,7 +164656,7 @@
           "sha256": "dfb887e10801f16c8268ca03da5b7ae0d16cc48c519ce8ecbeb9237090f66bd1"
         }
       ],
-      "popularity": 7015,
+      "popularity": 7057,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/Trogdor-Reburninated/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -166140,7 +166121,7 @@
           "sha256": null
         }
       ],
-      "popularity": 5326,
+      "popularity": 5391,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/TWWHDRandomizer/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -166668,7 +166649,7 @@
           "sha256": null
         }
       ],
-      "popularity": 62962,
+      "popularity": 63108,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/UFDiine/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -169208,7 +169189,7 @@
           "sha256": null
         }
       ],
-      "popularity": 23493,
+      "popularity": 23684,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/USBHide/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -170732,7 +170713,7 @@
           "sha256": null
         }
       ],
-      "popularity": 16041,
+      "popularity": 16072,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/vgedit/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -171079,7 +171060,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2454,
+      "popularity": 2486,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/VideoModeChangerAroma/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -177719,7 +177700,7 @@
           "sha256": "29e633a4a888ea208f467e9828e6e8f6f6fea27e186aea303c717b47a517cfbf"
         }
       ],
-      "popularity": 95100,
+      "popularity": 96655,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/CompatTitleInstaller/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -177752,7 +177733,7 @@
           "sha256": null
         }
       ],
-      "popularity": 14211,
+      "popularity": 14309,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/vWii_decaffeinator/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -177909,7 +177890,7 @@
           "sha256": "00b9af8cfe197bec2780f682964ea123924d986ebad17de5177c0ba6fda9c59c"
         }
       ],
-      "popularity": 1149,
+      "popularity": 1634,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/WafelInstaller/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -180017,7 +179998,7 @@
           "sha256": "b1efe11aea33ae9f0a61e55fc6f98a0f8ddaacdcb2065a1b12ae62524e325f44"
         }
       ],
-      "popularity": 3486,
+      "popularity": 3960,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/WiiUAlbum/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -180050,7 +180031,7 @@
           "sha256": "3ef4112dfa6850a69b29b616760a8c3e912f2dd2a0b4a2363ab9ba278e1803d7"
         }
       ],
-      "popularity": 130,
+      "popularity": 199,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/WiiUEnvSelector/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -180081,7 +180062,7 @@
           "sha256": null
         }
       ],
-      "popularity": 25085,
+      "popularity": 25227,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/WiiUReboot/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -180112,7 +180093,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2941,
+      "popularity": 2946,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/survey/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -180143,7 +180124,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2292,
+      "popularity": 2302,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/wiiu-vnc/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -180602,6 +180583,38 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2019-01-12"
+    },
+    {
+      "id": "open-shop-channel-wii:WiiFin",
+      "platforms": [
+        "wii"
+      ],
+      "name": "WiiFin",
+      "summary": "Jellyfin client for Nintendo Wii",
+      "description": "WiiFin is an open-source Jellyfin client for the Nintendo Wii, built with GRRLIB. Browse and stream your Jellyfin media library directly from your console.",
+      "categories": [
+        "multimedia"
+      ],
+      "requirements": "wii · vwii · Wii Remote · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
+      "author": "fabienmillet",
+      "version": "1.1.0",
+      "title_id": "000100014E58DE70",
+      "license": null,
+      "icon_url": "https://hbb1.oscwii.org/api/contents/WiiFin/icon.png",
+      "release_url": null,
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "WiiFin.zip",
+          "url": "https://hbb1.oscwii.org/api/contents/WiiFin/WiiFin.zip",
+          "size": 12207361
+        }
+      ],
+      "source": "Open Shop Channel",
+      "source_url": "https://oscwii.org/",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-21T20:34:44+00:00"
     },
     {
       "id": "open-shop-channel-wii:wiiflow_channel_installer",
@@ -181651,7 +181664,7 @@
           "sha256": null
         }
       ],
-      "popularity": 76523,
+      "popularity": 77259,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/WiiU-Shell/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -181684,7 +181697,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1217,
+      "popularity": 1237,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/WiiUCrashLogDumper/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -181717,7 +181730,7 @@
           "sha256": null
         }
       ],
-      "popularity": 35837,
+      "popularity": 36310,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/WiiUIdent/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -181782,7 +181795,7 @@
           "sha256": null
         }
       ],
-      "popularity": 16270,
+      "popularity": 16314,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/WiiUScreenshotManager/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -183685,7 +183698,7 @@
           "sha256": null
         }
       ],
-      "popularity": 126156,
+      "popularity": 128219,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/wudd/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
@@ -185788,7 +185801,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2475,
+      "popularity": 2482,
       "manifest_url": "https://wiiu.cdn.fortheusers.org/packages/yapesdl/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
