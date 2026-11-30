@@ -27,7 +27,7 @@
           "sha256": null
         }
       ],
-      "popularity": 358,
+      "popularity": 363,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/A-Square-Astray/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -91,7 +91,7 @@
           "sha256": null
         }
       ],
-      "popularity": 728,
+      "popularity": 732,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Flare-Switch-port/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -268,7 +268,7 @@
           "sha256": null
         }
       ],
-      "popularity": 591,
+      "popularity": 607,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/100boxesNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -580,7 +580,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3086,
+      "popularity": 3095,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/2planes/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -706,7 +706,7 @@
           "sha256": "8082021738dd9fce8ef6604eb9967649d3da7e79324e6afeeb208ec53e952e2c"
         }
       ],
-      "popularity": 9849,
+      "popularity": 9944,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/2048/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -2647,6 +2647,68 @@
       "updated_at": "2025-12-17T19:27:59Z"
     },
     {
+      "id": "universal-db:Phibonacci/3dsDirStat",
+      "platforms": [
+        "3ds"
+      ],
+      "name": "3dsDirStat",
+      "summary": "Visualize and manage the space taken by files on your 3DS",
+      "author": "Phibonacci",
+      "version": "v1.0",
+      "license": "MIT License",
+      "icon_url": "https://raw.githubusercontent.com/Phibonacci/3dsDirStat/refs/heads/main/assets/icon.png",
+      "release_url": "https://github.com/Phibonacci/3dsDirStat/releases",
+      "downloads": [
+        {
+          "format": "3dsx",
+          "filename": "3dsDirStat.3dsx",
+          "url": "https://github.com/Phibonacci/3dsDirStat/releases/download/v1.0/3dsDirStat.3dsx",
+          "size": 202220
+        },
+        {
+          "format": "cia",
+          "filename": "3dsDirStat.cia",
+          "url": "https://github.com/Phibonacci/3dsDirStat/releases/download/v1.0/3dsDirStat.cia",
+          "size": 426944
+        }
+      ],
+      "source": "Universal-DB",
+      "source_url": "https://db.universal-team.net/",
+      "license_url": null,
+      "updated_at": "2026-11-18T19:21:59Z"
+    },
+    {
+      "id": "universal-db:ankushKun/3dsDL",
+      "platforms": [
+        "3ds"
+      ],
+      "name": "3dsDL",
+      "summary": "Download files straight onto your Nintendo 3DS from a URL or QR code",
+      "author": "Ankush Singh",
+      "version": "v0.10.0",
+      "license": "GNU General Public License v3.0",
+      "icon_url": "https://raw.githubusercontent.com/ankushKun/3dsDL/main/resources/icon-3dsdl.png",
+      "release_url": "https://github.com/ankushKun/3dsDL/releases",
+      "downloads": [
+        {
+          "format": "3dsx",
+          "filename": "3dsDL.3dsx",
+          "url": "https://github.com/ankushKun/3dsDL/releases/download/v0.10.0/3dsDL.3dsx",
+          "size": 4154388
+        },
+        {
+          "format": "cia",
+          "filename": "3dsDL.cia",
+          "url": "https://github.com/ankushKun/3dsDL/releases/download/v0.10.0/3dsDL.cia",
+          "size": 3097536
+        }
+      ],
+      "source": "Universal-DB",
+      "source_url": "https://db.universal-team.net/",
+      "license_url": null,
+      "updated_at": "2026-11-29T17:50:43Z"
+    },
+    {
       "id": "universal-db:joel16/3DShell",
       "platforms": [
         "3ds"
@@ -3974,7 +4036,7 @@
           "sha256": null
         }
       ],
-      "popularity": 33987,
+      "popularity": 34125,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/AAReboot/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -4310,7 +4372,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2073,
+      "popularity": 2078,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/abuse/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -4655,7 +4717,7 @@
           "sha256": "238dfd4cc6de55fafbfdaa5a0193be3e2530c350d16e70b2485e3297d665bbcc"
         }
       ],
-      "popularity": 0,
+      "popularity": 79,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ACNH-Power-Pockets/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -4688,7 +4750,7 @@
           "sha256": "58111d1296a17dca99da23c806166da7459e9003c23da927c8562b49aa6fc08b"
         }
       ],
-      "popularity": 516,
+      "popularity": 624,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/acnh-manager/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -6095,7 +6157,7 @@
           "sha256": "addb9c32a00ad0ed929de63d800156c68ad71eff7e81ca4557b7fbd90dbaf9e6"
         }
       ],
-      "popularity": 3529,
+      "popularity": 4349,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Akira/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -6190,7 +6252,7 @@
           "sha256": "e192464376619462c5ef1c4487ebcfa61a8bb773837e4692d4d0ae54820c223f"
         }
       ],
-      "popularity": 91,
+      "popularity": 95,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/AlephOne/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -6512,7 +6574,7 @@
           "sha256": null
         }
       ],
-      "popularity": 5254,
+      "popularity": 5273,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/avp/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -7135,7 +7197,7 @@
           "sha256": null
         }
       ],
-      "popularity": 99477,
+      "popularity": 99826,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/AmiiboGenerator/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -7168,7 +7230,7 @@
           "sha256": "fa728251470584d35a1f0f5b42502a8bebf57425dbf4942a05338132294940a1"
         }
       ],
-      "popularity": 129400,
+      "popularity": 130727,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Amiigo/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -7201,7 +7263,7 @@
           "sha256": null
         }
       ],
-      "popularity": 53300,
+      "popularity": 53408,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/AmiigoMod/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -7232,7 +7294,7 @@
           "sha256": null
         }
       ],
-      "popularity": 25202,
+      "popularity": 25213,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Amiiswap/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -8745,7 +8807,7 @@
           "sha256": null
         }
       ],
-      "popularity": 14190,
+      "popularity": 14207,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Apollo/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -9145,7 +9207,7 @@
           "sha256": null
         }
       ],
-      "popularity": 622,
+      "popularity": 628,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Aquaria/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -9455,7 +9517,7 @@
           "sha256": null
         }
       ],
-      "popularity": 15820,
+      "popularity": 15829,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/argon-nx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -9532,7 +9594,7 @@
       "name": "ARK-5",
       "summary": "Custom firmware for PSP and the PSVita ePSP.",
       "author": "PSP-Arkfive",
-      "version": "Nightly 2026-11-27",
+      "version": "Nightly 2026-11-29",
       "title_id": null,
       "description": "Custom firmware for PSP and the PSVita ePSP.",
       "requirements": "",
@@ -9545,8 +9607,8 @@
           "format": "zip",
           "filename": "ARK-5.zip",
           "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
-          "size": 347929,
-          "md5": "23608477f09c463046c819ea55c21afd"
+          "size": 347928,
+          "md5": "60853efe4e6938734dde8c97b3708291"
         }
       ],
       "popularity": 0,
@@ -9612,7 +9674,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2248,
+      "popularity": 2253,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ArkanoidNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -10144,6 +10206,36 @@
       "updated_at": "2006-12-22"
     },
     {
+      "id": "open-shop-channel-wii:asciiodyssey",
+      "platforms": [
+        "wii"
+      ],
+      "name": "ASCII Odyssey",
+      "summary": "Generative music and ASCII visuals",
+      "description": "Press start and ASCII Odyssey makes you a brand new voyage: a tracker song composed from a seed, with a light show drawn only in text that dances to the beat.\n\nTen genres, a hundred scenes, and dozens of color palettes. <3",
+      "categories": [],
+      "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
+      "author": "cmyksoda",
+      "version": "1.1.0",
+      "title_id": "000100014EC22CA0",
+      "license": null,
+      "icon_url": "https://hbb1.oscwii.org/api/contents/asciiodyssey/icon.png",
+      "release_url": null,
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "asciiodyssey.zip",
+          "url": "https://hbb1.oscwii.org/api/contents/asciiodyssey/asciiodyssey.zip",
+          "size": 763448
+        }
+      ],
+      "source": "Open Shop Channel",
+      "source_url": "https://oscwii.org/",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-11T00:00:00+00:00"
+    },
+    {
       "id": "hbas-switch:ASCIIStarWars",
       "platforms": [
         "switch"
@@ -10167,7 +10259,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2800,
+      "popularity": 2810,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ASCIIStarWars/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -11222,7 +11314,7 @@
           "sha256": "4e445e4fbe999eb1541c59a45e4831e55a3696e605fc17762e2c02ec064fcd64"
         }
       ],
-      "popularity": 718,
+      "popularity": 824,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/AuroraChatforSwitch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -11261,35 +11353,35 @@
       "updated_at": "2026-11-12"
     },
     {
-      "id": "universal-db:Unitendo/aurorachat-3ds",
+      "id": "universal-db:googtendo/aurorachat-3ds",
       "platforms": [
         "3ds"
       ],
       "name": "aurorachat-3ds",
       "summary": "Aurorachat 3DS Client",
-      "author": "Startendo",
-      "version": "v7.1",
+      "author": "googtendo",
+      "version": "v7.2",
       "license": null,
-      "icon_url": "https://raw.githubusercontent.com/Unitendo/aurorachat-3ds/main/meta/icon.png",
-      "release_url": "https://github.com/Unitendo/aurorachat-3ds/releases",
+      "icon_url": "https://raw.githubusercontent.com/googtendo/aurorachat-3ds/main/meta/icon.png",
+      "release_url": "https://github.com/googtendo/aurorachat-3ds/releases",
       "downloads": [
         {
           "format": "3dsx",
           "filename": "aurorachat.3dsx",
-          "url": "https://github.com/Unitendo/aurorachat-3ds/releases/download/v7.1/aurorachat.3dsx",
-          "size": 199380
+          "url": "https://github.com/googtendo/aurorachat-3ds/releases/download/v7.2/aurorachat.3dsx",
+          "size": 1089004
         },
         {
           "format": "cia",
           "filename": "aurorachat.cia",
-          "url": "https://github.com/Unitendo/aurorachat-3ds/releases/download/v7.1/aurorachat.cia",
-          "size": 533952
+          "url": "https://github.com/googtendo/aurorachat-3ds/releases/download/v7.2/aurorachat.cia",
+          "size": 1099712
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-08-30T21:07:42Z"
+      "updated_at": "2026-11-26T21:22:56Z"
     },
     {
       "id": "universal-db:TeamAuroraOS/AuroraOS-Installer",
@@ -11503,7 +11595,7 @@
           "sha256": null
         }
       ],
-      "popularity": 5871,
+      "popularity": 5880,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Avatool/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -11726,7 +11818,7 @@
           "sha256": null
         }
       ],
-      "popularity": 547,
+      "popularity": 548,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/AXChip8/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -11920,6 +12012,38 @@
       "updated_at": "2007-11-21"
     },
     {
+      "id": "open-shop-channel-wii:babysmash",
+      "platforms": [
+        "wii"
+      ],
+      "name": "BabySmash",
+      "summary": "Let your baby smash buttons safely",
+      "description": "A Wii port of Scott Hanselman's BabySmash. Mash any button, key or mouse button and colourful shapes, letters and numbers pop up with giggles and spoken names. Type a word and the letters line up and say it.\n\nWorks with Wiimote (IR pointer), Nunchuk, Classic Controller, GameCube pad, Wii U Pro Controller, Wii U GamePad, DualShock 3, USB mouse and USB keyboard.\n\nHold Ctrl-Shift-Alt-O (or + and - together, or all three mouse buttons) for 3 seconds for options, including Save screenshot (also F12 / Print Screen, or hold 1 and 2 for 2 seconds). Quit with Alt-F4, or hold HOME for 2 seconds.\n\nOriginal BabySmash by Scott Hanselman (MIT). Spoken clips by espeak-ng.",
+      "categories": [
+        "games"
+      ],
+      "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
+      "author": "quatric",
+      "version": "0.4.2",
+      "title_id": "000100014E719CF4",
+      "license": null,
+      "icon_url": "https://hbb1.oscwii.org/api/contents/babysmash/icon.png",
+      "release_url": null,
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "babysmash.zip",
+          "url": "https://hbb1.oscwii.org/api/contents/babysmash/babysmash.zip",
+          "size": 38829255
+        }
+      ],
+      "source": "Open Shop Channel",
+      "source_url": "https://oscwii.org/",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-10-13T00:00:00+00:00"
+    },
+    {
       "id": "vitadbtoo-psp:3542",
       "platforms": [
         "psp"
@@ -12033,7 +12157,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1550,
+      "popularity": 1551,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/BackupNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -13656,7 +13780,7 @@
           "sha256": "1762903ad0e81a074494c3af3307114ae4addd6062d774e6eb236b57e6bba592"
         }
       ],
-      "popularity": 588,
+      "popularity": 596,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/bbloc/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -13844,7 +13968,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2302,
+      "popularity": 2311,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/bean-controller-checker/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -13877,7 +14001,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2274,
+      "popularity": 2278,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/bean-stick-checker/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -14349,7 +14473,7 @@
           "sha256": null
         }
       ],
-      "popularity": 6631,
+      "popularity": 6648,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Bejeweled-NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -14506,7 +14630,7 @@
           "sha256": null
         }
       ],
-      "popularity": 943,
+      "popularity": 948,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/bs/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -14786,7 +14910,7 @@
           "sha256": "eeffc076bdedb4454b7cf5ca3cfce64fae885595d454f404f8db4536ed2dc341"
         }
       ],
-      "popularity": 1228,
+      "popularity": 1717,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/BetterBedrockNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -15151,7 +15275,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1331,
+      "popularity": 1334,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/BiggestDump/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -16077,7 +16201,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3242,
+      "popularity": 3252,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/blobby/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -16310,7 +16434,7 @@
           "sha256": "2ba5538fd348d138879fab02c314affd066c1a97d3ef13dcf8956bc2a82c723b"
         }
       ],
-      "popularity": 1804,
+      "popularity": 1819,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/BlockamokRemix/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -17339,7 +17463,7 @@
           "sha256": null
         }
       ],
-      "popularity": 6646,
+      "popularity": 6674,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Bomberman-SwitchGDX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -17372,7 +17496,7 @@
           "sha256": null
         }
       ],
-      "popularity": 5288,
+      "popularity": 5320,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/BomberManNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -17682,7 +17806,7 @@
           "sha256": "8e812598c3226f1bedcc950d9591342897b363552086445224fb958bf970add1"
         }
       ],
-      "popularity": 230,
+      "popularity": 310,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/BookReader/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -18100,7 +18224,7 @@
           "sha256": null
         }
       ],
-      "popularity": 50637,
+      "popularity": 50705,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/botwsaveeditor/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -18133,7 +18257,7 @@
           "sha256": null
         }
       ],
-      "popularity": 22359,
+      "popularity": 22386,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/botw-unexplored/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -18291,7 +18415,7 @@
           "sha256": "e564c7da356818893fb2d955d7b280b5e2e197579fda7dd9a8c79eaad0f6f6d8"
         }
       ],
-      "popularity": 65,
+      "popularity": 72,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/BouncyBrawl/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -18721,7 +18845,7 @@
           "sha256": null
         }
       ],
-      "popularity": 939,
+      "popularity": 941,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/brainfuck/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -19264,7 +19388,7 @@
           "sha256": "6c0b2f8e1d6df18cd9190527819f8a320399ccab48a80496224f3669958d998b"
         }
       ],
-      "popularity": 384,
+      "popularity": 493,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Brewser/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -19328,7 +19452,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3668,
+      "popularity": 3675,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Brick-Game-9999-in-1/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -19423,7 +19547,7 @@
           "sha256": null
         }
       ],
-      "popularity": 461,
+      "popularity": 465,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Bricks-NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -19549,7 +19673,7 @@
           "sha256": null
         }
       ],
-      "popularity": 670,
+      "popularity": 675,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/BrogueCE/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -19582,7 +19706,7 @@
           "sha256": null
         }
       ],
-      "popularity": 194853,
+      "popularity": 195942,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/browsenx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -20801,29 +20925,29 @@
       "categories": [
         "games"
       ],
-      "description": "This is a port of the Button Break homebrew app for the Wii U.\n\nThis port is very similar to the homebrew app on the Wii U, but it is unfinished but still being worked on build by build.",
-      "added_at": "2026-07-30",
-      "summary": "Button Break for the Switch.",
+      "description": "This is a port of Nightkingale's Button Break homebrew app for the Wii U.\n\nThis port is very similar to the homebrew app on the Wii U, just on the Switch.",
+      "added_at": "2026-11-28",
+      "summary": "Button Break for the Switch",
       "author": "StrongEnough",
-      "version": "0.5",
-      "license": "n/a",
+      "version": "1.0",
+      "license": "MIT",
       "icon_url": null,
-      "release_url": "https://github.com/StrongEnough295/ButtonBreakSwitch/releases/download/v0.1/ButtonBreakSwitch.nro",
+      "release_url": "https://github.com/StrongEnough295/ButtonBreakSwitch",
       "downloads": [
         {
           "format": "hbas",
           "filename": "ButtonBreakSwitch.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/ButtonBreakSwitch/manifest.install",
-          "size": 280,
-          "sha256": "1edfd38f4a311340690406a5a40840ecc88c760db0266d23c893d58fda3f0a3b"
+          "size": 297,
+          "sha256": "5d02ec9f5057a2ed439ddaa3ed5ca9b6195b7b5834794477276d160fb695075e"
         }
       ],
-      "popularity": 49,
+      "popularity": 55,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ButtonBreakSwitch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-07-31"
+      "updated_at": "2026-11-29"
     },
     {
       "id": "open-shop-channel-wii:buttonbreakwii",
@@ -21358,7 +21482,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2522,
+      "popularity": 2526,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/CalculateNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -21447,7 +21571,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4087,
+      "popularity": 4101,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Calculator_NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -21791,7 +21915,7 @@
           "sha256": "b2c90ee68a7c3f5a6ecc59fa8068f90069aad23636212c4b8f6e306281ffe11b"
         }
       ],
-      "popularity": 1740,
+      "popularity": 1832,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/CamNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -22015,7 +22139,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7926,
+      "popularity": 7941,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/cannonball/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -22115,7 +22239,7 @@
           "sha256": null
         }
       ],
-      "popularity": 11215,
+      "popularity": 11246,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Cannonball_Switch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -23476,7 +23600,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2897,
+      "popularity": 2901,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/CSE2/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -23790,7 +23914,7 @@
           "sha256": null
         }
       ],
-      "popularity": 5489,
+      "popularity": 5502,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/CenaNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -24134,22 +24258,22 @@
       "name": "ChatNow",
       "summary": "Nintendo 3DS chatting app with Miis, images, voice and video calls.",
       "author": "jamesrhg",
-      "version": "v1.0.2",
+      "version": "v1.0.3",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/jamesrhg/chatnow/refs/heads/main/meta/icon.png",
       "release_url": "https://github.com/jamesrhg/chatnow/releases",
       "downloads": [
         {
           "format": "cia",
-          "filename": "ChatNow-v1.0.2.cia",
-          "url": "https://github.com/jamesrhg/chatnow/releases/download/v1.0.2/ChatNow-v1.0.2.cia",
-          "size": 11776960
+          "filename": "ChatNow-v1.0.3.cia",
+          "url": "https://github.com/jamesrhg/chatnow/releases/download/v1.0.3/ChatNow-v1.0.3.cia",
+          "size": 62407616
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-10-09T12:46:24Z"
+      "updated_at": "2026-11-30T02:34:51Z"
     },
     {
       "id": "hbas-switch:ChatNX",
@@ -24177,7 +24301,7 @@
           "sha256": "666ed10916cff9cc9fbb3508ccfd65f5429bab3c23ab6043b08d69e2c7a32e30"
         }
       ],
-      "popularity": 645,
+      "popularity": 729,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ChatNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -24330,7 +24454,7 @@
           "sha256": "a0714c655a13f67de0f17c3a4a7112b66d4def2f58b05839b5900823702ad4e1"
         }
       ],
-      "popularity": 310830,
+      "popularity": 312103,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Checkpoint/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -24395,7 +24519,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4536,
+      "popularity": 4548,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/CheezitTheGame/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -24984,7 +25108,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1442,
+      "popularity": 1448,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/CHIP8/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -25140,7 +25264,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1946,
+      "popularity": 1950,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Doom/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -25240,7 +25364,7 @@
           "sha256": null
         }
       ],
-      "popularity": 12394,
+      "popularity": 12430,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Chocolate-Doom-Launcher/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -25953,7 +26077,7 @@
           "sha256": null
         }
       ],
-      "popularity": 313,
+      "popularity": 319,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ChunkIntercept/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -26301,7 +26425,7 @@
           "sha256": "ca438a8ecb4b2d2c8d1a696c9852ee7480dfdde1565d450885b7444d50c3a282"
         }
       ],
-      "popularity": 136,
+      "popularity": 152,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Clanbomber/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -26396,7 +26520,7 @@
           "sha256": "aa6b1e3f3c8f1a35a8aef3adddaf15a6f7159da96471e4ad45f59801184765e0"
         }
       ],
-      "popularity": 0,
+      "popularity": 96,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Classof09/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -26456,7 +26580,7 @@
           "format": "3dsx",
           "filename": "ClassiCube-3ds.3dsx",
           "url": "https://cdn.classicube.net/client/latest/ClassiCube-3ds.3dsx",
-          "size": 783328
+          "size": 783872
         },
         {
           "format": "cia",
@@ -26528,7 +26652,7 @@
           "sha256": null
         }
       ],
-      "popularity": 6497,
+      "popularity": 6513,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ClawSwitch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -26653,7 +26777,7 @@
           "sha256": "954b0991cade98a3bb62ccc61170f573262ad94fbb48f6da6495b669f60e226d"
         }
       ],
-      "popularity": 1024,
+      "popularity": 1033,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Clock-Time/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -27362,7 +27486,7 @@
           "sha256": null
         }
       ],
-      "popularity": 26911,
+      "popularity": 27065,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ComicNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -27431,7 +27555,7 @@
           "sha256": null
         }
       ],
-      "popularity": 933,
+      "popularity": 941,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Commander-Keen/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -27682,7 +27806,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1089,
+      "popularity": 1094,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Connect-4-Dual-Edition/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -27810,7 +27934,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7656,
+      "popularity": 7674,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ConsoleEditor/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -28839,7 +28963,7 @@
           "sha256": null
         }
       ],
-      "popularity": 350,
+      "popularity": 356,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Cpp-Snake-NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -31891,7 +32015,7 @@
           "sha256": "73c99da3ad683f225c96a9e8ef6f18936e476148d07af02b3cfab2b4053c019f"
         }
       ],
-      "popularity": 1617,
+      "popularity": 1713,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/CustomBootScreen/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -31986,7 +32110,7 @@
           "sha256": null
         }
       ],
-      "popularity": 17627,
+      "popularity": 17716,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/CuteManga/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -33242,7 +33366,7 @@
       "name": "davinci-core",
       "summary": "DAVVINCI-CORE-PS5-payload",
       "author": "",
-      "version": "v1.0.0",
+      "version": "v1.0.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/b4ckd0orl/davinci-core",
@@ -33250,15 +33374,15 @@
         {
           "format": "elf",
           "filename": "davinci-core-v1.0.elf",
-          "url": "https://github.com/B4ckd0orl/davinci-core/releases/download/v1.0.0/Davinci-Core-v1.0.elf",
-          "sha256": "af874418fefbde9ba7269566e05f71309c7d6273511a07f57eac11a1a174fa99"
+          "url": "https://github.com/B4ckd0orl/davinci-core/releases/download/v1.0.1/Davinci-Core-v1.0.elf",
+          "sha256": "756ab6da634fe148f96d02ec0558a3283cc6304f834f1b90938f4d712ba0c505"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-21T09:41:38+08:00"
+      "updated_at": "2026-11-30T05:14:01+08:00"
     },
     {
       "id": "vitadbtoo-psp:3017",
@@ -33472,7 +33596,7 @@
           "sha256": null
         }
       ],
-      "popularity": 8677,
+      "popularity": 8685,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/DC-uLaunch_Updater/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -33630,7 +33754,7 @@
           "sha256": null
         }
       ],
-      "popularity": 31043,
+      "popularity": 31099,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/DDLC/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -34592,7 +34716,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1836,
+      "popularity": 1840,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/delve/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -35114,7 +35238,7 @@
           "sha256": null
         }
       ],
-      "popularity": 60573,
+      "popularity": 60646,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/desmume/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -35405,7 +35529,7 @@
           "sha256": null
         }
       ],
-      "popularity": 11287,
+      "popularity": 11327,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/devilution-nx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -35469,7 +35593,7 @@
           "sha256": "88cd53fdb0e4c70e84aba9e6caa43afb8cd2d8a843ef77edb101d47519298539"
         }
       ],
-      "popularity": 12126,
+      "popularity": 12156,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/DevilutionX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -35688,7 +35812,7 @@
           "sha256": null
         }
       ],
-      "popularity": 448,
+      "popularity": 451,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/dhewm3/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -36093,7 +36217,7 @@
           "sha256": null
         }
       ],
-      "popularity": 30017,
+      "popularity": 30149,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/DinoRunNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -36597,7 +36721,7 @@
           "sha256": "1d0ba57c630bf56c8ff067b8f9c8af6405f58f25793015d35c8ff26d31e9c18c"
         }
       ],
-      "popularity": 2747,
+      "popularity": 2916,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/DNSmitmChecker/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -36628,7 +36752,7 @@
           "sha256": null
         }
       ],
-      "popularity": 6855,
+      "popularity": 6877,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/wae/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -36938,7 +37062,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3234,
+      "popularity": 3241,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/DokkaebiHack/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -37189,7 +37313,7 @@
           "sha256": "bd86936a11c170d0c88bacf21a91ec3d9597e425570fdb6bc4eec888fb685ac6"
         }
       ],
-      "popularity": 1171,
+      "popularity": 1180,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Donut/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -37408,7 +37532,7 @@
           "sha256": null
         }
       ],
-      "popularity": 16725,
+      "popularity": 16768,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/doom64/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -37881,7 +38005,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1296,
+      "popularity": 1298,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Dr-Driller/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -39590,7 +39714,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1227,
+      "popularity": 1231,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/DungeonRush/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -39807,7 +39931,7 @@
           "sha256": null
         }
       ],
-      "popularity": 20526,
+      "popularity": 20624,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/DVDlogo/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -39902,7 +40026,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1340,
+      "popularity": 1346,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/d1x-switch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -39935,7 +40059,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1378,
+      "popularity": 1381,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/d2x-switch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -39968,7 +40092,7 @@
           "sha256": null
         }
       ],
-      "popularity": 756,
+      "popularity": 759,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/dxxrebirth/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -40465,7 +40589,7 @@
           "sha256": null
         }
       ],
-      "popularity": 6016,
+      "popularity": 6026,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/easypower/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -40562,7 +40686,7 @@
           "sha256": "fd95e3e5ce815244e28efb1ebe1ede4daa8b84dca399444c93dba1b24374754e"
         }
       ],
-      "popularity": 9336,
+      "popularity": 9354,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/EasyRPGplayer/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -40811,7 +40935,7 @@
           "sha256": null
         }
       ],
-      "popularity": 10655,
+      "popularity": 10675,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/eBookReaderSwitch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -40844,7 +40968,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3851,
+      "popularity": 3854,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ebookViewerNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -40970,7 +41094,7 @@
           "sha256": null
         }
       ],
-      "popularity": 524400,
+      "popularity": 525395,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Edizon/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -41003,7 +41127,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7984,
+      "popularity": 7990,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/eduke32/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -41103,7 +41227,7 @@
           "sha256": null
         }
       ],
-      "popularity": 9958,
+      "popularity": 9963,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Eevee/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -42222,7 +42346,7 @@
           "sha256": "d32ef08247c9da06c817519a300d3faba0026eb3759cd8eaaade8b9157294c25"
         }
       ],
-      "popularity": 143,
+      "popularity": 189,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Emulanders/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -42286,7 +42410,7 @@
           "sha256": null
         }
       ],
-      "popularity": 592,
+      "popularity": 595,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/emummc-toggle/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -42319,7 +42443,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1996,
+      "popularity": 2001,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/emummc-toggler/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -42352,7 +42476,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2992,
+      "popularity": 2999,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/EmuMmcConfig/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -42385,7 +42509,7 @@
           "sha256": null
         }
       ],
-      "popularity": 713,
+      "popularity": 714,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/EmuNand-Swapper/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -42604,7 +42728,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1177,
+      "popularity": 1182,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Enigma/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -43515,7 +43639,7 @@
           "sha256": "2a1b10e87664d507856e4f211ba65ed841d9e11f1daf6347cb74d1ec7b828a7b"
         }
       ],
-      "popularity": 954,
+      "popularity": 986,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/EventRaidInjector/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -43734,7 +43858,7 @@
           "sha256": null
         }
       ],
-      "popularity": 355,
+      "popularity": 359,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Evolution_saved_me_NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -44039,7 +44163,7 @@
           "sha256": "72b119d4292652a68577709ddaefe8cca9bdc8c339035be94ccc7a3f53b5f9b7"
         }
       ],
-      "popularity": 30618,
+      "popularity": 30790,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ezRemoteClient/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -44103,7 +44227,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1768,
+      "popularity": 1769,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/f2bgl/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -44136,7 +44260,7 @@
           "sha256": null
         }
       ],
-      "popularity": 256,
+      "popularity": 258,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/FactorNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -44358,7 +44482,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2906,
+      "popularity": 2912,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Fake-08/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -45659,7 +45783,7 @@
           "sha256": null
         }
       ],
-      "popularity": 6406,
+      "popularity": 6418,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/fceumm/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -46002,7 +46126,7 @@
           "sha256": "46630551bb4b9f58149b64da4e2e62dc799c88854d70624d139e05df9befd391"
         }
       ],
-      "popularity": 10567,
+      "popularity": 10636,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/fheroes2/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -46071,7 +46195,7 @@
           "sha256": null
         }
       ],
-      "popularity": 509,
+      "popularity": 514,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Fifteen-NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -46352,7 +46476,7 @@
           "sha256": "f8ff336a5a8ccd0677bccffe6a674d12af553b7914810bd1356443d15b684ea2"
         }
       ],
-      "popularity": 1050,
+      "popularity": 1258,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/FinalFantasyIV/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -46633,7 +46757,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1041,
+      "popularity": 1044,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/femulti/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -46760,7 +46884,7 @@
           "sha256": "df4cd117bc0798aa9ca7f4d163785fdf7e20d58e7e170933c787de1cca1a12f7"
         }
       ],
-      "popularity": 3172,
+      "popularity": 3203,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/FireplaceNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -47196,7 +47320,7 @@
           "sha256": "f7ed76eab7fcbf5dc99a162a65e793bb56feb86d79d165390d1ec2b0afbd3a3a"
         }
       ],
-      "popularity": 1687,
+      "popularity": 1808,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/FixCheat/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -47258,7 +47382,7 @@
           "sha256": null
         }
       ],
-      "popularity": 625,
+      "popularity": 627,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/FizzBuzz_NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -47415,7 +47539,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1939,
+      "popularity": 1942,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/FlappyBirdNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -47764,7 +47888,7 @@
           "sha256": null
         }
       ],
-      "popularity": 855,
+      "popularity": 858,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/FlashCardsNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -47795,7 +47919,7 @@
           "sha256": "dc23f797efd98e8ea3438bb2f8444e2a1c0ae672c779e01bf8921c63790827e9"
         }
       ],
-      "popularity": 3852,
+      "popularity": 4462,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/FlashNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -47919,7 +48043,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2473,
+      "popularity": 2481,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/flavortown/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -48697,7 +48821,7 @@
           "sha256": "4e1fa927bd9bc67605573429119558dbdf8acaf684c62150b4b94ab8f713ceb9"
         }
       ],
-      "popularity": 9199,
+      "popularity": 9499,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/FNFSwitchFunkin/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -48730,7 +48854,7 @@
           "sha256": "6fe01d51318b05bedc4b85b2ae8736d3a1126fa69a3053e322171fe1f0036a5c"
         }
       ],
-      "popularity": 357,
+      "popularity": 1296,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/FNFVSliceNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -48856,7 +48980,7 @@
           "sha256": "f0f31f3f347d5fdc6e9185c073a508e4845db71e08489c68082b9d003e0cd06c"
         }
       ],
-      "popularity": 368,
+      "popularity": 400,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Foldery/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -50507,7 +50631,7 @@
           "sha256": null
         }
       ],
-      "popularity": 281565,
+      "popularity": 282102,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ftpd/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -50603,7 +50727,7 @@
           "sha256": "23caf41817fd0c76395623fa0611610793010a9485633e004d4b7dd29a98d2e1"
         }
       ],
-      "popularity": 1055,
+      "popularity": 1075,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ftpsrv/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -50869,7 +50993,7 @@
           "sha256": null
         }
       ],
-      "popularity": 85475,
+      "popularity": 85599,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/FunkinRewritten/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -51305,7 +51429,7 @@
           "sha256": null
         }
       ],
-      "popularity": 6732,
+      "popularity": 6738,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/gagorder/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -51584,7 +51708,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7271,
+      "popularity": 7290,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/gambatte/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -51772,7 +51896,7 @@
           "sha256": null
         }
       ],
-      "popularity": 923,
+      "popularity": 927,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/gol/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -51923,7 +52047,7 @@
           "sha256": null
         }
       ],
-      "popularity": 249,
+      "popularity": 252,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/game-example/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -52047,7 +52171,7 @@
           "sha256": null
         }
       ],
-      "popularity": 6338,
+      "popularity": 6358,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/GameLad/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -52980,7 +53104,7 @@
           "sha256": null
         }
       ],
-      "popularity": 13935,
+      "popularity": 13987,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/gdkgba/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -53073,7 +53197,7 @@
           "sha256": null
         }
       ],
-      "popularity": 8898,
+      "popularity": 8913,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/gearboy/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -53321,7 +53445,7 @@
           "sha256": null
         }
       ],
-      "popularity": 18346,
+      "popularity": 18405,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/genesisgx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -53640,7 +53764,7 @@
           "sha256": "afec6961550fa8a38677563c6dd6846e3bfdec3efd8d3cfb5acc698258bc998c"
         }
       ],
-      "popularity": 352,
+      "popularity": 375,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/GerenciadorMIL/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -54200,7 +54324,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1185,
+      "popularity": 1187,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/GirlsAreWeirdNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -54543,7 +54667,7 @@
           "sha256": "83e068aef1c24f6a128345d9981c9adfa9e2b034b08d7e56f15e433cf7d52457"
         }
       ],
-      "popularity": 3132,
+      "popularity": 3491,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/pleNx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -55502,7 +55626,7 @@
           "sha256": "231c9e932bb8e3f90a61c36ae561a40901990947b383ddcc0ee1e5e8cff5e815"
         }
       ],
-      "popularity": 657927,
+      "popularity": 660499,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Goldleaf/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -57289,7 +57413,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7183,
+      "popularity": 7188,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/GuitarNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -57602,7 +57726,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7796,
+      "popularity": 7810,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/gzdoom/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -58218,7 +58342,7 @@
           "sha256": "f2d638c16f6fe756de65cdf6412a9dc8301ee9eca8acaea73ddd44b495960f7c"
         }
       ],
-      "popularity": 467,
+      "popularity": 902,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/halo-ce-universal/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -58313,7 +58437,7 @@
           "sha256": "7d19adcf18fd32807097f8d924578a2158b6ceaa8d8332ae54bd2ee143531bb4"
         }
       ],
-      "popularity": 45,
+      "popularity": 57,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Halyard/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -58408,7 +58532,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1256,
+      "popularity": 1261,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Hamsters/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -59055,7 +59179,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1952,
+      "popularity": 1970,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/appstore_survey/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -59150,7 +59274,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2877,
+      "popularity": 2881,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/HCL-switch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -59219,7 +59343,7 @@
           "sha256": "6418a45b0b87f96ba35adc9157ff458016c151f6f53153f0b2df8d044e18dd32"
         }
       ],
-      "popularity": 26280,
+      "popularity": 26616,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/hdr-launcher/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -59774,7 +59898,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7387,
+      "popularity": 7410,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/HekateBrew/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -59931,7 +60055,7 @@
           "sha256": null
         }
       ],
-      "popularity": 188,
+      "popularity": 193,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/HelloColours/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -60714,7 +60838,7 @@
           "sha256": null
         }
       ],
-      "popularity": 300,
+      "popularity": 302,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/hexgem/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -61212,7 +61336,7 @@
           "sha256": null
         }
       ],
-      "popularity": 6467,
+      "popularity": 6480,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/hode/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -61431,7 +61555,7 @@
           "sha256": null
         }
       ],
-      "popularity": 386570,
+      "popularity": 388345,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/appstore/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -61496,7 +61620,7 @@
           "sha256": null
         }
       ],
-      "popularity": 34916,
+      "popularity": 34935,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Homebrew-Details/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -61591,7 +61715,7 @@
           "sha256": "f2618e1471a6a41b3e880a27d3930cf8164ea7f3afa20466fdc9e6a4e503479a"
         }
       ],
-      "popularity": 306365,
+      "popularity": 307282,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/hbmenu/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -61653,7 +61777,7 @@
           "sha256": null
         }
       ],
-      "popularity": 29835,
+      "popularity": 29858,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Homebrew_SD_Setup/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -61779,7 +61903,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4209,
+      "popularity": 4216,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/HomeBrew-Manager/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -61991,7 +62115,7 @@
           "sha256": "9a0d916ac1969d2112f33263af4a0e508962277949a491b98ee490d81b21bff4"
         }
       ],
-      "popularity": 0,
+      "popularity": 163,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Honeydew/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -62086,7 +62210,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1314,
+      "popularity": 1316,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/hot_pocolate/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -62119,7 +62243,7 @@
           "sha256": null
         }
       ],
-      "popularity": 875,
+      "popularity": 876,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/hota/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -62503,7 +62627,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3076,
+      "popularity": 3086,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/HuntfortheShadowRider/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -62536,7 +62660,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2929,
+      "popularity": 2935,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Hurrican/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -64144,7 +64268,7 @@
           "sha256": null
         }
       ],
-      "popularity": 19967,
+      "popularity": 19992,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/in-home-switching/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -64947,7 +65071,7 @@
           "sha256": null
         }
       ],
-      "popularity": 5923,
+      "popularity": 5970,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/InternalSpeakers/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -65073,7 +65197,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1458,
+      "popularity": 1463,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/InvadersNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -65261,7 +65385,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2593,
+      "popularity": 2606,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ioquake3nx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -65691,7 +65815,7 @@
           "sha256": null
         }
       ],
-      "popularity": 6730,
+      "popularity": 6754,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ipswitch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -65724,7 +65848,7 @@
           "sha256": "54f66b0b7e903470d611d9dd63f15469c817557ca098c0053e8c4c9ba435ea0b"
         }
       ],
-      "popularity": 3925,
+      "popularity": 3987,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/IRSwitch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -66377,7 +66501,7 @@
           "sha256": "30d2c2556d445e7946b766586ad7a2f8bd2edb6d2e7b4111b4e83a1f1a5b22ed"
         }
       ],
-      "popularity": 128,
+      "popularity": 198,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/iwbtgrt/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -66408,7 +66532,7 @@
           "sha256": "162b6cf34a4ee25ee30c91aa09ca7f7792ffaba1df8f1b6c22185acafdf641b1"
         }
       ],
-      "popularity": 250,
+      "popularity": 427,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/J2MENXX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -66813,7 +66937,7 @@
           "sha256": null
         }
       ],
-      "popularity": 25215,
+      "popularity": 25285,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/JC-color-swapper/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -66846,7 +66970,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2639,
+      "popularity": 2653,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/JCToolbox/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -66879,7 +67003,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3777,
+      "popularity": 3784,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/jellycar/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -67160,7 +67284,7 @@
           "sha256": null
         }
       ],
-      "popularity": 326,
+      "popularity": 331,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/JewelThief/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -67621,7 +67745,7 @@
           "sha256": "c7881a6464d87b223755c8f992578855f5a3a86008267b4f250cbd4a836cf0ce"
         }
       ],
-      "popularity": 244498,
+      "popularity": 245416,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/jksv/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -67776,7 +67900,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1586,
+      "popularity": 1595,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/JoyConMouse/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -67809,7 +67933,7 @@
           "sha256": "f4dedb4307329b76d5b8d4d04ff8e57ae43830a678a1fc78ee403cabc9497c77"
         }
       ],
-      "popularity": 1403,
+      "popularity": 1516,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/JoyVibe/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -67904,7 +68028,7 @@
           "sha256": "f5bbd983c7849de93b9c7443e855ecb96dd0d3118958797fb02601be48dfc418"
         }
       ],
-      "popularity": 1966,
+      "popularity": 1970,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/julius/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -68123,7 +68247,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1331,
+      "popularity": 1335,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/jumpnbump/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -68870,7 +68994,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4050,
+      "popularity": 4054,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Kartswitch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -69331,7 +69455,7 @@
           "sha256": "97331ec5ebc51992ac94fd2e74a95e2a07fe7c6fa9904e3eb7c9a8eb6157923e"
         }
       ],
-      "popularity": 2325,
+      "popularity": 2338,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Kens-Labyrinth/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -69581,7 +69705,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1039,
+      "popularity": 1041,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/kEx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -69707,7 +69831,7 @@
           "sha256": null
         }
       ],
-      "popularity": 36848,
+      "popularity": 36949,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/kgdoom/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -69738,7 +69862,7 @@
           "sha256": null
         }
       ],
-      "popularity": 9348,
+      "popularity": 9364,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/khedgb/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -69771,12 +69895,44 @@
           "sha256": "ef08ab378884aeb9062716bd74b1a48abd6a81705b905fa8378cd542fce5ea50"
         }
       ],
-      "popularity": 265,
+      "popularity": 524,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/kickNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
       "updated_at": "2026-11-21"
+    },
+    {
+      "id": "open-shop-channel-wii:kidpix",
+      "platforms": [
+        "wii"
+      ],
+      "name": "Kid Pix",
+      "summary": "Kid Pix for Wii",
+      "description": "A C / GRRLIB port of the jskidpix Kid Pix recreation. Wiimote, Nunchuk, Classic Controller, GameCube pad, Wii U Pro / GamePad, DualShock 3, USB mouse and keyboard supported. Drawings are saved as PNG to /apps/kidpix/saves.",
+      "categories": [
+        "games"
+      ],
+      "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
+      "author": "quatric",
+      "version": "0.3.2",
+      "title_id": "000100014E571EAE",
+      "license": null,
+      "icon_url": "https://hbb1.oscwii.org/api/contents/kidpix/icon.png",
+      "release_url": null,
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "kidpix.zip",
+          "url": "https://hbb1.oscwii.org/api/contents/kidpix/kidpix.zip",
+          "size": 2601483
+        }
+      ],
+      "source": "Open Shop Channel",
+      "source_url": "https://oscwii.org/",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-10-20T00:00:00+00:00"
     },
     {
       "id": "open-shop-channel-wii:kidspaint",
@@ -70115,7 +70271,7 @@
           "sha256": null
         }
       ],
-      "popularity": 6795,
+      "popularity": 6796,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/KipSelect/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -70146,7 +70302,7 @@
           "sha256": null
         }
       ],
-      "popularity": 389,
+      "popularity": 392,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Kirikiri/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -70329,7 +70485,7 @@
           "sha256": null
         }
       ],
-      "popularity": 582,
+      "popularity": 585,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Klooni1010/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -70690,7 +70846,7 @@
       ],
       "requirements": "wii · wii_mini · vwii · Wii Remote · Classic Controller · GameCube Controller · SDHC",
       "author": "Korbo",
-      "version": "8.7.0",
+      "version": "8.9.0",
       "title_id": "000100014EB9B936",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/korbodonut/icon.png",
@@ -70700,14 +70856,14 @@
           "format": "zip",
           "filename": "korbodonut.zip",
           "url": "https://hbb1.oscwii.org/api/contents/korbodonut/korbodonut.zip",
-          "size": 1194505
+          "size": 2312778
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-23T12:38:48+00:00"
+      "updated_at": "2026-11-30T06:46:50+00:00"
     },
     {
       "id": "open-shop-channel-wii:KoreanKii",
@@ -71181,7 +71337,7 @@
           "sha256": "a229e5af060a825f7e594964a6d0bc9e1cc93f3659ddba57a72f9104ef7e42f7"
         }
       ],
-      "popularity": 132,
+      "popularity": 135,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/LaDeuda/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -71493,7 +71649,7 @@
           "sha256": null
         }
       ],
-      "popularity": 25793,
+      "popularity": 25862,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/laines/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -72342,7 +72498,7 @@
           "sha256": "60c9646d7f14950e66d4f62eff1220c2a69b8eeccf16b94059c057f18108157a"
         }
       ],
-      "popularity": 40979,
+      "popularity": 41293,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ldn_mitm/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -72903,7 +73059,7 @@
           "sha256": null
         }
       ],
-      "popularity": 17853,
+      "popularity": 17914,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/pal/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -73091,7 +73247,7 @@
           "sha256": null
         }
       ],
-      "popularity": 75195,
+      "popularity": 75725,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/lennytube/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -73488,7 +73644,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3845,
+      "popularity": 3846,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/libtransistor-examples/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -73552,7 +73708,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1244,
+      "popularity": 1249,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/liero/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -75097,7 +75253,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1288,
+      "popularity": 1290,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/LoveStory_Demo/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -77180,7 +77336,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2739,
+      "popularity": 2742,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Lugaru/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -77424,7 +77580,7 @@
           "sha256": "def043c02727697ba6015444f04a391004817168cc18dda7e0355c590b3bfa57"
         }
       ],
-      "popularity": 710,
+      "popularity": 725,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/LumioseShinyStashMap/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -77550,7 +77706,7 @@
           "sha256": "22d3fd6a48cf1e8742bd1db300e8bf438c5b55d6ea0deb5d7659727e278ef946"
         }
       ],
-      "popularity": 1745,
+      "popularity": 2179,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/LunarNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -78511,7 +78667,7 @@
           "sha256": null
         }
       ],
-      "popularity": 16160,
+      "popularity": 16192,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/mame2003/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -78542,7 +78698,7 @@
           "sha256": null
         }
       ],
-      "popularity": 15979,
+      "popularity": 16029,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/mame2000/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -78605,7 +78761,7 @@
           "sha256": null
         }
       ],
-      "popularity": 31355,
+      "popularity": 31468,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/MAME-NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -78763,7 +78919,7 @@
           "sha256": null
         }
       ],
-      "popularity": 719,
+      "popularity": 720,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/manaplus/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -79943,7 +80099,7 @@
           "sha256": null
         }
       ],
-      "popularity": 27909,
+      "popularity": 27954,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/MarioBrosNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -80415,7 +80571,7 @@
           "sha256": null
         }
       ],
-      "popularity": 19583,
+      "popularity": 19693,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/max_nx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -80603,7 +80759,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1489,
+      "popularity": 1493,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/MazeNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -80760,7 +80916,7 @@
           "sha256": "813b613cfed8ce08210c254edeb0bdb97f94c48d0b9b2c5dd1e00b31ecbd2631"
         }
       ],
-      "popularity": 7243,
+      "popularity": 7273,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/McOsu-NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -81532,7 +81688,7 @@
           "sha256": "f159fbcabfe30dc7bcb7a91ba4b4b6e3dce4511f24681fb018eb124b8658de08"
         }
       ],
-      "popularity": 1544,
+      "popularity": 1552,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/MegaZeux/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -81657,7 +81813,7 @@
           "sha256": "a7a30f699d6f930800c5df9be3a150e0c0eafacfece836f1444c99134850d7c2"
         }
       ],
-      "popularity": 173832,
+      "popularity": 174635,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/melonDS/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -81902,7 +82058,7 @@
           "sha256": null
         }
       ],
-      "popularity": 371,
+      "popularity": 373,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/memory-game-NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -82122,7 +82278,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1633,
+      "popularity": 1636,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/meritous/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -82598,7 +82754,7 @@
           "sha256": "20be0f72699415c2b25036833863ae1c9221be72371511bd186b28ae11214f55"
         }
       ],
-      "popularity": 226313,
+      "popularity": 227169,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/mGBA/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -82880,7 +83036,7 @@
           "sha256": "31846d02605a32e724afa4cc81fd02c33ca51086cb6b946a69b9083d18aa5e62"
         }
       ],
-      "popularity": 313,
+      "popularity": 325,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/microNXSaveSync/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -83166,6 +83322,36 @@
       "updated_at": "2026-07-28T03:12:31Z"
     },
     {
+      "id": "open-shop-channel-wii:MiiKit-Demo",
+      "platforms": [
+        "wii"
+      ],
+      "name": "MiiKit Demo",
+      "summary": "All your Miis, in 3D",
+      "description": "Demo for MiiKit, the Mii library that started as sdk/mii in hbc-reborn. Displays the Miis that exist on your Wii and information about them. Their faces and bodies are read straight from your system.\n\nMusic: Focus Loop by FreeGroove (Pixabay)",
+      "categories": [],
+      "requirements": "wii · vwii · wii_mini · Wii Remote · GameCube Controller · SDHC",
+      "author": "cmyksoda",
+      "version": "1.0.2",
+      "title_id": "000100014E12FB8E",
+      "license": null,
+      "icon_url": "https://hbb1.oscwii.org/api/contents/MiiKit-Demo/icon.png",
+      "release_url": null,
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "MiiKit-Demo.zip",
+          "url": "https://hbb1.oscwii.org/api/contents/MiiKit-Demo/MiiKit-Demo.zip",
+          "size": 3737887
+        }
+      ],
+      "source": "Open Shop Channel",
+      "source_url": "https://oscwii.org/",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-05T00:00:00+00:00"
+    },
+    {
       "id": "hbas-switch:MiiPort",
       "platforms": [
         "switch"
@@ -83191,7 +83377,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2779,
+      "popularity": 2782,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/MiiPort/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -83224,7 +83410,7 @@
           "sha256": "ecb5ae85c48cf612df9a672b76981caf32787ade96e6ef0e9fd8309a8f126d22"
         }
       ],
-      "popularity": 413,
+      "popularity": 495,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/MiiPortOnline/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -83443,7 +83629,7 @@
           "sha256": "2f2753252d24b9c8b5ef6ae101ce3c68f024d9af44f65d2a75d2182a9564ba16"
         }
       ],
-      "popularity": 2109,
+      "popularity": 2112,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/milkytracker/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -83848,7 +84034,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1282,
+      "popularity": 1289,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Minesweeper/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -83912,7 +84098,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2724,
+      "popularity": 2738,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/minesweeper-NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -83976,7 +84162,7 @@
           "sha256": null
         }
       ],
-      "popularity": 414,
+      "popularity": 417,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/MinesweeperNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -84381,7 +84567,7 @@
           "sha256": null
         }
       ],
-      "popularity": 841,
+      "popularity": 844,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/mirrormagic/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -84481,7 +84667,7 @@
           "sha256": "840b9039b0d44948eae52e458183ad1bbe9acb11c71f17cd1e590016e4eb5256"
         }
       ],
-      "popularity": 262,
+      "popularity": 271,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/MiSTerCompanionNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -85030,7 +85216,7 @@
           "sha256": null
         }
       ],
-      "popularity": 11277,
+      "popularity": 11327,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Mod_Manager/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -85806,7 +85992,7 @@
           "sha256": null
         }
       ],
-      "popularity": 47433,
+      "popularity": 47626,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/moonlight-nx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -85839,7 +86025,7 @@
           "sha256": "a1468c68c5334ed1df69e817706d666ed3bfcee0f2f6e4172e862966bd2a5ba9"
         }
       ],
-      "popularity": 221247,
+      "popularity": 222891,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Moonlight-Switch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -86760,7 +86946,7 @@
           "sha256": "fbc5f8908fd1b988bb79d2527fcf0a70b4f6ece73270a9bc74b7697bd9a7790f"
         }
       ],
-      "popularity": 128,
+      "popularity": 131,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/MTGLifeCounter/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -86793,7 +86979,7 @@
           "sha256": null
         }
       ],
-      "popularity": 28501,
+      "popularity": 28532,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/mtp-server-nx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -87380,7 +87566,7 @@
           "sha256": "56554c82f04d2323ab32640939e8fc91d9f2b05084e3b5c536a4da8b9254f335"
         }
       ],
-      "popularity": 899,
+      "popularity": 1103,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/MusicPlayer2/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -87910,7 +88096,7 @@
           "sha256": null
         }
       ],
-      "popularity": 40946,
+      "popularity": 40956,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/solarus/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -88005,7 +88191,7 @@
           "sha256": null
         }
       ],
-      "popularity": 30080,
+      "popularity": 30138,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/N-Xplorer/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -88038,7 +88224,7 @@
           "sha256": null
         }
       ],
-      "popularity": 33730,
+      "popularity": 33745,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/dOPUS/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -88936,13 +89122,13 @@
           "format": "zip",
           "filename": "nzportable-3ds.zip",
           "url": "https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-3ds.zip",
-          "size": 65240896
+          "size": 73082001
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-26T17:41:15Z"
+      "updated_at": "2026-11-30T05:29:39Z"
     },
     {
       "id": "hbas-switch:NaziZombiesPortable",
@@ -88970,7 +89156,7 @@
           "sha256": null
         }
       ],
-      "popularity": 19126,
+      "popularity": 19234,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NaziZombiesPortable/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -89754,7 +89940,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3065,
+      "popularity": 3070,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/neopop_SDL/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -90533,7 +90719,7 @@
           "sha256": "8202654445dde3beef7809c7b09f0adac361fdf89a178c85c9a0404dbf4206e7"
         }
       ],
-      "popularity": 35478,
+      "popularity": 35603,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Neumann/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -91422,7 +91608,7 @@
           "sha256": "00de45706faa81a89fa5720e4f459e7de8c9137aee870b443eaa912afa4de475"
         }
       ],
-      "popularity": 0,
+      "popularity": 351,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NexStatus/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -92927,7 +93113,7 @@
           "sha256": null
         }
       ],
-      "popularity": 392,
+      "popularity": 396,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nOmooRe/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -93113,7 +93299,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1465,
+      "popularity": 1469,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/noies/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -93355,7 +93541,7 @@
           "sha256": null
         }
       ],
-      "popularity": 40785,
+      "popularity": 40982,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NooDS/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -94253,7 +94439,7 @@
           "sha256": "c55f309bfd4a865cc1f8c5f44844ad647f602c3b22f594a832c4cf93051228bc"
         }
       ],
-      "popularity": 5928,
+      "popularity": 5971,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nso-icon-tool/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -94652,7 +94838,7 @@
           "sha256": "682f425de5042a02a437b80189991921200b19211eb40c8351ae0303eae0b6ee"
         }
       ],
-      "popularity": 382,
+      "popularity": 405,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NXBadApple/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -94683,7 +94869,7 @@
           "sha256": "5b0798e7716dd96e5219db45c3927e97d84ba29fd5a51ba2a6531fe65d244a44"
         }
       ],
-      "popularity": 231,
+      "popularity": 258,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NXPlazaStreetPass/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -94716,7 +94902,7 @@
           "sha256": "ce8d5272b59164012d5bc988d41352dd16346ac727a2c0fbfcd47988ce88f368"
         }
       ],
-      "popularity": 13717,
+      "popularity": 13874,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NXRemoteLauncher/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -94749,7 +94935,7 @@
           "sha256": "0fe36bd298000b40d1b94226256e90ce3226918e5d67f22d70822a7fb3100cd0"
         }
       ],
-      "popularity": 917,
+      "popularity": 1033,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NXSimpleDownloader/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -94780,7 +94966,7 @@
           "sha256": "1b02e880a2fb945ac03c28dfd0c8d4670b5f89eebd90bcdcfe89de4774357820"
         }
       ],
-      "popularity": 110,
+      "popularity": 112,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NXCGOL/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -94811,7 +94997,7 @@
           "sha256": "58ae48f4838f2424a21e1bc4db421c5de30b0eeababa5675dfe567d00392e48b"
         }
       ],
-      "popularity": 1079,
+      "popularity": 1085,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NXDucoMiner/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -94844,7 +95030,7 @@
           "sha256": "884e8e7ba6a5ade903cbe38b81ef67bf488dcfc72645c5610913fc817ccd2dce"
         }
       ],
-      "popularity": 229,
+      "popularity": 235,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NXFetchRem/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -94875,7 +95061,7 @@
           "sha256": "e29739edcbff4e82fbe6e1489eef9465e5e58c8d395f04c760f9e3afba96637d"
         }
       ],
-      "popularity": 132,
+      "popularity": 140,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nxlaserplayer/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -94908,7 +95094,7 @@
           "sha256": "396e1acfe62d5116f894b5c92f026a2249c14c54940d76c1d2233834b281d8f8"
         }
       ],
-      "popularity": 19839,
+      "popularity": 19895,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nx-locale-switcher/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -94941,7 +95127,7 @@
           "sha256": null
         }
       ],
-      "popularity": 614,
+      "popularity": 615,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nx-midi/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -94974,7 +95160,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3980,
+      "popularity": 3982,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NX-ntpc/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95007,7 +95193,7 @@
           "sha256": null
         }
       ],
-      "popularity": 258423,
+      "popularity": 258883,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NX-shell/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95040,7 +95226,7 @@
           "sha256": "247ecb28baf502ac6c3f6a4db4552db6e3943043d06f2c03a2405c45443e463a"
         }
       ],
-      "popularity": 510,
+      "popularity": 538,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nxsysinfo/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95073,7 +95259,7 @@
           "sha256": "b714d4036cbad4d05b9a12ce6702bd7e17c1b7ec54319d237244128850cf77d5"
         }
       ],
-      "popularity": 52567,
+      "popularity": 52741,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NX-Update-Checker/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95106,7 +95292,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3837,
+      "popularity": 3844,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nx-vvvvvv/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95137,7 +95323,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3823,
+      "popularity": 3832,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NXBlood/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95170,7 +95356,7 @@
           "sha256": null
         }
       ],
-      "popularity": 24810,
+      "popularity": 24836,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nXDownload/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95203,7 +95389,7 @@
           "sha256": "d97a1a85ad10c9f46ae4e252cac6093cf7af3dcc5ffa79d403d6c5ebe1782966"
         }
       ],
-      "popularity": 229464,
+      "popularity": 230750,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/gcdumptool/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95236,7 +95422,7 @@
           "sha256": null
         }
       ],
-      "popularity": 10556,
+      "popularity": 10569,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nxengine/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95331,7 +95517,7 @@
           "sha256": null
         }
       ],
-      "popularity": 33270,
+      "popularity": 33348,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NXGallery/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95364,7 +95550,7 @@
           "sha256": "24eb895198a2128ab7f48d9f6e01097ee948b29813ef1cdd8fae2bfce23dbc3a"
         }
       ],
-      "popularity": 30271,
+      "popularity": 30380,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/switchXBOXcontroller/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95397,7 +95583,7 @@
           "sha256": "ad1df53916c634ca5de0183d4e5447142d7f652630f422858578be83397527ec"
         }
       ],
-      "popularity": 9241,
+      "popularity": 9298,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NXMilk/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95430,7 +95616,7 @@
           "sha256": "9d9dbc1bc58ed08eeafa88fa67d61632c58195ddd17d0f37526a9d90ce1e1853"
         }
       ],
-      "popularity": 89187,
+      "popularity": 89565,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NXMP/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95463,7 +95649,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1375,
+      "popularity": 1378,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NXoodles/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95496,7 +95682,7 @@
           "sha256": null
         }
       ],
-      "popularity": 15534,
+      "popularity": 15565,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nxplay/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95529,7 +95715,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3342,
+      "popularity": 3347,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nxquake/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95562,7 +95748,7 @@
           "sha256": null
         }
       ],
-      "popularity": 13354,
+      "popularity": 13382,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nxquake2/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95595,7 +95781,7 @@
           "sha256": "f0fde4354c671af83e3ae22631a664559edf63a52ffdac3537aff0c6d807a6cb"
         }
       ],
-      "popularity": 436,
+      "popularity": 463,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NXSAND/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95628,7 +95814,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2524,
+      "popularity": 2526,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nxsh/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95661,7 +95847,7 @@
           "sha256": "f647983e344e7e8ce35955c2f2154ec8043819063cc78e2c9d5f5161684c16c8"
         }
       ],
-      "popularity": 7653,
+      "popularity": 7969,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/NXShare/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -95694,7 +95880,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4495,
+      "popularity": 4503,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nxTransmission/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -96038,7 +96224,7 @@
           "sha256": null
         }
       ],
-      "popularity": 674,
+      "popularity": 677,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Odamex/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -96660,7 +96846,7 @@
           "format": "elf",
           "filename": "onionhen.elf",
           "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly/OnionHEN.elf",
-          "sha256": "db56838865c42e01bae921c197e4753d9388de4ff2930937be5f3666be5be19d"
+          "sha256": "8188e52591865fee9601c3472c55d3ab96fe49d65e75c962a440e2b379da00f1"
         }
       ],
       "source": "PS5 Payloads Atlas",
@@ -96819,7 +97005,7 @@
           "sha256": "556fd4584eb9dccf7cf303ebff09cf558331c853e1658f641e887e1c28e57b9a"
         }
       ],
-      "popularity": 1222,
+      "popularity": 1231,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ONScripterNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -97007,7 +97193,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2163,
+      "popularity": 2169,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/openfodder/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -97257,7 +97443,7 @@
           "sha256": "bafbeb521da95b8cc2d16f7635a71091054012dd42f9d8c5e80348f4f8792ba0"
         }
       ],
-      "popularity": 99,
+      "popularity": 167,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/OpenAoK/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -97290,7 +97476,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1623,
+      "popularity": 1626,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/OpenArenaNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -97321,7 +97507,7 @@
           "sha256": null
         }
       ],
-      "popularity": 8110,
+      "popularity": 8142,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/openbor/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -97696,7 +97882,7 @@
           "sha256": "9b60d5d2a43b8ba4ba6eb8bb27ef3cc92e7730344c00783a1e51dcfd3b1a7b98"
         }
       ],
-      "popularity": 713,
+      "popularity": 821,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/OpenHomeNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -97765,7 +97951,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4611,
+      "popularity": 4627,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/OpenJazzNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -97798,7 +97984,7 @@
           "sha256": null
         }
       ],
-      "popularity": 10471,
+      "popularity": 10494,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Openlara/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -97955,7 +98141,7 @@
           "sha256": null
         }
       ],
-      "popularity": 5381,
+      "popularity": 5394,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/openmw/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -98017,7 +98203,7 @@
           "sha256": "6c1b0282c50e6a8f9839fdae7001d8d8daba52ff638a1a17191c160fda62d81c"
         }
       ],
-      "popularity": 1157,
+      "popularity": 1547,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/OpenNOW/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -98081,7 +98267,7 @@
           "sha256": null
         }
       ],
-      "popularity": 12281,
+      "popularity": 12303,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/openrct2/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -98336,7 +98522,7 @@
           "sha256": "3cd849233c6ddc0c2f2f6f2f12d83eaabe98c7cb617ec48fb1b43168419989a1"
         }
       ],
-      "popularity": 3288,
+      "popularity": 3303,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/OpenSupaplex/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -98518,7 +98704,7 @@
           "sha256": null
         }
       ],
-      "popularity": 6820,
+      "popularity": 6859,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/OpenTTD/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -99842,6 +100028,38 @@
       "updated_at": ""
     },
     {
+      "id": "open-shop-channel-wii:pacx",
+      "platforms": [
+        "wii"
+      ],
+      "name": "Pac the Man X",
+      "summary": "Maze game with a level editor",
+      "description": "A port of the freeware Mac game Pac the Man X 1.5.1a by McSebi Software, with its level editor.\n\nClear each maze of dots while the ghosts hunt you. Play alone or with a friend, on four difficulty levels, on the 25 standard levels or your own.\n\nControls: Wii Remote held sideways, Nunchuk, Classic Controller, GameCube controller or USB keyboard. Player 1 uses port 1 and the arrow keys, player 2 port 2 and W A S D. + pauses, HOME on the title opens the preferences and the level editor.",
+      "categories": [
+        "games"
+      ],
+      "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
+      "author": "quatric",
+      "version": "1.5.1a-wii1",
+      "title_id": "000100014EA3CE96",
+      "license": null,
+      "icon_url": "https://hbb1.oscwii.org/api/contents/pacx/icon.png",
+      "release_url": null,
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "pacx.zip",
+          "url": "https://hbb1.oscwii.org/api/contents/pacx/pacx.zip",
+          "size": 20204736
+        }
+      ],
+      "source": "Open Shop Channel",
+      "source_url": "https://oscwii.org/",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-10-20T00:00:00+00:00"
+    },
+    {
       "id": "vitadbtoo-vita:4848",
       "platforms": [
         "psvita"
@@ -100118,7 +100336,7 @@
           "sha256": null
         }
       ],
-      "popularity": 9385,
+      "popularity": 9409,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/PacManNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -100151,7 +100369,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3532,
+      "popularity": 3553,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Pacpac/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -101377,7 +101595,7 @@
           "sha256": null
         }
       ],
-      "popularity": 463,
+      "popularity": 465,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ParticleFire-NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -101660,7 +101878,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3671,
+      "popularity": 3672,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Payload-Launcher-Apple/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -101693,7 +101911,7 @@
           "sha256": null
         }
       ],
-      "popularity": 64299,
+      "popularity": 64352,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Payload_launcher/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -101906,7 +102124,7 @@
           "sha256": "95f9b2e5efe0b064e305369ea00af59bec613a6a07d75ca3ffcd1723b6748c42"
         }
       ],
-      "popularity": 266,
+      "popularity": 315,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/PctlManager/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -102397,7 +102615,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1613,
+      "popularity": 1624,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/PepperandCarrot/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -102867,7 +103085,7 @@
           "sha256": "9b846cf86b3f10b11fc11628582b6b3ad455cb419dbab11104cfc2020dca18d4"
         }
       ],
-      "popularity": 58313,
+      "popularity": 58473,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/pFBA/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -103365,7 +103583,7 @@
           "sha256": null
         }
       ],
-      "popularity": 567,
+      "popularity": 570,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Pickr/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -103452,7 +103670,7 @@
           "sha256": null
         }
       ],
-      "popularity": 14666,
+      "popularity": 14710,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/picodrive/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -103748,7 +103966,7 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.5.3",
+      "version": "v1.5.4",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
@@ -103756,14 +103974,14 @@
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.3/PictoRelay.cia",
-          "size": 7309760
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.4/PictoRelay.cia",
+          "size": 7313856
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-29T04:39:22Z"
+      "updated_at": "2026-11-30T01:01:09Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -104159,7 +104377,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4180,
+      "popularity": 4196,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/pinballnx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -104631,7 +104849,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3637,
+      "popularity": 3640,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/pixel-painter/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -104664,7 +104882,7 @@
           "sha256": null
         }
       ],
-      "popularity": 442,
+      "popularity": 444,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Pixel_Shuffle_NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -104697,7 +104915,7 @@
           "sha256": null
         }
       ],
-      "popularity": 937,
+      "popularity": 945,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/PixelWheels/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -104942,7 +105160,7 @@
           "sha256": "e117f021ee2294c948b2facd7b6447eda83091daacddafdc5b790e1323b21de3"
         }
       ],
-      "popularity": 358,
+      "popularity": 369,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/pkBakeryDonutEditor/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -105012,7 +105230,7 @@
           "sha256": "db7b0cc05eaf16821741405f685de7404c53fc68c8870ea408076c4115337f94"
         }
       ],
-      "popularity": 10674,
+      "popularity": 10832,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/pkDex/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -105169,7 +105387,7 @@
           "sha256": "36e8dfe082adcc0229fe310f3a025525b3883ae0359cb1e45441b94a2080df28"
         }
       ],
-      "popularity": 5174,
+      "popularity": 5586,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/pkHouseLocalPokeBank/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -105233,7 +105451,7 @@
           "sha256": "5d1bf6fdd0af10cef842c7cc97caccb19746b80e85358b87f496ade541b62003"
         }
       ],
-      "popularity": 3447,
+      "popularity": 4350,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/PKSE/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -105297,7 +105515,7 @@
           "sha256": "9f97ace321447129f29b4958d5353a9d68672a2c5a468f542a3d33cef0d95971"
         }
       ],
-      "popularity": 444,
+      "popularity": 455,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/pkTeraRaidMapViewer/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -105702,7 +105920,7 @@
           "sha256": "80145f8790d8df06051cfe087d14a68c699f0912102a95a3148e177b3c8c208e"
         }
       ],
-      "popularity": 178,
+      "popularity": 275,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/PlayGuard/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -106101,7 +106319,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1104,
+      "popularity": 1107,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/CustomUI/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -106442,7 +106660,7 @@
           "sha256": "610c2941b64c231959dc0ad968bbba029b0fc3e3664c06f06c2821c4e4f7cd81"
         }
       ],
-      "popularity": 42460,
+      "popularity": 42734,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/pNES/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -107773,7 +107991,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1437,
+      "popularity": 1439,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/PongNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -108570,7 +108788,7 @@
           "sha256": null
         }
       ],
-      "popularity": 12022,
+      "popularity": 12065,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/postal/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -108851,7 +109069,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3194,
+      "popularity": 3203,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/powder-nx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -109040,7 +109258,7 @@
           "sha256": null
         }
       ],
-      "popularity": 9808,
+      "popularity": 9822,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/PowertoolsNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -109135,7 +109353,7 @@
           "sha256": null
         }
       ],
-      "popularity": 50254,
+      "popularity": 50384,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/pplay/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -109166,7 +109384,7 @@
           "sha256": "9296552c26d96c61f04d2aaf12f06f867cf59172b3748c1a4a97367c6361903f"
         }
       ],
-      "popularity": 260688,
+      "popularity": 262258,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ppsspp/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -109924,7 +110142,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1270,
+      "popularity": 1272,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/prodinfoenabler/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -110779,7 +110997,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 609,
+      "popularity": 826,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -110806,7 +111024,7 @@
           "sha256": "44af7f94709355bc5c7b9cef78e83d83583d04be6b151d5f4eec683d4163fffb"
         }
       ],
-      "popularity": 498,
+      "popularity": 501,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -110948,30 +111166,30 @@
       "updated_at": "2026-10-05T22:00:24+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5cleanup_v1.3.elf",
+      "id": "ps5-payloads-atlas:ps5cleanup_v1.4.elf",
       "platforms": [
         "ps5"
       ],
       "name": "PS5-Cleanup",
       "summary": "Clean up a jailbroken PS5 like new, no reinstall.",
       "author": "",
-      "version": "v1.3",
+      "version": "v1.4",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/xxbneutzernamexx/ps5-cleanup",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5cleanup_v1.3.elf",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.3/ps5cleanup_v1.3.elf",
-          "sha256": "4ea4a3f9cdef2ecf1760c443d1b77c9196cfbf704b2f60f604ac00fa0663418b"
+          "filename": "ps5cleanup_v1.4.elf",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/ps5cleanup_v1.4.elf",
+          "sha256": "b696f850b31dabd63b3942327a58c0ca65056bda8b3fe74c695e1792f80cb114"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-22T17:38:11+08:00"
+      "updated_at": "2026-11-29T01:50:13+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-date-time-sync.elf",
@@ -111000,30 +111218,30 @@
       "updated_at": "2026-08-24T22:44:14+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:disk-space-analyzer-v1.2.1.elf",
+      "id": "ps5-payloads-atlas:disk-space-analyzer-v1.3.1.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-disk-space-analyzer",
       "summary": "Disk Space Analyzer for PS5",
       "author": "",
-      "version": "v1.2.1",
+      "version": "v1.3.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/igorwojda/ps5-disk-space-analyzer",
       "downloads": [
         {
           "format": "elf",
-          "filename": "disk-space-analyzer-v1.2.1.elf",
-          "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.2.1/disk-space-analyzer-v1.2.1.elf",
-          "sha256": "e1e11e76226cb6c20bebb9f4145f6202e26ca00e2d28a5431d94d04e4e4da38a"
+          "filename": "disk-space-analyzer-v1.3.1.elf",
+          "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.3.1/disk-space-analyzer-v1.3.1.elf",
+          "sha256": "7ba21d0a4c657166220b40313ef65bbd741c90e222eb2f8a246f8d05d68a9f7a"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-30T03:47:14+08:00"
+      "updated_at": "2026-11-30T07:51:21+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-dump-forge-0.6.1-ps5.elf",
@@ -111754,30 +111972,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.0.7.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.0.10.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.0.7",
+      "version": "v13.0.10",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.0.7.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-13.0.7.elf",
-          "sha256": "1eca5d7702141d6ea7d3d80626cdd30fd1fdc420a651e9491335b6a841eaf5f6"
+          "filename": "ps5upload-13.0.10.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.10/ps5upload-13.0.10.elf",
+          "sha256": "1efef2b7784808e5f79e4391df2dbe781eb9127c4bca1c0c9020c82141275b57"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-30T02:38:55+08:00"
+      "updated_at": "2026-11-30T15:40:39+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -112051,7 +112269,7 @@
           "sha256": "2986e7ed26c8adaa729e9341fe22469fe8e8496b7c8407c40b3e4833d6011391"
         }
       ],
-      "popularity": 98685,
+      "popularity": 99134,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/psnes/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -126746,7 +126964,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1338,
+      "popularity": 1341,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/pusha/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -127151,7 +127369,7 @@
           "sha256": null
         }
       ],
-      "popularity": 14289,
+      "popularity": 14300,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/pynx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -127339,7 +127557,7 @@
           "sha256": null
         }
       ],
-      "popularity": 8664,
+      "popularity": 8713,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Q3ArenaNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -127898,7 +128116,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7784,
+      "popularity": 7792,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/QuakespasmNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -128395,7 +128613,7 @@
           "sha256": "244b9916a691e16ddf79f118edaa74634ce5a76ab85dcfd973a72d98242d09f5"
         }
       ],
-      "popularity": 162,
+      "popularity": 212,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ra-offline/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -129109,7 +129327,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1425,
+      "popularity": 1430,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/RandPlayNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -129266,7 +129484,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3301,
+      "popularity": 3306,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/rawgl/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -129423,7 +129641,7 @@
           "sha256": null
         }
       ],
-      "popularity": 9682,
+      "popularity": 9683,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/RCMReboot/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -129456,7 +129674,7 @@
           "sha256": null
         }
       ],
-      "popularity": 5873,
+      "popularity": 5876,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/RCMRebootInstant/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -129951,7 +130169,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7064,
+      "popularity": 7079,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/reboottopayloadswitch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -130444,7 +130662,7 @@
           "sha256": "0108b9f1a52ad49642f733e2dccab078619f51549a68e263cc7edcdd2f583cb4"
         }
       ],
-      "popularity": 397,
+      "popularity": 434,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/REDRIVER2/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -130998,7 +131216,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3562,
+      "popularity": 3566,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/REminiscence/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -131305,7 +131523,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7119,
+      "popularity": 7171,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/renpy-switch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -131431,7 +131649,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7623,
+      "popularity": 7646,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Reset-Parental-Controls-NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -131619,7 +131837,7 @@
           "sha256": null
         }
       ],
-      "popularity": 711,
+      "popularity": 713,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/residualvm/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -132024,7 +132242,7 @@
           "sha256": "3860d928db9717d0a41509ba08cc78b0b1240adf5c02e8960b6410ba1d85bea9"
         }
       ],
-      "popularity": 954618,
+      "popularity": 958005,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/RetroNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -132784,7 +133002,7 @@
           "sha256": "31b45d12f9a78ecf505f34f075e58b9e2b4d392df67b95612e2b0037fd5bb4c7"
         }
       ],
-      "popularity": 4151,
+      "popularity": 4208,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/RingRacers/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -133592,7 +133810,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1188,
+      "popularity": 1190,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/rocksndiamonds/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -135188,7 +135406,7 @@
           "sha256": "7c257ccaeb85536cb2d9db9855c2c0f0b75fe81e1eb6edd6a98421ca6533f3ad"
         }
       ],
-      "popularity": 0,
+      "popularity": 106,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/RUNE/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -136080,7 +136298,7 @@
           "sha256": "0170ad00f07feb6d3cfe0bab9993481857837c2dae140a09545e80b4617f8818"
         }
       ],
-      "popularity": 154334,
+      "popularity": 156596,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SaltyNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -136113,7 +136331,7 @@
           "sha256": "4c012524998f32cc00147698ea1b587019b6bb2116aece30e2b68e13a16e1461"
         }
       ],
-      "popularity": 35531,
+      "popularity": 36025,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SaltyNX-Tool/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -136208,7 +136426,7 @@
           "sha256": "700aafc5e45290f1d02179b6bb089e2ac53eced1703971338975213c3c676362"
         }
       ],
-      "popularity": 411,
+      "popularity": 461,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Sandboxels/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -137377,7 +137595,7 @@
           "sha256": "87b9faad1f3e3a9ac3ad9dce76c45689d6775c7db7e845e9c3f1b8e6bfe35a3b"
         }
       ],
-      "popularity": 4852,
+      "popularity": 4944,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ScratchEverywhere/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -137566,7 +137784,7 @@
           "sha256": null
         }
       ],
-      "popularity": 10098,
+      "popularity": 10107,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/screen-nx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -137661,7 +137879,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4082,
+      "popularity": 4090,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ScreenTester/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -137822,7 +138040,7 @@
           "sha256": "c0b3f1d0c41c840a5ba34459f8330d638dcc926e1b22336b015a730d8aa7cdda"
         }
       ],
-      "popularity": 32497,
+      "popularity": 32549,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/scummvm/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -137949,7 +138167,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1297,
+      "popularity": 1299,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/sdl_pong/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -138245,7 +138463,7 @@
           "sha256": null
         }
       ],
-      "popularity": 16120,
+      "popularity": 16164,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SDLPoP/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -138278,7 +138496,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2177,
+      "popularity": 2181,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SealedBite/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -138751,7 +138969,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2900,
+      "popularity": 2918,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Serious-Engine-TFE/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -138784,7 +139002,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2750,
+      "popularity": 2768,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Serious-Engine-TSE/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -139416,7 +139634,7 @@
           "sha256": null
         }
       ],
-      "popularity": 273,
+      "popularity": 275,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Shasciw/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -139610,7 +139828,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1339,
+      "popularity": 1345,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Shiromino/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -140137,7 +140355,7 @@
           "sha256": "553ce1f749bca0247b211a3ca884430580c5bf5204bac9f24c2c1507b69e2a9c"
         }
       ],
-      "popularity": 3205,
+      "popularity": 3239,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ShoWiFi/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -140846,7 +141064,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1942,
+      "popularity": 1952,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SimonNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -141128,7 +141346,7 @@
           "sha256": "896b9c1f4414edacc149445aef546e6129d6bc606e8fe5970cb620586706fc12"
         }
       ],
-      "popularity": 4800,
+      "popularity": 5192,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SimpleModAlchemist/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -141347,7 +141565,7 @@
           "sha256": "365f978cb5a867881b677fb629fec3e2480664e266fee12b3c363683e9d22a35"
         }
       ],
-      "popularity": 78432,
+      "popularity": 78899,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SimpleModDownloader/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -141380,7 +141598,7 @@
           "sha256": "ace860afe31286b9ff8569e040bd56d6c948ea094f889b67ab05f43144a527d6"
         }
       ],
-      "popularity": 77066,
+      "popularity": 77483,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SimpleModManager/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -141940,7 +142158,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7476,
+      "popularity": 7491,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SkyMM-NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -141973,7 +142191,7 @@
           "sha256": null
         }
       ],
-      "popularity": 38549,
+      "popularity": 38580,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SkyNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -142099,7 +142317,7 @@
           "sha256": "596ecb3da1f278be1109b26b0a6d117ce38324407aa4af8c0daecb33f595692e"
         }
       ],
-      "popularity": 180,
+      "popularity": 193,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SlayTheSwitch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -142690,7 +142908,7 @@
           "sha256": null
         }
       ],
-      "popularity": 421,
+      "popularity": 424,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Slinks-Adventure/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -142754,7 +142972,7 @@
           "sha256": null
         }
       ],
-      "popularity": 476,
+      "popularity": 478,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SlitherlinkNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -143351,7 +143569,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1587,
+      "popularity": 1590,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SMM2CourseInjector/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -143632,7 +143850,7 @@
           "sha256": null
         }
       ],
-      "popularity": 8687,
+      "popularity": 8704,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Snake/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -143919,7 +144137,7 @@
           "sha256": "45610abcfac68f00c5c870f68aef5167f4937f15b02cf1dfbd7d8cbcc0574415"
         }
       ],
-      "popularity": 269,
+      "popularity": 281,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SnakeNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -144352,7 +144570,7 @@
           "sha256": null
         }
       ],
-      "popularity": 30465,
+      "popularity": 30538,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/snes9x_2010/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -144383,7 +144601,7 @@
           "sha256": null
         }
       ],
-      "popularity": 31283,
+      "popularity": 31350,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/snes9x_2010_nx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -146040,7 +146258,7 @@
           "sha256": "a6d3abece9c3003a7b5c830216c7de0e655a405b34b8fc9ec2efa67417621190"
         }
       ],
-      "popularity": 60227,
+      "popularity": 60640,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/sonicroboblast2/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -146321,7 +146539,7 @@
           "sha256": null
         }
       ],
-      "popularity": 19002,
+      "popularity": 19065,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Sonic-CD/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -146354,7 +146572,7 @@
           "sha256": null
         }
       ],
-      "popularity": 43192,
+      "popularity": 43308,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Sonic3-AIR/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -147037,7 +147255,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3972,
+      "popularity": 3977,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/spacenx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -147467,7 +147685,7 @@
           "sha256": "acd0e0fb41dc635e12a34461921649861e21bc86db4802f58649a6a3a1d2cc0f"
         }
       ],
-      "popularity": 728,
+      "popularity": 781,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SpaceVue/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -147809,7 +148027,7 @@
           "sha256": "f98821ac8230f626c00d31ea349f3b05254729ee842bf48a0f035ee6fc0e11ac"
         }
       ],
-      "popularity": 64561,
+      "popularity": 71064,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/sphaira/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -148022,7 +148240,7 @@
           "sha256": "680ac141e342b62cd2318e6394cde56822ae4d300c2624495f473482fd4bed29"
         }
       ],
-      "popularity": 277,
+      "popularity": 376,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/sporegram/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -148055,7 +148273,7 @@
           "sha256": "a6fe83b0f8831e9cd5ef95b86a44bb0fa77486d7f8e4e20370b9b89a60e33bc3"
         }
       ],
-      "popularity": 1829,
+      "popularity": 2061,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SpotifySwitchRemote/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -148238,7 +148456,7 @@
           "sha256": "7570d94d7ae2d02c32247a072d4c6b6dafc4afb43b5cf3174a9483888a68daf5"
         }
       ],
-      "popularity": 6273,
+      "popularity": 6296,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SPSV/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -148761,7 +148979,7 @@
           "sha256": "b6790c041750569184d0842dadcfa3d7221adf135f219252c2b8fcccbb5abe73"
         }
       ],
-      "popularity": 21285,
+      "popularity": 21327,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SRB2Kart/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -148856,7 +149074,7 @@
           "sha256": "5d4b16116af594e1e30982fe752c5ebe2f6797af2a14688678b00922a58fe6c2"
         }
       ],
-      "popularity": 276,
+      "popularity": 291,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SSBot/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -148889,7 +149107,7 @@
           "sha256": "bef27082d3cafaa70c5c519c7b46713563ca94c3db8f4ca5cb1d028ae73fc57b"
         }
       ],
-      "popularity": 8036,
+      "popularity": 8180,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SSBUModManager/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -150221,7 +150439,7 @@
           "sha256": "99a1ee2e78d65560faef26a3a03311ab3bdf1d019c5476777dd4be1f7848dbb1"
         }
       ],
-      "popularity": 5174,
+      "popularity": 5192,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/stepmania-nx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -150596,7 +150814,7 @@
           "sha256": "f77edcc278204e23dfe2fd69078f3c6ddcb94eab810a1384336915d11d112d39"
         }
       ],
-      "popularity": 2310,
+      "popularity": 2577,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/StreamFinEX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -151058,7 +151276,7 @@
           "sha256": "e6ab197e23bcb3db79947f400acc729a49d4b6ccca886be2160c1ad57bbeb245"
         }
       ],
-      "popularity": 3354,
+      "popularity": 3369,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SuDokuL/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -151185,7 +151403,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1545,
+      "popularity": 1548,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SudokuNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -152246,7 +152464,7 @@
           "sha256": "7211c142a9e7605d10869959e2ca360ddcc1a484c87c6a40a6312512383b9039"
         }
       ],
-      "popularity": 34775,
+      "popularity": 34828,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/supermariowar-nx/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -152378,7 +152596,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3009,
+      "popularity": 3014,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/MethaneBros/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -152659,7 +152877,7 @@
           "sha256": null
         }
       ],
-      "popularity": 33004,
+      "popularity": 33040,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SuperModysseyLoader/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -152847,7 +153065,7 @@
           "sha256": "b7b9461777ed08f5e67836b9f03e408fd56ef9c42014cc20c410a19cc2b414ef"
         }
       ],
-      "popularity": 92,
+      "popularity": 114,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SuperSquatSim/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -153035,7 +153253,7 @@
           "sha256": "e8f580516a2fb1317dd7783accfbc3a3b3e67e53db584bb134c684e802c94ea6"
         }
       ],
-      "popularity": 5532,
+      "popularity": 5550,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Super-Haxagon/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -153477,7 +153695,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2502,
+      "popularity": 2520,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SuperTuxMilestone1/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -153789,7 +154007,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7224,
+      "popularity": 7228,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/svitch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -153853,7 +154071,7 @@
           "sha256": null
         }
       ],
-      "popularity": 68316,
+      "popularity": 68545,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Switch_90DNS_Tester/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -153886,7 +154104,7 @@
           "sha256": "7fb8bc43a3313b5b8ac761029616b501a3c57847440356dd927e9d0509b7beb3"
         }
       ],
-      "popularity": 686,
+      "popularity": 725,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchAssistant/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -153919,7 +154137,7 @@
           "sha256": "5bde06574be20258132367771a35079d8a3612e0950f47ac58d4d7b099afbfac"
         }
       ],
-      "popularity": 1863,
+      "popularity": 2792,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchFrameTap/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -153952,7 +154170,7 @@
           "sha256": null
         }
       ],
-      "popularity": 37966,
+      "popularity": 38051,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchFTPClient/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -153985,7 +154203,7 @@
           "sha256": "e7c68b8b2af29ef793742523c341271b5f82954de8a160980fae1009dbea4d3b"
         }
       ],
-      "popularity": 1106,
+      "popularity": 1649,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchHero/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154016,7 +154234,7 @@
           "sha256": "eebbb218d089669627473750766d1d5e9b19286228d31e13c69c90343a4040d7"
         }
       ],
-      "popularity": 19789,
+      "popularity": 20172,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchNotificationLED/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154047,7 +154265,7 @@
           "sha256": "ec9d3f012a00b83a427ccda47582ddbd3fe083137dc8eae5f16c6b14b4a14718"
         }
       ],
-      "popularity": 1120,
+      "popularity": 1131,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchP8/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154080,7 +154298,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4252,
+      "popularity": 4260,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/pong/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154144,7 +154362,7 @@
           "sha256": null
         }
       ],
-      "popularity": 14147,
+      "popularity": 14172,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/switch-smb-client/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154208,7 +154426,7 @@
           "sha256": null
         }
       ],
-      "popularity": 146246,
+      "popularity": 146695,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/switch-cheats-updater/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154239,7 +154457,7 @@
           "sha256": "64cda8ac15e6ab84ca1786715e45897cb8d69ed2cbbec2a0d3d4e99ac1c2cac0"
         }
       ],
-      "popularity": 11090,
+      "popularity": 11609,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/switchnewpipe/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154272,7 +154490,7 @@
           "sha256": null
         }
       ],
-      "popularity": 79328,
+      "popularity": 79699,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/switch-remote-play/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154305,7 +154523,7 @@
           "sha256": "d0f1ebdf676a84d8d6f907828ffda8cba7aa07293dbd45f3309c3818b2201475"
         }
       ],
-      "popularity": 17357,
+      "popularity": 17479,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/switch-time/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154338,7 +154556,7 @@
           "sha256": "960f5a4a7779af4c4a117470c844f693add294b253aa4c99d74b0d1ab5c5ee6c"
         }
       ],
-      "popularity": 1122,
+      "popularity": 1245,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchCast/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154371,7 +154589,7 @@
           "sha256": "da420ea12a081798ee1c09123867d54a801484ab6900019763c978e7567ac3fe"
         }
       ],
-      "popularity": 0,
+      "popularity": 194,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchDeck/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154404,7 +154622,7 @@
           "sha256": "86cbde77940c5a8550b23dd766b67ff8714becb5b8ee57986fb95e1ed2697359"
         }
       ],
-      "popularity": 61388,
+      "popularity": 62405,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Switchfin/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154468,7 +154686,7 @@
           "sha256": "9e12fe61bd628d7c2c5f1ff09639632a9ea6f3a65b325cfa569bbc0af4f09731"
         }
       ],
-      "popularity": 1549,
+      "popularity": 1619,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchFishingDemo/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154501,7 +154719,7 @@
           "sha256": null
         }
       ],
-      "popularity": 17695,
+      "popularity": 17709,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/switchident-GUI/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154532,7 +154750,7 @@
           "sha256": null
         }
       ],
-      "popularity": 9128,
+      "popularity": 9140,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/switchident-console/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154565,7 +154783,7 @@
           "sha256": "eb42de191b9320ddb2992fcbe0f0b1fe6e492fad9c3252c080a1b0d87d05d607"
         }
       ],
-      "popularity": 939,
+      "popularity": 1189,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchInfoNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154660,7 +154878,7 @@
           "sha256": "d9020e2b0bad6d92bed9be6b480d9f5b1cb656f55e6fa86f1bbaf1ef2432fee9"
         }
       ],
-      "popularity": 335,
+      "popularity": 340,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchLanController/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154693,7 +154911,7 @@
           "sha256": "00c3128d9323b354a1fbbfa270e8b472eb87da0181912cdec2b5f10560d53cca"
         }
       ],
-      "popularity": 449,
+      "popularity": 899,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchnoteStudio/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154724,7 +154942,7 @@
           "sha256": null
         }
       ],
-      "popularity": 5616,
+      "popularity": 5624,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchPresence-Rewritten/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154757,7 +154975,7 @@
           "sha256": null
         }
       ],
-      "popularity": 436,
+      "popularity": 438,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchSlide/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154788,7 +155006,7 @@
           "sha256": null
         }
       ],
-      "popularity": 490,
+      "popularity": 491,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/switchstrobe/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154821,7 +155039,7 @@
           "sha256": "ef1f3a381ead48dea9d6860158ac8c595f0d4b1408758021779c977c7d3be77f"
         }
       ],
-      "popularity": 2566,
+      "popularity": 2606,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchVerifier/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -154885,7 +155103,7 @@
           "sha256": "28f1b0badaad2fef16ffc7bdcfdebaad2b18b85d5dc08c82b3528c921acb99e1"
         }
       ],
-      "popularity": 7530,
+      "popularity": 7746,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchWave/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -155103,7 +155321,7 @@
           "sha256": "0eefae05ce08054706389d615afb09cde4120d23f734ab129184ed8bf6207252"
         }
       ],
-      "popularity": 245728,
+      "popularity": 247721,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/sys-clk/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -155136,7 +155354,7 @@
           "sha256": null
         }
       ],
-      "popularity": 24445,
+      "popularity": 24532,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/sys-clk-Editor/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -155167,7 +155385,7 @@
           "sha256": "723ea1b924809b92e9b493be80a7f23b34d61e2f247b5208b993f48d0fe066a7"
         }
       ],
-      "popularity": 79955,
+      "popularity": 81753,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/syscon1x2024/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -155262,7 +155480,7 @@
           "sha256": "dc932e652b893d78c380ba64e75a40df999cdbd4051d80cc0bad33ff998e32cc"
         }
       ],
-      "popularity": 128761,
+      "popularity": 129553,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SysDVR/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -155514,7 +155732,7 @@
           "sha256": null
         }
       ],
-      "popularity": 760,
+      "popularity": 764,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/SystemShock/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -155609,7 +155827,7 @@
           "sha256": null
         }
       ],
-      "popularity": 505,
+      "popularity": 507,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/T-Rekt-NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -155766,7 +155984,7 @@
           "sha256": null
         }
       ],
-      "popularity": 20431,
+      "popularity": 20485,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Taisei/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -155799,7 +156017,7 @@
           "sha256": "bd8b93b59d5dbb4dcda97953811ec96fad9627a0426a86c587aa9946856225c6"
         }
       ],
-      "popularity": 507,
+      "popularity": 550,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/taisei/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -156016,7 +156234,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1929,
+      "popularity": 1934,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/TamatoolNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -157272,7 +157490,7 @@
           "sha256": null
         }
       ],
-      "popularity": 170,
+      "popularity": 171,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/test-pkg/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -157894,7 +158112,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4037,
+      "popularity": 4051,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/TetrisNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -157927,7 +158145,7 @@
           "sha256": null
         }
       ],
-      "popularity": 4336,
+      "popularity": 4340,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/tetrisswitch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -161152,7 +161370,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1043,
+      "popularity": 1044,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/tictactoe/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -161183,7 +161401,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3338,
+      "popularity": 3349,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/TicTacToeNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -161341,7 +161559,7 @@
           "sha256": null
         }
       ],
-      "popularity": 395,
+      "popularity": 397,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/TIL-NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -161778,7 +161996,7 @@
           "sha256": "4bd57598b3e70ef0174d5f4035d954b5b1a15ab5c2c21572efaa7b2416e000c1"
         }
       ],
-      "popularity": 873,
+      "popularity": 892,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/TimerNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -162803,7 +163021,7 @@
           "sha256": "956e1ea33629dbefbda0607b2c466629f47fa2b57b81f90509b58d5bbcb129f8"
         }
       ],
-      "popularity": 6808,
+      "popularity": 6982,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/TomoToolNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -163234,7 +163452,7 @@
           "sha256": "6a25e1353ff8a31408c21371effbfeeb938dfdfdb9aaf508ffcbbab9796fb367"
         }
       ],
-      "popularity": 39027,
+      "popularity": 39084,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/TotKUnexplored/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -163327,7 +163545,7 @@
           "sha256": null
         }
       ],
-      "popularity": 616,
+      "popularity": 621,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/touch-screen/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -163949,7 +164167,7 @@
           "sha256": "f44eaaab9d94042dd129dc52e0822467193802bbc68bd64e049390cb724045b7"
         }
       ],
-      "popularity": 2277,
+      "popularity": 2586,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/TranslateNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -164435,7 +164653,7 @@
           "sha256": null
         }
       ],
-      "popularity": 335,
+      "popularity": 341,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/TriPeaks/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -164499,7 +164717,7 @@
           "sha256": null
         }
       ],
-      "popularity": 795,
+      "popularity": 799,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Triplane_Turmoil/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -164689,7 +164907,7 @@
           "sha256": "75dd8466f566ac9f906cacc52945ac9a47d632399daa508dc0ddc057eb28bd0e"
         }
       ],
-      "popularity": 3908,
+      "popularity": 3918,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Trogdor-Reburninated/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -165107,6 +165325,49 @@
       "updated_at": "2006-11-27"
     },
     {
+      "id": "universal-db:aidp2/tssm-ports",
+      "platforms": [
+        "3ds"
+      ],
+      "name": "TSSM Dehydrated",
+      "summary": "An unofficial New 3DS port of The SpongeBob SquarePants Movie Videogame, built on its matching decompilation. Bring your own game files.",
+      "author": "aidp2",
+      "version": "dehydrated-0.9.5",
+      "license": "Creative Commons Zero v1.0 Universal",
+      "icon_url": "https://raw.githubusercontent.com/aidp2/tssm-ports/3ds/dist/3ds/cia_icon.png",
+      "release_url": "https://github.com/aidp2/tssm-ports/releases",
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "TSSM-Dehydrated-0.9.6-Windows-32bit.zip",
+          "url": "https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.6-Windows-32bit.zip",
+          "size": 5133413
+        },
+        {
+          "format": "zip",
+          "filename": "TSSM-Dehydrated-0.9.6-Windows.zip",
+          "url": "https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.6-Windows.zip",
+          "size": 5564583
+        },
+        {
+          "format": "3dsx",
+          "filename": "TSSM-Dehydrated-0.9.7-3DS.3dsx",
+          "url": "https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.7-3DS.3dsx",
+          "size": 7235980
+        },
+        {
+          "format": "cia",
+          "filename": "TSSM-Dehydrated-0.9.7-3DS.cia",
+          "url": "https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.7-3DS.cia",
+          "size": 4715456
+        }
+      ],
+      "source": "Universal-DB",
+      "source_url": "https://db.universal-team.net/",
+      "license_url": null,
+      "updated_at": "2026-11-21T16:07:24Z"
+    },
+    {
       "id": "vitadbtoo-psp:2020",
       "platforms": [
         "psp"
@@ -165163,7 +165424,7 @@
           "sha256": "98a0f25af14fb8345be494900813d90a4cc7dc8044e43e33d048cf07a0e609fa"
         }
       ],
-      "popularity": 2211,
+      "popularity": 2222,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Tsukihime/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -165320,7 +165581,7 @@
           "sha256": "0585d7d66823f9e798b65cb2c0f3ec593a427ac6fcb5b1aa9e6c62fe0299f8ea"
         }
       ],
-      "popularity": 21444,
+      "popularity": 21742,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/TsVitch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -165508,7 +165769,7 @@
           "sha256": "97ce8f65257c6667d80591c9b1d014b7202634b610f318c49f57a5f4829a30ad"
         }
       ],
-      "popularity": 42082,
+      "popularity": 42124,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Turnips/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -165963,7 +166224,7 @@
           "sha256": "cd2e5fa590d75fb5cb0f09550440cabb2e6c51b8e1b19bb886eb056964695c57"
         }
       ],
-      "popularity": 2197,
+      "popularity": 2543,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/twiNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -165977,13 +166238,13 @@
       ],
       "name": "TwitchWii",
       "summary": "Unofficial Twitch client for the Nintendo Wii",
-      "description": "Watch Twitch live streams and videos on your Wii. Browse a live home grid and a category catalog, search for channels, open a channel page, play recent VODs, and use live chat (read anonymously, or write when signed in).\n\nSign in with a QR code (Twitch Device Code Grant). The session is saved on SD, or on USB if no SD is present, and can be refreshed or signed out from Settings. Follow and Subscribe open a QR code to the official Twitch page on your phone; the Wii does not make payments or change follows by itself. VODs play from the beginning; there is no seek or resume. 4:3 and 16:9 are supported.\n\nThe interface is available in English, Spanish, French, German, Italian, Dutch, Portuguese (Brazil), Japanese, Simplified and Traditional Chinese, and Korean. It is picked from the console language and can be changed in Settings; the choice is saved on SD or USB.\n\nAn optional companion server (server/twitchwii_server.py) can run on a PC on your network. Enter its IP in Settings to use HTTP proxy or transcoded playback. Without a server, the Wii talks to Twitch over HTTPS for thumbnails, avatars, box art, banners, public VODs, and chat.\n\nControls: Wii Remote pointer and buttons, including the D-Pad. A Classic Controller, a GameCube controller, and a USB keyboard are also supported.\n\nThis is an unofficial fan project, not affiliated with or endorsed by Twitch Interactive, Inc. or Nintendo. Intro music: Claude Debussy, Reverie, performed by David Hernando Vitores (CC BY-SA 4.0, Wikimedia Commons). CJK glyph subset from Noto Sans CJK (SIL OFL 1.1). Licensed under GPL-3.0.",
+      "description": "Watch Twitch live streams and videos on your Wii. Browse a live home grid and a category catalog, search for channels, open a channel page, play recent VODs, watch a channel's most popular clips, and use live chat (read anonymously, or write when signed in). An active channel poll is shown at the top of the chat with live results (read-only). Use the D-Pad to pick an option and A to open a QR code and vote on twitch.tv from your phone; the Wii does not vote.\n\nSign in with a QR code (Twitch Device Code Grant). The session is saved on SD, or on USB if no SD is present, and can be refreshed or signed out from Settings. Follow and Subscribe open a QR code to the official Twitch page on your phone; the Wii does not make payments or change follows by itself. VODs play from the beginning; there is no seek or resume. 4:3 and 16:9 are supported.\n\nThe interface is available in English, Spanish, French, German, Italian, Dutch, Portuguese (Brazil), Japanese, Simplified and Traditional Chinese, and Korean. It is picked from the console language and can be changed in Settings; the choice is saved on SD or USB.\n\nAn optional companion server (server/twitchwii_server.py) can run on a PC on your network. Enter its IP in Settings to use HTTP proxy or transcoded playback. Without a server, the Wii talks to Twitch over HTTPS for thumbnails, avatars, box art, banners, public VODs, and chat.\n\nControls: Wii Remote pointer and buttons, including the D-Pad. A Classic Controller, a GameCube controller, and a USB keyboard are also supported.\n\nThis is an unofficial fan project, not affiliated with or endorsed by Twitch Interactive, Inc. or Nintendo. Intro music: Claude Debussy, Reverie, performed by David Hernando Vitores (CC BY-SA 4.0, Wikimedia Commons). CJK glyph subset from Noto Sans CJK (SIL OFL 1.1). Licensed under GPL-3.0.",
       "categories": [
         "multimedia"
       ],
       "requirements": "wii · Wii Remote · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
       "author": "tobais200",
-      "version": "1.1",
+      "version": "1.2",
       "title_id": "000100014E371748",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/TwitchWii/icon.png",
@@ -165993,14 +166254,14 @@
           "format": "zip",
           "filename": "TwitchWii.zip",
           "url": "https://hbb1.oscwii.org/api/contents/TwitchWii/TwitchWii.zip",
-          "size": 3525024
+          "size": 3545943
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-26T00:00:00+00:00"
+      "updated_at": "2026-11-28T00:00:00+00:00"
     },
     {
       "id": "universal-db:MechanicalDragon0687/TWLFix-CFW",
@@ -166426,7 +166687,7 @@
           "sha256": null
         }
       ],
-      "popularity": 8970,
+      "popularity": 8985,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/uae4all2/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -166803,7 +167064,7 @@
           "sha256": "bed18a008935e1e17a041a814e69ba345d8d5fccf4e72c791fe9bd8bbe509b66"
         }
       ],
-      "popularity": 64028,
+      "popularity": 64488,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/uLaunch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -167022,7 +167283,7 @@
           "sha256": "ac4136a90cb1ff1a4594dd6987a58bda9c480e04d6c8b169bb1e67843c64da40"
         }
       ],
-      "popularity": 26151,
+      "popularity": 26238,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/UltimateTrainingModpack/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -167117,7 +167378,7 @@
           "sha256": "6e9033530662f843c720f76371e22798a4fcfe6bd6b3fbd5c8b9e281e264a89a"
         }
       ],
-      "popularity": 96517,
+      "popularity": 100613,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/UltrahandOverlay/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -167644,7 +167905,7 @@
           "sha256": "9366480d867053e70ea945164ed8d2b9b9df8cd60ab8b282a594fd1404052dc5"
         }
       ],
-      "popularity": 445,
+      "popularity": 454,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/UMSDPong/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -168054,7 +168315,7 @@
           "sha256": null
         }
       ],
-      "popularity": 693,
+      "popularity": 696,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Unlucky/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -168521,7 +168782,7 @@
           "sha256": null
         }
       ],
-      "popularity": 20793,
+      "popularity": 20838,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Untitled/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -168864,7 +169125,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7943,
+      "popularity": 7964,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/UpThemAll/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -169214,7 +169475,7 @@
           "sha256": null
         }
       ],
-      "popularity": 6259,
+      "popularity": 6267,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/useless/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -169805,7 +170066,7 @@
           "sha256": null
         }
       ],
-      "popularity": 455,
+      "popularity": 460,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Vanilla-Conquer/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -169989,7 +170250,7 @@
           "sha256": null
         }
       ],
-      "popularity": 784,
+      "popularity": 787,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Vapor_spec/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -170145,7 +170406,7 @@
           "sha256": null
         }
       ],
-      "popularity": 11425,
+      "popularity": 11433,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/vba-next/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -170176,7 +170437,7 @@
           "sha256": null
         }
       ],
-      "popularity": 35627,
+      "popularity": 35655,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/VBA_NEXT/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -170740,7 +171001,7 @@
           "sha256": "825e32fa54382044bf86f0445df464268a772050128ce9f21d3be07cce4986d3"
         }
       ],
-      "popularity": 31413,
+      "popularity": 31491,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/vgedit/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -170773,7 +171034,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2951,
+      "popularity": 2959,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/VGMplayerNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -171396,7 +171657,7 @@
           "sha256": null
         }
       ],
-      "popularity": 2360,
+      "popularity": 2363,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/jaguar/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -177318,7 +177579,7 @@
           "sha256": null
         }
       ],
-      "popularity": 770,
+      "popularity": 776,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/VoyagerNX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -177380,7 +177641,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1358,
+      "popularity": 1361,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/nx-vr/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -178450,7 +178711,7 @@
           "sha256": "8d41894869ce691826dd2d3cc92a57546d1a822dc6f58fcd77348d0b2f00bfea"
         }
       ],
-      "popularity": 117,
+      "popularity": 124,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/WarnelChawpiovs/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -179089,7 +179350,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1751,
+      "popularity": 1758,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Whats-in-the-box-NX/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -179712,6 +179973,38 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2019-09-28T00:00:00+00:00"
+    },
+    {
+      "id": "open-shop-channel-wii:wii-mobiclip-player",
+      "platforms": [
+        "wii"
+      ],
+      "name": "Wii Mobiclip Player",
+      "summary": "Play Mobiclip, THP, and Flipnote videos",
+      "description": "A Wii homebrew app that\nplays Wii Mobiclip files directly on hardware. No transcoding is used, every video is\ndecoded on the Wii. It supports ADPCM, FastAudio, PCM, and Vorbis audio, plus\nTHP video and PPM/KWZ Flipnote animations.\n\nSupported controllers include Wii Remote, Classic Controller, GameCube\nController, Wii U GamePad, Wii U Pro Controller, and wired DualShock 3.\n\nControls:\n\nBrowser:\n- +Control Pad Up/Down - move selection\n- A - open folder / play file\n- B - parent folder\n- HOME - exit\n\nDuring playback:\n- A / + - pause / resume\n- B / HOME - stop, back to browser",
+      "categories": [
+        "multimedia"
+      ],
+      "requirements": "wii · vwii · wii_mini · Wii Remote · Classic Controller · GameCube Controller · SDHC",
+      "author": "quatric",
+      "version": "1.3",
+      "title_id": "000100014EAC41B3",
+      "license": null,
+      "icon_url": "https://hbb1.oscwii.org/api/contents/wii-mobiclip-player/icon.png",
+      "release_url": null,
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "wii-mobiclip-player.zip",
+          "url": "https://hbb1.oscwii.org/api/contents/wii-mobiclip-player/wii-mobiclip-player.zip",
+          "size": 427189
+        }
+      ],
+      "source": "Open Shop Channel",
+      "source_url": "https://oscwii.org/",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-19T00:00:00+00:00"
     },
     {
       "id": "open-shop-channel-wii:WiiModLite",
@@ -180382,6 +180675,38 @@
       "updated_at": "2013-08-05T00:00:00+00:00"
     },
     {
+      "id": "open-shop-channel-wii:wiicam",
+      "platforms": [
+        "wii"
+      ],
+      "name": "WiiCam",
+      "summary": "USB Camera Application",
+      "description": "Take photos and record video with a USB camera. It can record sound, too.\n\nIn testing, sound works at every resolution. However, it only stays available at the size the camera first opened with. To record sound at another size, restart WiiCam; the menu tells you when.\n\nAfter a photo, or a video stopped with A, a review page opens: 1 plays the video back, and Minus twice deletes it.\n\nChoose a size from 160 x 120 up to 848 x 480 (depending on the camera), set a 3, 5 or 10 second photo timer, or refresh the camera source from the menu.\n\nPhotos are saved to SD:/DCIM/100WC04 and videos to SD:/wc04-camera/videos. Videos are AVI files limited to 60 seconds or 128 MiB. Photos and videos can be viewed and edited in the Photo Channel.\n\nRequires IOS58 and an SD card to save.\n\nTested with the Ubisoft / Hercules WC04 camera (photos and silent video) and a W2 webcam, USB ID 0c45:6366 (photos, video and sound at every size). Other UVC 1.0 MJPEG cameras may work.",
+      "categories": [
+        "utilities"
+      ],
+      "requirements": "wii · wii_mini · Wii Remote · SDHC",
+      "author": "cmyksoda",
+      "version": "1.0.0-beta",
+      "title_id": "000100014E680723",
+      "license": null,
+      "icon_url": "https://hbb1.oscwii.org/api/contents/wiicam/icon.png",
+      "release_url": null,
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "wiicam.zip",
+          "url": "https://hbb1.oscwii.org/api/contents/wiicam/wiicam.zip",
+          "size": 602650
+        }
+      ],
+      "source": "Open Shop Channel",
+      "source_url": "https://oscwii.org/",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-10-21T00:00:00+00:00"
+    },
+    {
       "id": "open-shop-channel-wii:wiicolem",
       "platforms": [
         "wii"
@@ -180535,7 +180860,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1360,
+      "popularity": 1364,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/wiiero/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -182105,7 +182430,7 @@
           "sha256": "56141ceaf56507ce883db1974837920e47596475475460ddd62e3878f125c22e"
         }
       ],
-      "popularity": 37821,
+      "popularity": 38086,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/wiliwili/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -182727,7 +183052,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3618,
+      "popularity": 3622,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/Wolf4SDL-Switch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -183039,7 +183364,7 @@
           "sha256": "8778c3a683cc6c9c39ea30da947220397cb9d329596fb3935b2d9d5a456c8da4"
         }
       ],
-      "popularity": 1266,
+      "popularity": 1325,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/WookReadercomics/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -184159,7 +184484,7 @@
           "sha256": null
         }
       ],
-      "popularity": 13066,
+      "popularity": 13083,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/xash3d-switch/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -184192,7 +184517,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3516,
+      "popularity": 3519,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/xash3d-switch_Blue_Shift/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -184225,7 +184550,7 @@
           "sha256": null
         }
       ],
-      "popularity": 3311,
+      "popularity": 3314,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/xash3d-switch_Opposing_Force/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -184258,7 +184583,7 @@
           "sha256": null
         }
       ],
-      "popularity": 568,
+      "popularity": 572,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/xash3d-switch-decay/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -184291,7 +184616,7 @@
           "sha256": null
         }
       ],
-      "popularity": 643,
+      "popularity": 646,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/xash3d-switch-dmc/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -185043,7 +185368,7 @@
           "sha256": null
         }
       ],
-      "popularity": 1674,
+      "popularity": 1679,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/xrick/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -185412,7 +185737,7 @@
           "sha256": null
         }
       ],
-      "popularity": 7269,
+      "popularity": 7270,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/yallarenuts/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -185690,7 +186015,7 @@
           "sha256": "615dc14622979e658d6b46543617aad0d1e108d9632bb5ec4969e1faf5a67451"
         }
       ],
-      "popularity": 3199,
+      "popularity": 3564,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/YamaNXTurkishPatcher/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -186470,7 +186795,7 @@
           "sha256": "72a8c27a0bfe40ead5bbc1d20240382eafe849709f60a45acd86f6fef9909058"
         }
       ],
-      "popularity": 2629,
+      "popularity": 4368,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/YTBPlayer/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -186964,7 +187289,7 @@
           "sha256": "7b59ba367e85e1374b7d4d3456d6a08273c85958245e9e863dc8e3c339018134"
         }
       ],
-      "popularity": 378,
+      "popularity": 540,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ZeldaSaveEditor/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -187690,7 +188015,7 @@
           "sha256": "b85dccda1e449619ea3125242639a0489df163edc85e1e213c3fa92aab6359fc"
         }
       ],
-      "popularity": 122,
+      "popularity": 144,
       "manifest_url": "https://switch.cdn.fortheusers.org/packages/ZERODROID/manifest.install",
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
@@ -188440,6 +188765,38 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2026-11-07T12:01:00+08:00"
+    },
+    {
+      "id": "open-shop-channel-wii:typeshot",
+      "platforms": [
+        "wii"
+      ],
+      "name": "ZType",
+      "summary": "ZType typing shooter for Wii",
+      "description": "A Wii port of ZType with USB keyboard support. Type falling words to shoot them down with plasma cannons and EMP shockwaves.",
+      "categories": [
+        "games"
+      ],
+      "requirements": "wii · vwii · wii_mini · Wii Remote · USB Keyboard · SDHC",
+      "author": "quatric",
+      "version": "1.3.0",
+      "title_id": "000100014E561413",
+      "license": null,
+      "icon_url": "https://hbb1.oscwii.org/api/contents/typeshot/icon.png",
+      "release_url": null,
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "typeshot.zip",
+          "url": "https://hbb1.oscwii.org/api/contents/typeshot/typeshot.zip",
+          "size": 6527587
+        }
+      ],
+      "source": "Open Shop Channel",
+      "source_url": "https://oscwii.org/",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-10-13T00:00:00+00:00"
     },
     {
       "id": "vitadbtoo-vita:478",
