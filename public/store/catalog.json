@@ -6144,7 +6144,7 @@
       "added_at": "2026-09-09",
       "summary": "GUI for chiaki-ng",
       "author": "xlanor",
-      "version": "0.7.0",
+      "version": "1.0.5",
       "license": "Affero GPLv3",
       "icon_url": null,
       "release_url": "https://github.com/xlanor/akira",
@@ -6154,7 +6154,7 @@
           "filename": "Akira.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/Akira/manifest.install",
           "size": 27035,
-          "sha256": "addb9c32a00ad0ed929de63d800156c68ad71eff7e81ca4557b7fbd90dbaf9e6"
+          "sha256": "4760bef12d718c181e69d20aafa0e52336db46c0c0467b7ec20da71b8ad5fdc2"
         }
       ],
       "popularity": 4349,
@@ -6162,7 +6162,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-01"
     },
     {
       "id": "vitadbtoo-psp:1944",
@@ -9594,7 +9594,7 @@
       "name": "ARK-5",
       "summary": "Custom firmware for PSP and the PSVita ePSP.",
       "author": "PSP-Arkfive",
-      "version": "Nightly 2026-11-30",
+      "version": "Nightly 2026-12-01",
       "title_id": null,
       "description": "Custom firmware for PSP and the PSVita ePSP.",
       "requirements": "",
@@ -9607,8 +9607,8 @@
           "format": "zip",
           "filename": "ARK-5.zip",
           "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
-          "size": 348152,
-          "md5": "8d4aeab673cfac90a28820a24434b12b"
+          "size": 350737,
+          "md5": "f9f8cd81d58041cfd9f8444bb2a07478"
         }
       ],
       "popularity": 0,
@@ -11329,10 +11329,10 @@
       "name": "aurorachat for Wii U",
       "categories": [],
       "description": "A chatting application originally for the Nintendo 3DS and 2DS systems, now on Wii U.\n\nTo use the app, create an account or log in to an existing one.\nUsers can send and receive real-time messages online. All messages are moderated, and users are expected to follow the rules. The Code of Conduct is available in the GitHub repository.",
-      "added_at": "2026-11-11",
+      "added_at": "2026-09-04",
       "summary": "A chatting application.",
       "author": "Unitendo",
-      "version": "7.1-r1",
+      "version": "7.1",
       "license": "MIT",
       "icon_url": null,
       "release_url": "https://github.com/Unitendo/aurorachat-wiiu",
@@ -11341,8 +11341,8 @@
           "format": "hbas",
           "filename": "aurorachatforWiiU.hbas",
           "url": "https://wiiu.cdn.fortheusers.org/packages/aurorachatforWiiU/manifest.install",
-          "size": 10984,
-          "sha256": "f857cb417dafaa3d374e854ecd96e193adda097e48907a184ec600b70878e11c"
+          "size": 10983,
+          "sha256": "356a7b917f1004bcfd76694e951f70285038c9207344cddc00c68ba1590c07da"
         }
       ],
       "popularity": 2742,
@@ -11350,7 +11350,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
       "license_url": null,
-      "updated_at": "2026-11-12"
+      "updated_at": "2026-12-01"
     },
     {
       "id": "universal-db:googtendo/aurorachat-3ds",
@@ -26580,7 +26580,7 @@
           "format": "3dsx",
           "filename": "ClassiCube-3ds.3dsx",
           "url": "https://cdn.classicube.net/client/latest/ClassiCube-3ds.3dsx",
-          "size": 783872
+          "size": 783844
         },
         {
           "format": "cia",
@@ -26697,13 +26697,13 @@
       ],
       "name": "CleanRip",
       "summary": "Wii/GC Disc Ripper Tool",
-      "description": "\n    A tool to backup your Gamecube/Wii Discs via IOS58\n    Features:\n    - FAT/NTFS\n    - USB 2.0 support\n    - Front SD support\n    - BCA Dumping\n    - Redump.org Rip Verification (via gc-forever.com)\n    Requirements:\n    - Wii\n    - Wii/GC Controller\n    - USB or SD storage device (>1.35GB free space)\n",
+      "description": "\n    A tool to backup your Gamecube/Wii Discs via IOS58\n    Features:\n    - FAT/NTFS\n    - USB 2.0 support\n    - Front SD support\n    - BCA Dumping\n    - Redump.info Rip Verification (via gc-forever.com)\n    Requirements:\n    - Wii\n    - Wii/GC Controller\n    - USB or SD storage device (>1.35GB to 8GB of free space minimum)\n",
       "categories": [
         "utilities"
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote · GameCube Controller · SDHC",
       "author": "emu_kidid",
-      "version": "2.4",
+      "version": "2.4.1",
       "title_id": "000100014E0E2B53",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/CleanRip/icon.png",
@@ -26713,14 +26713,14 @@
           "format": "zip",
           "filename": "CleanRip.zip",
           "url": "https://hbb1.oscwii.org/api/contents/CleanRip/CleanRip.zip",
-          "size": 542080
+          "size": 560184
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-02-02T00:00:00+00:00"
+      "updated_at": "2026-12-01T20:42:23+00:00"
     },
     {
       "id": "vitadbtoo-psp:4306",
@@ -48805,10 +48805,10 @@
         "games"
       ],
       "description": "Enjoy the Psych Engine 1.0.4 experience on your Nintendo Switch!\n\nYou must always open the game from an official game (usually by holding the R button while launching a game from the HOME menu).\n\nInstalling mods:\n\nInstalling mods on Switch Funkin' is easy. Once you open the game at least once, on your SD card, inside the \"switch\" folder, you will see a new folder called \"Switch-Funkin\" Inside it, you will find the “mods” folder, which works exactly the same as normal Psych Engine.",
-      "added_at": "2026-09-02",
+      "added_at": "2026-11-30",
       "summary": "Real FNF' for Nintendo Switch, why not?",
       "author": "Slushi",
-      "version": "1.2.0",
+      "version": "2.0.0",
       "license": "Apache v2",
       "icon_url": null,
       "release_url": "https://github.com/Slushi-Github/Switch-Funkin",
@@ -48817,8 +48817,8 @@
           "format": "hbas",
           "filename": "FNFSwitchFunkin.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/FNFSwitchFunkin/manifest.install",
-          "size": 370462,
-          "sha256": "4e1fa927bd9bc67605573429119558dbdf8acaf684c62150b4b94ab8f713ceb9"
+          "size": 58323,
+          "sha256": "bab9ccbad775da70518c24ce55245cec6015373c75e393ab53a7bc5a24237a97"
         }
       ],
       "popularity": 9499,
@@ -48826,7 +48826,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-09-17"
+      "updated_at": "2026-12-01"
     },
     {
       "id": "hbas-switch:FNFVSliceNX",
@@ -58326,10 +58326,10 @@
         "games"
       ],
       "description": "NOTE: Halo's game data is not included. Put an Xbox disc image of Halo: Combat Evolved (any version, .iso or .xiso) on the SD card as /switch/halo/halo.iso; the game unpacks its maps folder from it on the first start (about 1.7 GB on the card, a few minutes). Or put the disc's maps folder at /switch/halo/maps yourself.\n\nHalo: Combat Evolved on the Switch, built from the decompilation of the Xbox game: the campaign, split-screen and online multiplayer, Halo Custom Edition maps (in /switch/halo/custom_maps), gyro aiming, and the game's own renderer on deko3d at up to 1080p docked.\n\nSaves go in /switch/halo/save and the settings in /switch/halo/config.toml. The game updates itself from its GitHub releases when a new build is out.",
-      "added_at": "2026-11-15",
+      "added_at": "2026-11-30",
       "summary": "Halo: Combat Evolved, built from the decompilation of the Xbox game. Needs your own disc image.",
       "author": "thelinkin3000",
-      "version": "build-143",
+      "version": "build-144",
       "license": "AGPL-3.0-or-later",
       "icon_url": null,
       "release_url": "https://github.com/thelinkin3000/halo-ce-universal",
@@ -58338,8 +58338,8 @@
           "format": "hbas",
           "filename": "halo-ce-universal.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/halo-ce-universal/manifest.install",
-          "size": 35152,
-          "sha256": "f2d638c16f6fe756de65cdf6412a9dc8301ee9eca8acaea73ddd44b495960f7c"
+          "size": 36772,
+          "sha256": "382fa5b89e93eb0fe529a84640c2f8afe40106f3acd5cc468e3fded4d92819f6"
         }
       ],
       "popularity": 902,
@@ -58347,7 +58347,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-01"
     },
     {
       "id": "vitadbtoo-psp:2119",
@@ -66888,7 +66888,7 @@
       "name": "Jazz² Resurrection",
       "summary": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "author": "deathkiller",
-      "version": "Nightly 2026-11-28 (54245c2)",
+      "version": "Nightly 2026-11-30 (00172c1)",
       "title_id": "JAZZ20000",
       "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -66901,8 +66901,8 @@
           "format": "vpk",
           "filename": "jazz2-resurrection.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
-          "size": 9047854,
-          "md5": "c29a0c585d3c95d20a17bf31624d3f09"
+          "size": 9107156,
+          "md5": "ba22e7cc31e441bd09e06a146e69ecc0"
         }
       ],
       "popularity": 0,
@@ -71138,7 +71138,7 @@
       "name": "kstuff-ng",
       "summary": "",
       "author": "",
-      "version": "v1.00",
+      "version": "v1.02",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/echostretch/kstuff-ng",
@@ -71146,15 +71146,15 @@
         {
           "format": "elf",
           "filename": "kstuff-ng.elf",
-          "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
-          "sha256": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c"
+          "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+          "sha256": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-30T10:19:34+08:00"
+      "updated_at": "2026-12-02T08:31:12+08:00"
     },
     {
       "id": "vitadbtoo-psp:3347",
@@ -103992,7 +103992,7 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.5.6",
+      "version": "v1.5.8",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
@@ -104000,14 +104000,14 @@
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.6/PictoRelay.cia",
-          "size": 7351744
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.8/PictoRelay.cia",
+          "size": 7374272
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-30T08:42:27Z"
+      "updated_at": "2026-12-01T05:44:23Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -107940,7 +107940,7 @@
       "added_at": "2026-11-28",
       "summary": "1979 pong but worse!",
       "author": "SpookScoop93",
-      "version": "1.4",
+      "version": "5.00",
       "license": "GPLv3",
       "icon_url": null,
       "release_url": "https://github.com/youdontknowmeaf/pong-sdl1.2",
@@ -107949,8 +107949,8 @@
           "format": "hbas",
           "filename": "PongU.hbas",
           "url": "https://wiiu.cdn.fortheusers.org/packages/PongU/manifest.install",
-          "size": 514,
-          "sha256": "3eeb5ea7ad7779d32a675b3a6514ce9d780cc2062906a55b02640f9447754f2a"
+          "size": 1038,
+          "sha256": "fb3023744f0c08e01bd91ac7087f30760ed1a9d80b9e765f9d0de30a3514dc2b"
         }
       ],
       "popularity": 129,
@@ -107958,7 +107958,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
       "license_url": null,
-      "updated_at": "2026-11-29"
+      "updated_at": "2026-12-01"
     },
     {
       "id": "vitadbtoo-psp:4660",
@@ -111023,38 +111023,38 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 1358,
+      "popularity": 1878,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
       "updated_at": "2026-11-29T00:46:15Z"
     },
     {
-      "id": "ps4-hen:738334475",
+      "id": "ps4-hen:819990805",
       "platforms": [
         "ps4"
       ],
       "name": "PS4HEN — hen.bin",
-      "summary": "## What's Changed\n* Add EchoStretch to contributors list by @EchoStretch in https://github.com/Scene-Collective/ps4-hen/pull/77\n\n\n**Full Changelog**: https://github.com/Scene-Collective/ps4-hen/compare/pre-release-main-183...pre-release-main-184",
+      "summary": "## What's Changed\n* Don't block updates if nobd patches are enabled by @LightningMods in https://github.com/Scene-Collective/ps4-hen/pull/79\n\n\n**Full Changelog**: https://github.com/Scene-Collective/ps4-hen/compare/pre-release-main-184...pre-release-main-186",
       "author": "Scene-Collective",
-      "version": "pre-release-main-184",
+      "version": "pre-release-main-186",
       "license": null,
       "icon_url": null,
-      "release_url": "https://github.com/Scene-Collective/ps4-hen/releases/tag/pre-release-main-184",
+      "release_url": "https://github.com/Scene-Collective/ps4-hen/releases/tag/pre-release-main-186",
       "downloads": [
         {
           "format": "bin",
           "filename": "hen.bin",
-          "url": "https://github.com/Scene-Collective/ps4-hen/releases/download/pre-release-main-184/hen.bin",
-          "size": 501152,
-          "sha256": "44af7f94709355bc5c7b9cef78e83d83583d04be6b151d5f4eec683d4163fffb"
+          "url": "https://github.com/Scene-Collective/ps4-hen/releases/download/pre-release-main-186/hen.bin",
+          "size": 501216,
+          "sha256": "edbe60f5309989e3dfa27a890f89dc6fe8920a1e9138623cdc7811ba5e1c3c1f"
         }
       ],
-      "popularity": 512,
+      "popularity": 5,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
-      "updated_at": "2026-11-12T06:23:53Z"
+      "updated_at": "2026-12-02T01:00:05Z"
     },
     {
       "id": "vitadbtoo-vita:560",
@@ -111244,30 +111244,30 @@
       "updated_at": "2026-08-24T22:44:14+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:disk-space-analyzer-v1.4.1.elf",
+      "id": "ps5-payloads-atlas:disk-space-analyzer-v1.5.0.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-disk-space-analyzer",
       "summary": "Disk Space Analyzer for PS5",
       "author": "",
-      "version": "v1.4.1",
+      "version": "v1.5.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/igorwojda/ps5-disk-space-analyzer",
       "downloads": [
         {
           "format": "elf",
-          "filename": "disk-space-analyzer-v1.4.1.elf",
-          "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.4.1/disk-space-analyzer-v1.4.1.elf",
-          "sha256": "7fbb22afb3063b0fc9ae70ff0faffecd09c7c58c182e92be0b5a6f9c359a6487"
+          "filename": "disk-space-analyzer-v1.5.0.elf",
+          "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.5.0/disk-space-analyzer-v1.5.0.elf",
+          "sha256": "598f4c36eba6e45340aca3f4e86be3874f40b8c79a2452946ee85b3e476c295b"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-01T06:10:03+08:00"
+      "updated_at": "2026-12-02T08:20:40+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-dump-forge-0.6.1-ps5.elf",
@@ -111374,30 +111374,30 @@
       "updated_at": "2026-06-19T20:34:09+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:gtavi.unlockfps_v1.21.elf",
+      "id": "ps5-payloads-atlas:gtavi.unlockfps_v1.30.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-fpsunlocker-gta6",
-      "summary": "Unlock FPS on Vice City for jailbroken PS5, better than ever before [.elf]",
+      "summary": "Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf]",
       "author": "",
-      "version": "v1.21",
+      "version": "v1.30",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/hsgod/ps5-fpsunlocker-gta6",
       "downloads": [
         {
           "format": "elf",
-          "filename": "gtavi.unlockfps_v1.21.elf",
-          "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.21/GTAVI.UnlockFPS_v1.21.elf",
-          "sha256": "e3ef72d0d9981a6220c27b396803fa93d82827295574e82bc3431cffebd6d748"
+          "filename": "gtavi.unlockfps_v1.30.elf",
+          "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.30/GTAVI.UnlockFPS_v1.30.elf",
+          "sha256": "bd29e3fda4bad8d009454e6490350ad32db6410a3f77d6514d9e242d6df10dd0"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-01T04:35:11+08:00"
+      "updated_at": "2026-12-01T19:59:19+08:00"
     },
     {
       "id": "ps5-payloads-atlas:game-compressor.elf",
@@ -111589,7 +111589,7 @@
       "name": "ps5-mvfg",
       "summary": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
       "author": "",
-      "version": "v0.5",
+      "version": "v0.5.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/swordpdf/ps5-mvfg",
@@ -111597,15 +111597,15 @@
         {
           "format": "elf",
           "filename": "lsfg60.elf",
-          "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/lsfg60.elf",
-          "sha256": "032034749f415e03feedbb87c911ce6ed384f9a66ebf9aab60ec10bc11cb5734"
+          "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5.1/lsfg60.elf",
+          "sha256": "208d7e27bf6371ffa53d19e72d0a6343e8e2fcfb2221630bf1ed52eae5f7eeb3"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-01T07:00:40+08:00"
+      "updated_at": "2026-12-01T23:57:10+08:00"
     },
     {
       "id": "ps5-payloads-atlas:patchdl_0.3.13.elf",
@@ -112050,30 +112050,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.0.15.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.0.17.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.0.15",
+      "version": "v13.0.17",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.0.15.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.15/ps5upload-13.0.15.elf",
-          "sha256": "52d03e0bea9fb81c6b9d6bf8bb6e7714cee55021971d8690442d530e1fd6eab7"
+          "filename": "ps5upload-13.0.17.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.17/ps5upload-13.0.17.elf",
+          "sha256": "2a9bdd7081555db0c8d5921b1d60ec79ef4c04dd4781e4d65824a844d7a8a6b4"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-01T08:44:10+08:00"
+      "updated_at": "2026-12-02T08:58:36+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -135468,10 +135468,10 @@
         "utilities"
       ],
       "description": "RUNE is a native GUI save editor for the Legend of Zelda: Breath of the Wild on Nintendo Switch. Edit rupees, mon, hearts, stamina, equipment, modifiers, items, food, and more - all locally on your device with a familiar user interface.\n\nPlease note: RUNE is currently in early access (alpha), and may contain bugs. \n\nAs with all save editing: modifying your save carries corruption risks. Please back up valuable save files before modifying them. RUNE automatically creates backups on your SD card before every save.\n\nAI use: Human-written.",
-      "added_at": "2026-11-19",
+      "added_at": "2026-11-30",
       "summary": "A GUI save editor for Breath of the Wild",
       "author": "tderop",
-      "version": "v0.1.0-alpha",
+      "version": "0.1.0",
       "license": "Non-AI PolyForm Noncommercial License 1.0.0",
       "icon_url": null,
       "release_url": "https://github.com/tderop/RUNE",
@@ -135480,8 +135480,8 @@
           "format": "hbas",
           "filename": "RUNE.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/RUNE/manifest.install",
-          "size": 21910,
-          "sha256": "7c257ccaeb85536cb2d9db9855c2c0f0b75fe81e1eb6edd6a98421ca6533f3ad"
+          "size": 21918,
+          "sha256": "ed1c10716b47789940485c407e0b0eb962413c29d92d04c92a126ec6f0d6e2fc"
         }
       ],
       "popularity": 106,
@@ -135489,7 +135489,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-01"
     },
     {
       "id": "vitadbtoo-vita:1500",
@@ -155092,6 +155092,39 @@
       "updated_at": "2021-10-04"
     },
     {
+      "id": "hbas-switch:SwitchTRManager",
+      "platforms": [
+        "switch"
+      ],
+      "name": "SwitchTR Manager",
+      "categories": [
+        "utilities"
+      ],
+      "description": "[TR] Nintendo Switch'in sistem arayüzünü Türkçe yapar. Ana menü, Sistem Ayarları, hızlı ayarlar ve hata ekranları Türkçe görünür. Uygulama Türkçe yamayı GitHub'dan indirir, konsolunun bölgesini algılayıp uygun paketi (Avrupa/Amerika) kurar ve yeni sürüm çıktığında günceller.\n- Otomatik ve manuel kurulum\n- SD karttan internetsiz kurulum\n- Tek tuşla kaldırma\n- NAND'e yazmaz, Atmosphère LayeredFS ile çalışır\nGereksinim: Atmosphère, sistem 20.0.0-23.0.1, sistem dili İngilizce.\n\n[EN] Turns the Nintendo Switch system interface Turkish: home menu, System Settings, quick settings and error screens. Downloads the Turkish patch from GitHub, detects your console region, installs the matching package (Europe/Americas) and keeps it updated.\n- Automatic and manual install\n- Offline install from SD card\n- One-tap removal\n- No NAND writes, uses Atmosphère LayeredFS\nRequires: Atmosphère, system 20.0.0-23.0.1, system language English.\n\nAI use: Co-written with AI. AI also used for: icon/banner art, description text.",
+      "added_at": "2026-11-17",
+      "summary": "Türkçe arayüz / Turkish UI for Switch",
+      "author": "miyqwx",
+      "version": "1.1.1",
+      "license": "MIT",
+      "icon_url": null,
+      "release_url": "https://github.com/miyqwx-dev/SwitchTR-Manager",
+      "downloads": [
+        {
+          "format": "hbas",
+          "filename": "SwitchTRManager.hbas",
+          "url": "https://switch.cdn.fortheusers.org/packages/SwitchTRManager/manifest.install",
+          "size": 8883,
+          "sha256": "71688a22244e2ab2a0e0e7bedc9dce9cc95bb9d575a18ff8ba4c13f2ef38f7de"
+        }
+      ],
+      "popularity": 0,
+      "manifest_url": "https://switch.cdn.fortheusers.org/packages/SwitchTRManager/manifest.install",
+      "source": "Homebrew App Store",
+      "source_url": "https://hb-app.store/switch",
+      "license_url": null,
+      "updated_at": "2026-12-01"
+    },
+    {
       "id": "hbas-switch:SwitchVerifier",
       "platforms": [
         "switch"
@@ -155447,10 +155480,10 @@
       "name": "sys-con 1.x (2024)",
       "categories": [],
       "description": "Connect any USB controller to your Nintendo Switch.\n\nSys-con v1.x is a Nintendo Switch module that adds support for all HID and XID joysticks and gamepads to the Nintendo Switch.\n\nSupport all USB controllers: PC controllers, Wheels, Dualshock 3, Dualshock 4, Dualsense (PS5), XBOX, XBOX360, XBOXONE, ...",
-      "added_at": "2026-11-06",
+      "added_at": "2026-11-26",
       "summary": "Support for XBOX/PS/PC controllers",
       "author": "o0Zz",
-      "version": "2.1.0",
+      "version": "2.1.2",
       "license": "GPLv3",
       "icon_url": null,
       "release_url": "https://github.com/o0Zz/sys-con",
@@ -155459,8 +155492,8 @@
           "format": "hbas",
           "filename": "syscon1x2024.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/syscon1x2024/manifest.install",
-          "size": 527,
-          "sha256": "723ea1b924809b92e9b493be80a7f23b34d61e2f247b5208b993f48d0fe066a7"
+          "size": 529,
+          "sha256": "2de59cba7a18adc358da6f95d26279844d796f3c10942183076ffe5d0f011b6d"
         }
       ],
       "popularity": 81753,
@@ -155468,7 +155501,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-12"
+      "updated_at": "2026-12-01"
     },
     {
       "id": "open-shop-channel-wii:SysCheckHDE",
@@ -158551,7 +158584,7 @@
       "name": "th06-3ds-native",
       "summary": "A port of GensokyouClub's 東方紅魔郷　～ the Embodiment of Scarlet Devil (1.02h) (Touhou 6) decompilation to the Nintendo 3ds using Citro3d",
       "author": "Faveing2",
-      "version": "v1.1.0",
+      "version": "v1.2.0",
       "license": "GNU General Public License v3.0",
       "icon_url": "https://raw.githubusercontent.com/Faveing2/th06-3ds-native/main/icon.png",
       "release_url": "https://github.com/Faveing2/th06-3ds-native/releases",
@@ -158559,20 +158592,20 @@
         {
           "format": "3dsx",
           "filename": "th06-3ds-native.3dsx",
-          "url": "https://github.com/Faveing2/th06-3ds-native/releases/download/v1.1.0/th06-3ds-native.3dsx",
-          "size": 2896492
+          "url": "https://github.com/Faveing2/th06-3ds-native/releases/download/v1.2.0/th06-3ds-native.3dsx",
+          "size": 2980016
         },
         {
           "format": "cia",
           "filename": "th06-3ds-native.cia",
-          "url": "https://github.com/Faveing2/th06-3ds-native/releases/download/v1.1.0/th06-3ds-native.cia",
-          "size": 2415104
+          "url": "https://github.com/Faveing2/th06-3ds-native/releases/download/v1.2.0/th06-3ds-native.cia",
+          "size": 2461184
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-20T07:54:30Z"
+      "updated_at": "2026-12-01T01:42:40Z"
     },
     {
       "id": "vitadbtoo-psp:2846",
@@ -165426,6 +165459,12 @@
           "filename": "TSSM-Dehydrated-0.9.6-Windows.zip",
           "url": "https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.6-Windows.zip",
           "size": 5564583
+        },
+        {
+          "format": "zip",
+          "filename": "TSSM-Dehydrated-0.9.6-macOS.zip",
+          "url": "https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.6-macOS.zip",
+          "size": 12488285
         },
         {
           "format": "3dsx",
@@ -181354,14 +181393,14 @@
           "format": "zip",
           "filename": "wiimc.zip",
           "url": "https://hbb1.oscwii.org/api/contents/wiimc/wiimc.zip",
-          "size": 6267819
+          "size": 6267833
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2013-11-23T00:00:00+00:00"
+      "updated_at": "2026-12-01T20:19:21+00:00"
     },
     {
       "id": "open-shop-channel-wii:wiimc-channel-installer",
@@ -181418,7 +181457,7 @@
           "format": "zip",
           "filename": "WiiMC-SS.zip",
           "url": "https://hbb1.oscwii.org/api/contents/WiiMC-SS/WiiMC-SS.zip",
-          "size": 5243409
+          "size": 5243423
         }
       ],
       "source": "Open Shop Channel",
