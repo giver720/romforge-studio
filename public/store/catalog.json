@@ -26580,7 +26580,7 @@
           "format": "3dsx",
           "filename": "ClassiCube-3ds.3dsx",
           "url": "https://cdn.classicube.net/client/latest/ClassiCube-3ds.3dsx",
-          "size": 783928
+          "size": 783828
         },
         {
           "format": "cia",
@@ -53929,7 +53929,7 @@
       "name": "GH Vita",
       "summary": "Port of Guitar Hero for PSVita.",
       "author": "irxd",
-      "version": "v.0.2.0 alpha",
+      "version": "v.0.2.4",
       "title_id": "GHVT00001",
       "description": "Port of Guitar Hero for PSVita.",
       "requirements": "- libshacccg.suprx\n- Game Data Files: PS2",
@@ -53940,10 +53940,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "4818-gh-vita-0.2.0alpha.vpk",
-          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/4818-gh-vita-0.2.0alpha.vpk",
-          "size": 4109056,
-          "md5": "5ba98619eead091cc484bbf99ccc1924"
+          "filename": "4818-gh-vita-0.2.4.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/4818-gh-vita-0.2.4.vpk",
+          "size": 4120169,
+          "md5": "7564f12e17ac862a9ba850d7b835fa1a"
         }
       ],
       "popularity": 0,
@@ -56628,7 +56628,7 @@
       "name": "GreenVita",
       "summary": "Xbox Cloud Gaming on PlayStation Vita.",
       "author": "Day-OS",
-      "version": "v.0.1.8",
+      "version": "v.0.3.8",
       "title_id": "GREENVITA",
       "description": "Play your favorite Xbox games on your PS Vita with GreenVita.\nGreenVita connects to Xbox Cloud Gaming by establishing a WebRTC connection and replicating the web requests made by the official Xbox Cloud Gaming web client.",
       "requirements": "",
@@ -56639,10 +56639,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "green-vita.vpk",
-          "url": "https://github.com/Day-OS/green-vita/releases/download/v0.1.8/green-vita.vpk",
-          "size": 14185797,
-          "md5": "c77b9ba36750ece6cdfbd5a72ef338fd"
+          "filename": "1438-greenvita-0.3.8.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1438-greenvita-0.3.8.vpk",
+          "size": 13255918,
+          "md5": "8f79f91671e5a128d4f94f2d7a870e10"
         }
       ],
       "popularity": 10603,
@@ -63481,7 +63481,7 @@
       "name": "Ignition",
       "summary": "Port of Ignition for PSVita.",
       "author": "xesf",
-      "version": "v.0.4.2",
+      "version": "v.0.5.0",
       "title_id": "IGNT00001",
       "description": "Port of Ignition for PSVita.",
       "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
@@ -63492,10 +63492,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "ignition-vita-v0.4.2.vpk",
-          "url": "https://github.com/xesf/ignition/releases/download/v0.4.2/ignition-vita-v0.4.2.vpk",
-          "size": 460884,
-          "md5": "8e56e60e98de7bbcf2d325874667f0de"
+          "filename": "ignition-vita-v0.5.0.vpk",
+          "url": "https://github.com/xesf/ignition/releases/download/v0.5.0/ignition-vita-v0.5.0.vpk",
+          "size": 461672,
+          "md5": "b267283f96374bda710b2be139675488"
         }
       ],
       "popularity": 0,
@@ -85635,7 +85635,7 @@
       "name": "Monster Hunter 4 Ultimate",
       "summary": "Azahar derived runner for MH4U.",
       "author": "SaNch0sE",
-      "version": "v.0.4.8-beta",
+      "version": "v.0.4.9-beta",
       "title_id": "MH4UVITA0",
       "description": "Azahar derived runner for MH4U.",
       "requirements": "- m4hunative.skprx\n- CapUnlocker.skprx\n- Game Data Files: 3DS",
@@ -85646,10 +85646,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "Azahar-MH4U-0.4.8-beta.vpk",
-          "url": "https://github.com/SaNch0sE/azahar-vita-mh4u/releases/download/0.4.8-beta/Azahar-MH4U-0.4.8-beta.vpk",
-          "size": 8460888,
-          "md5": "799b65f1f231ce65bfc69748c8109bfa"
+          "filename": "Azahar-MH4U-0.4.9-beta.vpk",
+          "url": "https://github.com/SaNch0sE/azahar-vita-mh4u/releases/download/0.4.9-beta/Azahar-MH4U-0.4.9-beta.vpk",
+          "size": 8475686,
+          "md5": "d2c9006a83910c0d8abb1b72c18ee380"
         }
       ],
       "popularity": 0,
@@ -91805,7 +91805,7 @@
       "name": "NFS Carbon",
       "summary": "Port of Need for Speed Carbon for PSVita.",
       "author": "Swisha33",
-      "version": "v.0.2.0",
+      "version": "v.0.3.0",
       "title_id": "NFSCVITA0",
       "description": "Port of Need for Speed Carbon for PSVita.",
       "requirements": "- Game Data Files: PC",
@@ -91817,9 +91817,9 @@
         {
           "format": "vpk",
           "filename": "NFSCVita.vpk",
-          "url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.2.0/NFSCVita.vpk",
-          "size": 15621827,
-          "md5": "c5836a56a8819863a4a2633135f86098"
+          "url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.3.0/NFSCVita.vpk",
+          "size": 15561208,
+          "md5": "58b342846da45775a2396b8da8bd2b21"
         }
       ],
       "popularity": 0,
@@ -104024,7 +104024,7 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.5.8",
+      "version": "v1.5.9",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
@@ -104032,14 +104032,14 @@
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.8/PictoRelay.cia",
-          "size": 7374272
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.9/PictoRelay.cia",
+          "size": 7375808
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-01T05:44:23Z"
+      "updated_at": "2026-12-04T16:54:02Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -111055,7 +111055,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 2551,
+      "popularity": 2752,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -111082,7 +111082,7 @@
           "sha256": "edbe60f5309989e3dfa27a890f89dc6fe8920a1e9138623cdc7811ba5e1c3c1f"
         }
       ],
-      "popularity": 166,
+      "popularity": 172,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -112082,30 +112082,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.1.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.2.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.1",
+      "version": "v13.1.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.1.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.1/ps5upload-13.1.1.elf",
-          "sha256": "2b232b218a1d980ce307e8ff360cfd08e0cecaaa55a180a01a2f00f91b54b7b9"
+          "filename": "ps5upload-13.1.2.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.2/ps5upload-13.1.2.elf",
+          "sha256": "c41363867c04f2e7e0bc269085c4deb5013f086859381b13fa2eee399e3f6fcc"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-04T15:38:03+08:00"
+      "updated_at": "2026-12-04T19:13:19+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -130325,7 +130325,7 @@
       "name": "ReBOX",
       "summary": "Multi arcade board emulator for PSVita.",
       "author": "Reyanon",
-      "version": "v.0.17.78",
+      "version": "v.0.20.31",
       "title_id": "RBOX00001",
       "description": "Arcade board emulator with drivers ported from MAME 0.289, from 8-bit classics up to CPS3, Sega System 32, Cave CV1000 and PGM2. Put non-merged MAME 0.260 romsets in ux0:data/rebox/roms/.",
       "requirements": "",
@@ -130336,10 +130336,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "rebox-0.17.78.vpk",
-          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/rebox-0.17.78.vpk",
-          "size": 9556784,
-          "md5": "7bcf32d5aa46dd67f86f14f0dbb1ace0"
+          "filename": "rebox-0.20.31.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/rebox-0.20.31.vpk",
+          "size": 10751757,
+          "md5": "865a08321afedcfbc9c454a3d4ba8ab7"
         }
       ],
       "popularity": 0,
@@ -159856,7 +159856,7 @@
       "name": "The Impossible Game",
       "summary": "Port of The Impossible Game (Android) for PSVITA.",
       "author": "MetalSyntax",
-      "version": "v.1.3.1",
+      "version": "v.1.4.1",
       "title_id": "PSVTIG001",
       "description": "Port of The Impossible Game (Android) for PSVITA.",
       "requirements": "- kubridge.skprx in ur0:tai\n- libshacccg.suprx in ur0:data\n- Game Data Files: Android APK (libimpossible.so) in ux0:data/theimpossiblegame",
@@ -159868,9 +159868,9 @@
         {
           "format": "vpk",
           "filename": "theimpossiblegame.vpk",
-          "url": "https://github.com/MetalSyntax/The-Impossible-Game-vita/releases/download/v1.3.1/theimpossiblegame.vpk",
-          "size": 954237,
-          "md5": "ddc62ee82227ad2618d925afbeeab98a"
+          "url": "https://github.com/MetalSyntax/The-Impossible-Game-vita/releases/download/v1.4.1/theimpossiblegame.vpk",
+          "size": 1385427,
+          "md5": "95cf8b980a0106fb4733f3e63f8fa04a"
         }
       ],
       "popularity": 0,
@@ -160606,7 +160606,7 @@
       "name": "The Sims",
       "summary": "Reimplementation of The Sims for PSVita.",
       "author": "marcocatena",
-      "version": "v.1.2.1",
+      "version": "v.1.3",
       "title_id": "TSVITA001",
       "description": "Reimplementation of The Sims for PSVita.",
       "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
@@ -160617,10 +160617,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "TheSimsVita-v1.2.1.vpk",
-          "url": "https://github.com/marcocatena/TheSimsVita-release/releases/download/v1.2.1/TheSimsVita-v1.2.1.vpk",
-          "size": 5041417,
-          "md5": "e5e5f47630d9e1a16ab4e441ad25fbad"
+          "filename": "TheSimsVita-v1.3.vpk",
+          "url": "https://github.com/marcocatena/TheSimsVita-release/releases/download/v1.3/TheSimsVita-v1.3.vpk",
+          "size": 5623324,
+          "md5": "cc6bced0d04afc51049685ef1f72bfbf"
         }
       ],
       "popularity": 0,
@@ -165481,12 +165481,6 @@
       "release_url": "https://github.com/aidp2/tssm-ports/releases",
       "downloads": [
         {
-          "format": "zip",
-          "filename": "TSSM-Dehydrated-0.9.6-macOS.zip",
-          "url": "https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.6-macOS.zip",
-          "size": 12488285
-        },
-        {
           "format": "3dsx",
           "filename": "TSSM-Dehydrated-0.9.8-3DS.3dsx",
           "url": "https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.8-3DS.3dsx",
@@ -165509,6 +165503,12 @@
           "filename": "TSSM-Dehydrated-0.9.8-Windows.zip",
           "url": "https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.8-Windows.zip",
           "size": 5572466
+        },
+        {
+          "format": "zip",
+          "filename": "TSSM-Dehydrated-0.9.8-macOS.zip",
+          "url": "https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.8-macOS.zip",
+          "size": 12505089
         }
       ],
       "source": "Universal-DB",
@@ -166090,13 +166090,13 @@
         {
           "format": "3dsx",
           "filename": "tuxpong.3dsx",
-          "url": "https://github.com/git-effl/Tux-Pong/releases/download/v1.2/tuxpong.3dsx",
+          "url": "https://github.com/git-effl/Tux-Paddle/releases/download/v1.2/tuxpong.3dsx",
           "size": 35610312
         },
         {
           "format": "cia",
           "filename": "tuxpong.cia",
-          "url": "https://github.com/git-effl/Tux-Pong/releases/download/v1.2/tuxpong.cia",
+          "url": "https://github.com/git-effl/Tux-Paddle/releases/download/v1.2/tuxpong.cia",
           "size": 34005952
         }
       ],
@@ -182532,7 +182532,7 @@
       "name": "WiliMini",
       "summary": "Bilibili client for PSP.",
       "author": "wilimini",
-      "version": "v.3.7.1",
+      "version": "v.3.9",
       "title_id": "UCJS10041",
       "description": "Bilibili client for PSP.",
       "requirements": "",
@@ -182543,10 +182543,10 @@
       "downloads": [
         {
           "format": "zip",
-          "filename": "WiliMini-v3.7.1.zip",
-          "url": "https://github.com/wilimini/WiliMini/releases/download/v3.7.1/WiliMini-v3.7.1.zip",
-          "size": 14217195,
-          "md5": "bd6c5feb50609bc5b61cd58460495098"
+          "filename": "WiliMini-v3.9.zip",
+          "url": "https://github.com/wilimini/WiliMini/releases/download/v3.9/WiliMini-v3.9.zip",
+          "size": 14232073,
+          "md5": "79610b99a01ee3ac3151ff03af6ea712"
         }
       ],
       "popularity": 0,
