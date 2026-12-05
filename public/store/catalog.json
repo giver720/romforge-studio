@@ -71138,7 +71138,7 @@
       "name": "kstuff-ng",
       "summary": "",
       "author": "",
-      "version": "v1.03",
+      "version": "v1.04",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/echostretch/kstuff-ng",
@@ -71146,15 +71146,15 @@
         {
           "format": "elf",
           "filename": "kstuff-ng.elf",
-          "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
-          "sha256": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701"
+          "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+          "sha256": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-04T02:05:38+08:00"
+      "updated_at": "2026-12-05T07:19:32+08:00"
     },
     {
       "id": "vitadbtoo-psp:3347",
@@ -73140,7 +73140,7 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3060692
+          "size": 3060812
         },
         {
           "format": "cia",
@@ -73152,7 +73152,7 @@
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-05T04:23:18Z"
+      "updated_at": "2026-12-05T06:18:16Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -73175,8 +73175,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7200726,
-          "md5": "ec9f58e7e094c58fc9199336d95f1b82"
+          "size": 7201997,
+          "md5": "d2da349fef99dabab3fd548a335e29c3"
         }
       ],
       "popularity": 0,
@@ -75316,6 +75316,32 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2006-01-13"
+    },
+    {
+      "id": "ps5-payloads-atlas:lpz_framegen.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "LPZ-Framegen",
+      "summary": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
+      "author": "",
+      "version": "v1.3.3",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/lilpez/lpz-framegen",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "lpz_framegen.elf",
+          "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.3/lpz_framegen.elf",
+          "sha256": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-04T02:44:00+08:00"
     },
     {
       "id": "vitadbtoo-psp:3234",
@@ -96895,7 +96921,7 @@
       "name": "onionHEN",
       "summary": "Yet another HEN enabler for jailbroken PS5",
       "author": "",
-      "version": "v1.0.0-beta2",
+      "version": "nightly-2026-12-05",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/aydencharles/onionhen",
@@ -96903,15 +96929,15 @@
         {
           "format": "elf",
           "filename": "onionhen.elf",
-          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
-          "sha256": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922"
+          "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf",
+          "sha256": "ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-03T22:07:32+08:00"
+      "updated_at": "2026-12-05T06:28:49+08:00"
     },
     {
       "id": "vitadbtoo-psp:4033",
@@ -111035,60 +111061,6 @@
       "updated_at": "2011-02-06"
     },
     {
-      "id": "ps4-store:806548872",
-      "platforms": [
-        "ps4"
-      ],
-      "name": "PS4 Homebrew Store — homebrew.elf",
-      "summary": "* Overhaul Modern Approach\r\n\r\n* Fixed Crashes, Bypass CDN update, Stable 60 fps base PS4\r\n\r\n* Re-enable the CDN self-update, add release signing script\r\n\r\nStore-Loader again always runs the CDN's /update/homebrew.elf after the\r\nrevocation and RSA checks; the pkg's own elf no longer bypasses them.\r\nOffline start reuses only the last Store.self that passed those checks.\r\n\r\ntools/sign-elf.py signs homebrew.elf with the mbedtls key in keys/ and\r\nwrites homebrew.elf.sig and remote.md5, checking against the shipped\r\nrsa.pub. keys/, release/ and the signing outputs are git-ignored.\r\n\r\n* Grid view, music, settings, extra sources and offline loader\r\n\r\nStore UI\r\n- Grid view next to the carousel (touchpad switches, choice is kept)\r\n- Generative lo-fi background music (R3 toggles); libSceAudioOut is\r\n  loaded at runtime so a missing library can't stop the Store starting\r\n- Settings screen on Options: music, layout, sources, version, exit\r\n- Extra store sources: PKG-Zone style hosts (store.db) and FPKGi lists\r\n  (GAMES.json etc.), merged into one catalog, added with the system\r\n  keyboard; the catalog reloads when the source list changes\r\n- Primary fonts linked into homebrew.elf, since the CDN update replaces\r\n  only the elf and older pkgs lack them\r\n- Cover budget raised to 32 for the grid\r\n\r\nLoader\r\n- Offline mode at every CDN step: last verified Store.self, or the\r\n  pkg's own build on a first launch without a connection\r\n- make SKIP_UPDATE=1 builds a test loader that runs the pkg's elf",
-      "author": "LightningMods",
-      "version": "4.7",
-      "license": null,
-      "icon_url": null,
-      "release_url": "https://github.com/LightningMods/PS4-Store/releases/tag/4.7",
-      "downloads": [
-        {
-          "format": "elf",
-          "filename": "homebrew.elf",
-          "url": "https://github.com/LightningMods/PS4-Store/releases/download/4.7/homebrew.elf",
-          "size": 4312016,
-          "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
-        }
-      ],
-      "popularity": 2839,
-      "source": "PS4 Homebrew Store",
-      "source_url": "https://github.com/LightningMods/PS4-Store",
-      "license_url": null,
-      "updated_at": "2026-11-29T00:46:15Z"
-    },
-    {
-      "id": "ps4-hen:835654546",
-      "platforms": [
-        "ps4"
-      ],
-      "name": "PS4HEN — hen.bin",
-      "summary": "## What's Changed\n* Add 14.04 support by @yxbxO in https://github.com/Scene-Collective/ps4-hen/pull/81\n\n## New Contributors\n* @yxbxO made their first contribution in https://github.com/Scene-Collective/ps4-hen/pull/81\n\n**Full Changelog**: https://github.com/Scene-Collective/ps4-hen/compare/pre-release-main-186...pre-release-main-189",
-      "author": "Scene-Collective",
-      "version": "pre-release-main-189",
-      "license": null,
-      "icon_url": null,
-      "release_url": "https://github.com/Scene-Collective/ps4-hen/releases/tag/pre-release-main-189",
-      "downloads": [
-        {
-          "format": "bin",
-          "filename": "hen.bin",
-          "url": "https://github.com/Scene-Collective/ps4-hen/releases/download/pre-release-main-189/hen.bin",
-          "size": 501920,
-          "sha256": "2de1daf69b84906ce0ef18a1d5a37c96b5ee37bd9d8d28027512e4789948a134"
-        }
-      ],
-      "popularity": 3,
-      "source": "PS4HEN",
-      "source_url": "https://github.com/Scene-Collective/ps4-hen",
-      "license_url": null,
-      "updated_at": "2026-12-05T07:08:13Z"
-    },
-    {
       "id": "vitadbtoo-vita:560",
       "platforms": [
         "psvita"
@@ -111224,30 +111196,30 @@
       "updated_at": "2026-10-05T22:00:24+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5cleanup_v1.4.elf",
+      "id": "ps5-payloads-atlas:ps5cleanup_v1.5.elf",
       "platforms": [
         "ps5"
       ],
       "name": "PS5-Cleanup",
       "summary": "Clean up a jailbroken PS5 like new, no reinstall.",
       "author": "",
-      "version": "v1.4",
+      "version": "v1.5",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/xxbneutzernamexx/ps5-cleanup",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5cleanup_v1.4.elf",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/ps5cleanup_v1.4.elf",
-          "sha256": "b696f850b31dabd63b3942327a58c0ca65056bda8b3fe74c695e1792f80cb114"
+          "filename": "ps5cleanup_v1.5.elf",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/ps5cleanup_v1.5.elf",
+          "sha256": "ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-29T01:50:13+08:00"
+      "updated_at": "2026-12-05T18:09:36+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-kbm-bridge-v019.elf",
@@ -111328,30 +111300,30 @@
       "updated_at": "2026-12-04T09:44:33+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5-dump-forge-0.6.1-ps5.elf",
+      "id": "ps5-payloads-atlas:ps5-dump-forge-0.6.2-ps5.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-dump-forge",
       "summary": "A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.",
       "author": "",
-      "version": "v0.6.1",
+      "version": "v0.6.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/quer3q/ps5-dump-forge",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5-dump-forge-0.6.1-ps5.elf",
-          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
-          "sha256": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac"
+          "filename": "ps5-dump-forge-0.6.2-ps5.elf",
+          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
+          "sha256": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-29T20:24:33+08:00"
+      "updated_at": "2026-12-05T21:57:38+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-exporter.elf",
@@ -111614,30 +111586,30 @@
       "updated_at": "2026-10-26T10:34:12+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:lsfg60.elf",
+      "id": "ps5-payloads-atlas:fwprobe.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-mvfg",
-      "summary": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
+      "summary": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu",
       "author": "",
-      "version": "v0.8",
+      "version": "v0.9",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/swordpdf/ps5-mvfg",
       "downloads": [
         {
           "format": "elf",
-          "filename": "lsfg60.elf",
-          "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/lsfg60.elf",
-          "sha256": "2e52a653672dc01b46bdb2a669976b63142bced641b30028666a25a9d1dedcc3"
+          "filename": "fwprobe.elf",
+          "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/fwprobe.elf",
+          "sha256": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-03T00:25:33+08:00"
+      "updated_at": "2026-12-05T06:43:11+08:00"
     },
     {
       "id": "ps5-payloads-atlas:patchdl_0.3.13.elf",
@@ -111666,30 +111638,30 @@
       "updated_at": "2026-11-14T20:10:44+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:pldmgr_v0.6.5.elf",
+      "id": "ps5-payloads-atlas:pldmgr_v0.6.6.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-payload-manager",
       "summary": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "author": "",
-      "version": "v0.6.5",
+      "version": "v0.6.6",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/itsplk/ps5-payload-manager",
       "downloads": [
         {
           "format": "elf",
-          "filename": "pldmgr_v0.6.5.elf",
-          "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
-          "sha256": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d"
+          "filename": "pldmgr_v0.6.6.elf",
+          "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf",
+          "sha256": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-30T22:54:32+08:00"
+      "updated_at": "2026-12-05T08:31:07+08:00"
     },
     {
       "id": "ps5-payloads-atlas:pkg-manager_v1.5.1.elf",
@@ -112082,30 +112054,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.2.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.7.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.2",
+      "version": "v13.1.7",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.2.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.2/ps5upload-13.1.2.elf",
-          "sha256": "c41363867c04f2e7e0bc269085c4deb5013f086859381b13fa2eee399e3f6fcc"
+          "filename": "ps5upload-13.1.7.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/ps5upload-13.1.7.elf",
+          "sha256": "b8d29139a03fba5c811c8bd429b449f42dcc55b858a4d62824133cceb11319de"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-04T19:13:19+08:00"
+      "updated_at": "2026-12-06T03:57:54+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -189430,5 +189402,18 @@
       "homepage": "https://github.com/Scene-Collective/ps4-hen"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "ps4-goldhen",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "source": "ps4-store",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "source": "ps4-hen",
+      "error": "HTTP Error 403: rate limit exceeded"
+    }
+  ]
 }
