@@ -9607,8 +9607,8 @@
           "format": "zip",
           "filename": "ARK-5.zip",
           "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
-          "size": 350914,
-          "md5": "224dcf19ed23ddb1a66f3cef97c7dbf3"
+          "size": 350896,
+          "md5": "bdb77d69f727e271942fb8708fd4d59b"
         }
       ],
       "popularity": 0,
@@ -11298,10 +11298,10 @@
       "name": "AuroraChat for Switch",
       "categories": [],
       "description": "A chatting application for the 3DS and Wii U, now on the Nintendo Switch.\nAuroraChat is a real-time chatting application made originally for the 3DS family, now cross-platform.\nThis is the official Switch port of AuroraChat.\nAll messages are moderated. The Code of Conduct is available on the GitHub repository.",
-      "added_at": "2026-11-11",
+      "added_at": "2026-08-18",
       "summary": "A cross-platform chatting application.",
       "author": "3pm",
-      "version": "26.8.18-r1",
+      "version": "26.8.18",
       "license": "n/a",
       "icon_url": null,
       "release_url": "https://github.com/Unitendo/aurorachat-switch/",
@@ -11311,7 +11311,7 @@
           "filename": "AuroraChatforSwitch.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/AuroraChatforSwitch/manifest.install",
           "size": 10769,
-          "sha256": "4e445e4fbe999eb1541c59a45e4831e55a3696e605fc17762e2c02ec064fcd64"
+          "sha256": "b4de4b1eb83935f56913af3a33ef37310c9aacc6f15efb2aac11a3bdbab743a2"
         }
       ],
       "popularity": 824,
@@ -11319,7 +11319,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-12"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "hbas-wiiu:aurorachatforWiiU",
@@ -47903,10 +47903,10 @@
       "name": "FlashNX",
       "categories": [],
       "description": "Plays .swf games from your SD card, or downloads them on the console: the Import tab opens on Flashpoint Archive shelves (a random studio, random games), searches the whole archive and fetches a game with its cover and companion files. AS1 and AS2 run well, much of AS3 too. Up to four players, and a single Joy-Con held sideways is a whole controller. Controls are remapped per game on a picture of the controller, and each game keeps its own screen mode, rotation, zoom, filter and CPU overclock. Hold R while starting any game from the HOME Menu, then pick FlashNX, or it will not have the memory to run a game. Atmosphère required. Flash emulation by Ruffle (ruffle.rs).",
-      "added_at": "2026-11-19",
+      "added_at": "2026-12-01",
       "summary": "Play your Flash (.swf) games on Switch, powered by Ruffle.",
       "author": "Jonathan8520",
-      "version": "2.1.1",
+      "version": "2.1.2",
       "license": "MIT",
       "icon_url": null,
       "release_url": "https://github.com/Jonathan8520/FlashNX",
@@ -47915,8 +47915,8 @@
           "format": "hbas",
           "filename": "FlashNX.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/FlashNX/manifest.install",
-          "size": 20986,
-          "sha256": "dc23f797efd98e8ea3438bb2f8444e2a1c0ae672c779e01bf8921c63790827e9"
+          "size": 21162,
+          "sha256": "283bbc0e9a0280dd88668e24142df4cc1767621a4d7731f6da0128b59f8ad7c4"
         }
       ],
       "popularity": 4462,
@@ -47924,7 +47924,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "vitadbtoo-vita:1771",
@@ -66888,7 +66888,7 @@
       "name": "Jazz² Resurrection",
       "summary": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "author": "deathkiller",
-      "version": "Nightly 2026-12-03 (2c7bc00)",
+      "version": "Nightly 2026-12-04 (84c0623)",
       "title_id": "JAZZ20000",
       "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -66901,8 +66901,8 @@
           "format": "vpk",
           "filename": "jazz2-resurrection.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
-          "size": 9192658,
-          "md5": "62551adb78ed2c8adb9e483344d54ce6"
+          "size": 9285486,
+          "md5": "6ca84f64f5eb63b0ce45bad59b0314ee"
         }
       ],
       "popularity": 0,
@@ -73140,19 +73140,19 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3059256
+          "size": 3060692
         },
         {
           "format": "cia",
           "filename": "isle.cia",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-          "size": 2200000
+          "size": 2201536
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-25T16:42:56Z"
+      "updated_at": "2026-12-05T04:23:18Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -91650,10 +91650,10 @@
         "utilities"
       ],
       "description": "NexStatus shows who is online on Nextendo. The home screen lists games with a live player count, and opening a game shows its rooms and the players in them. After you sign in with a QR code, friends are marked in the list. Counts refresh about every 15 seconds while the app is open.\n\nAn Ultrahand overlay shows the same public totals without signing in. Updates can be installed from inside the app.\n\nAI use: Co-written with AI. AI also used for: icon/banner art.",
-      "added_at": "2026-11-23",
+      "added_at": "2026-12-01",
       "summary": "Live Nextendo status and lobbies",
       "author": "ILALEX",
-      "version": "1.2.1",
+      "version": "1.3.2",
       "license": "GPLv2",
       "icon_url": null,
       "release_url": "https://github.com/jean-louis1776/nextendo-status",
@@ -91662,8 +91662,8 @@
           "format": "hbas",
           "filename": "NexStatus.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/NexStatus/manifest.install",
-          "size": 20821,
-          "sha256": "5bdeba0fabdbc22fccd4694e3b08936ff6577cb795ebe4c0b72a217ff24d1b91"
+          "size": 29552,
+          "sha256": "a29f5c998c8a1db4d67d0fdbc93b59825e670bcd795339fb919cc75b46ac4240"
         }
       ],
       "popularity": 351,
@@ -91671,7 +91671,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "vitadbtoo-psp:2181",
@@ -104024,7 +104024,7 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.5.9",
+      "version": "v1.5.10",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
@@ -104032,14 +104032,14 @@
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.9/PictoRelay.cia",
-          "size": 7375808
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.10/PictoRelay.cia",
+          "size": 7387072
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-04T16:54:02Z"
+      "updated_at": "2026-12-05T02:38:41Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -111055,38 +111055,38 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 2752,
+      "popularity": 2839,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
       "updated_at": "2026-11-29T00:46:15Z"
     },
     {
-      "id": "ps4-hen:819990805",
+      "id": "ps4-hen:835654546",
       "platforms": [
         "ps4"
       ],
       "name": "PS4HEN — hen.bin",
-      "summary": "## What's Changed\n* Don't block updates if nobd patches are enabled by @LightningMods in https://github.com/Scene-Collective/ps4-hen/pull/79\n\n\n**Full Changelog**: https://github.com/Scene-Collective/ps4-hen/compare/pre-release-main-184...pre-release-main-186",
+      "summary": "## What's Changed\n* Add 14.04 support by @yxbxO in https://github.com/Scene-Collective/ps4-hen/pull/81\n\n## New Contributors\n* @yxbxO made their first contribution in https://github.com/Scene-Collective/ps4-hen/pull/81\n\n**Full Changelog**: https://github.com/Scene-Collective/ps4-hen/compare/pre-release-main-186...pre-release-main-189",
       "author": "Scene-Collective",
-      "version": "pre-release-main-186",
+      "version": "pre-release-main-189",
       "license": null,
       "icon_url": null,
-      "release_url": "https://github.com/Scene-Collective/ps4-hen/releases/tag/pre-release-main-186",
+      "release_url": "https://github.com/Scene-Collective/ps4-hen/releases/tag/pre-release-main-189",
       "downloads": [
         {
           "format": "bin",
           "filename": "hen.bin",
-          "url": "https://github.com/Scene-Collective/ps4-hen/releases/download/pre-release-main-186/hen.bin",
-          "size": 501216,
-          "sha256": "edbe60f5309989e3dfa27a890f89dc6fe8920a1e9138623cdc7811ba5e1c3c1f"
+          "url": "https://github.com/Scene-Collective/ps4-hen/releases/download/pre-release-main-189/hen.bin",
+          "size": 501920,
+          "sha256": "2de1daf69b84906ce0ef18a1d5a37c96b5ee37bd9d8d28027512e4789948a134"
         }
       ],
-      "popularity": 172,
+      "popularity": 3,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
-      "updated_at": "2026-12-02T01:00:05Z"
+      "updated_at": "2026-12-05T07:08:13Z"
     },
     {
       "id": "vitadbtoo-vita:560",
@@ -148121,10 +148121,10 @@
         "utilities"
       ],
       "description": "A homebrew menu for the switch.\n\nFeatures: \nLaunch homebrew\nFile browser\nAppstore\nCreate / installer forwarders for homebrew\nTheme browser, powered by Themezer\nAnd many more! \n A homebrew menu for the switch.",
-      "added_at": "2026-11-19",
+      "added_at": "2026-12-03",
       "summary": "A hbmenu alternative",
       "author": "iTotalJustice",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "license": "GPLv3",
       "icon_url": null,
       "release_url": "https://github.com/ITotalJustice/sphaira",
@@ -148133,8 +148133,8 @@
           "format": "hbas",
           "filename": "sphaira.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/sphaira/manifest.install",
-          "size": 5519,
-          "sha256": "f98821ac8230f626c00d31ea349f3b05254729ee842bf48a0f035ee6fc0e11ac"
+          "size": 5537,
+          "sha256": "2ff0cce88e62e1a5cb4784fb7bd79509c78b0cbd35e05dc65f2b3ea33bd8bac0"
         }
       ],
       "popularity": 71064,
@@ -148142,7 +148142,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "vitadbtoo-psp:3311",
@@ -154297,10 +154297,10 @@
         "games"
       ],
       "description": "Switch Hero is a rhythm game built for Nintendo Switch, designed for both standard controllers and guitar controllers.\n\nInspired by classic guitar rhythm games, Switch Hero brings fast, arcade-style note highway gameplay to the Switch with support for Joy-Con, Pro Controller, and compatible Wii guitar controllers.\n\nThe game supports Clone Hero-style custom song libraries, allowing players to bring their existing songs and charts into a portable console experience.\n\nFeatures include:\n\n• Joy-Con and Pro Controller support\n• Compatible Wii guitar controller support\n• Custom songs and charts\n• Clone Hero-compatible song structure\n• Multiple difficulty levels\n• Score tracking and performance feedback\n• Classic five-lane rhythm gameplay\n• Responsive gameplay designed specifically for Nintendo Switch\n\nWhether you're playing casually with a controller or using a guitar for the full rhythm-game experience, Switch Hero is built to make custom rhythm gaming portable.",
-      "added_at": "2026-10-07",
+      "added_at": "2026-12-03",
       "summary": "A rhythm game for Nintendo Switch",
       "author": "Rodrigo Ferreira",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "license": "MIT",
       "icon_url": null,
       "release_url": "https://github.com/R-drg/switch-hero",
@@ -154309,8 +154309,8 @@
           "format": "hbas",
           "filename": "SwitchHero.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/SwitchHero/manifest.install",
-          "size": 16381,
-          "sha256": "e7c68b8b2af29ef793742523c341271b5f82954de8a160980fae1009dbea4d3b"
+          "size": 30155,
+          "sha256": "e0056f92704bdfc36de2980b6f067223b2ae8b6b25f572f0b4dd9cc4caf5f239"
         }
       ],
       "popularity": 1649,
@@ -154318,7 +154318,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-10-20"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "hbas-switch:SwitchNotificationLED",
@@ -155448,10 +155448,10 @@
       "name": "sys-clk",
       "categories": [],
       "description": "NOTE: This package currently requires editing files via an external app or PC to function\n\nSwitch sysmodule allowing you to set cpu/gpu/mem clocks according to the running application and docked state.\n\nPresets can be customized by adding them to the ini config file located at /config/sys-clk/config.ini, using the following template for each app:\n\n[Application Title ID]\ndocked_cpu=\ndocked_gpu=\ndocked_mem=\nhandheld_cpu=\nhandheld_gpu=\nhandheld_mem=\n\nReplace Application Title ID with the title id of the game/application you're interested in customizing. A list of games title id can be found in Switchbrew wiki.\n\nFrequencies are expressed in mhz, and will be scaled to the nearest possible values, described in the clock table below.\n\nIf any key is omitted, value is empty or set to 0, it will be ignored.",
-      "added_at": "2025-11-16",
+      "added_at": "2026-11-29",
       "summary": "Overclock and underclock your switch's clocks per-app",
       "author": "RetroNX Team",
-      "version": "2.0.1-fix",
+      "version": "2.0.2",
       "license": "BEER WARE",
       "icon_url": null,
       "release_url": "https://github.com/retronx-team/sys-clk/",
@@ -155460,8 +155460,8 @@
           "format": "hbas",
           "filename": "sys-clk.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/sys-clk/manifest.install",
-          "size": 7923,
-          "sha256": "0eefae05ce08054706389d615afb09cde4120d23f734ab129184ed8bf6207252"
+          "size": 7967,
+          "sha256": "2237e37c55d5380a44997e6c501d6ae7400a4422d87d2638f531b693aa0fcd5f"
         }
       ],
       "popularity": 247721,
@@ -155469,7 +155469,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-02-17"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "hbas-switch:sys-clk-Editor",
@@ -164293,12 +164293,12 @@
       "categories": [
         "utilities"
       ],
-      "description": "❗Read the requirements at the bottom❗\n\nTranslateNX is a revolutionary real-time translation overlay for the Nintendo Switch. It seamlessly reads text directly from your games and translates it on-the-fly, breaking language barriers without needing any game-specific patches or mods.\n\n✨ Features\nReal-time Translation: Translate on-screen game text instantly.\nOCR Technology: Directly reads text from the screen, no game mods required.\nWide Language Support: Supports over 20 languages.\nPractical Use: Translate quickly without leaving the game using the UltraHand Overlay menu.\nMultiple Service Options: Supports Google Cloud Vision, OCR.space, DeepL, Google Cloud Translate, and MyMemory.\n\n⚠️ Step 1: Critical Prep (Required)\n\n1)Requirements: You MUST have nx-ovlloader and Ultrahand-Overlay installed for this app to work!\n\n2) To prevent your console from crashing, you must increase the UltraHand memory limit:\nOpen the UltraHand menu.\nPress + to open settings, then go to System.\nChange Overlay Memory from 4MB to 8MB.",
-      "added_at": "2026-07-16",
-      "summary": "Translate games in real time ",
+      "description": "Standalone real-time in-game translation overlay for Nintendo Switch (no PC/phone needed). Supports 102 languages with universal Unifont + RTL, in-game hotkeys, Smart Live Auto-Translate, 3 display modes, Wi-Fi QR key setup, and a built-in GitHub auto-updater.\n\nRequirements:\n• FW 23.x+ | Atmosphère 1.12.1+\n• Ultrahand 2.5.4+ | nx-ovlloader v2.0.3+\n• Overlay Memory: 10 MB (6 MB works in Classic List mode)",
+      "added_at": "2026-11-25",
+      "summary": "Real-time in-game translation overlay for Nintendo Switch",
       "author": "SertAy",
-      "version": "1.1.0",
-      "license": "All Rights Reserved",
+      "version": "2.0.0-fix",
+      "license": "Custom",
       "icon_url": null,
       "release_url": "https://github.com/sertay1/TranslateNX",
       "downloads": [
@@ -164306,8 +164306,8 @@
           "format": "hbas",
           "filename": "TranslateNX.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/TranslateNX/manifest.install",
-          "size": 10299,
-          "sha256": "f44eaaab9d94042dd129dc52e0822467193802bbc68bd64e049390cb724045b7"
+          "size": 13139,
+          "sha256": "b209c67b8143de1e287942339e893803854b2a8647d3f9bfb8eae7fa451b7582"
         }
       ],
       "popularity": 2586,
@@ -164315,7 +164315,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-10-18"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "vitadbtoo-psp:2520",
@@ -167511,10 +167511,10 @@
         "utilities"
       ],
       "description": "WARNING: This will overwrite Tesla Menu if already installed. Includes ppkantorski's nx-ovlloader fork. \n\nUltrahand Overlay is a Tesla Menu replacement built from the ground up off of libtesla that provides powerful C/C++ commands through the usage of its own custom interpretive programming language (similar to Shell/BASH). It is a versatile tool that enables you to create and share custom command-based packages, providing enhanced functionality for managing files and directories on your SD card.\n\nWith Ultrahand, you have the flexibility to customize and shape your file management system according to your needs, empowering you with greater control over your system configurations.\n\nSupport the dev on Ko-fi: https://ko-fi.com/ppkantorski",
-      "added_at": "2026-11-08",
+      "added_at": "2026-12-01",
       "summary": "The fully craft-able overlay executor.",
       "author": "ppkantorski",
-      "version": "2.5.4",
+      "version": "2.6.4",
       "license": "GPLv2",
       "icon_url": null,
       "release_url": "https://github.com/ppkantorski/Ultrahand-Overlay",
@@ -167523,8 +167523,8 @@
           "format": "hbas",
           "filename": "UltrahandOverlay.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/UltrahandOverlay/manifest.install",
-          "size": 2823,
-          "sha256": "6e9033530662f843c720f76371e22798a4fcfe6bd6b3fbd5c8b9e281e264a89a"
+          "size": 2915,
+          "sha256": "7ec55299bb680201a556e348941a42a54c9e35515271f5b6ea5385eca18af845"
         }
       ],
       "popularity": 100613,
@@ -167532,7 +167532,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-12"
+      "updated_at": "2026-12-04"
     },
     {
       "id": "vitadbtoo-psp:3309",
@@ -181425,7 +181425,7 @@
           "format": "zip",
           "filename": "wiimc.zip",
           "url": "https://hbb1.oscwii.org/api/contents/wiimc/wiimc.zip",
-          "size": 6267833
+          "size": 6267816
         }
       ],
       "source": "Open Shop Channel",
@@ -181489,7 +181489,7 @@
           "format": "zip",
           "filename": "WiiMC-SS.zip",
           "url": "https://hbb1.oscwii.org/api/contents/WiiMC-SS/WiiMC-SS.zip",
-          "size": 5243423
+          "size": 5243406
         }
       ],
       "source": "Open Shop Channel",
