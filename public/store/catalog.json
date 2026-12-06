@@ -12416,7 +12416,7 @@
       "name": "Balatro3DS",
       "summary": "A fanmade Balatro clone for the 3DS",
       "author": "Gazpacho",
-      "version": "v2.0.7-base",
+      "version": "v2.0.8-base",
       "license": "GNU General Public License v3.0",
       "icon_url": "https://raw.githubusercontent.com/idkhan/Balatro3DS/refs/heads/main/resources/textures/1x/icon.png",
       "release_url": "https://github.com/idkhan/Balatro3DS/releases",
@@ -12424,20 +12424,20 @@
         {
           "format": "cia",
           "filename": "Balatro.cia",
-          "url": "https://github.com/idkhan/Balatro3DS/releases/download/v2.0.7-base/Balatro.cia",
-          "size": 27919296
+          "url": "https://github.com/idkhan/Balatro3DS/releases/download/v2.0.8-base/Balatro.cia",
+          "size": 31765440
         },
         {
           "format": "3dsx",
           "filename": "Balatro3DS.3dsx",
-          "url": "https://github.com/idkhan/Balatro3DS/releases/download/v2.0.7-base/Balatro3DS.3dsx",
-          "size": 17503349
+          "url": "https://github.com/idkhan/Balatro3DS/releases/download/v2.0.8-base/Balatro3DS.3dsx",
+          "size": 17980726
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-20T21:43:28Z"
+      "updated_at": "2026-12-06T00:15:10Z"
     },
     {
       "id": "vitadbtoo-vita:573",
@@ -15081,7 +15081,7 @@
       "name": "BFpilot",
       "summary": "Lightweight PS5 file manager | browser based",
       "author": "",
-      "version": "v0.4.9",
+      "version": "v0.4.4",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/itsblurf/bfpilot",
@@ -15089,15 +15089,15 @@
         {
           "format": "elf",
           "filename": "bfpilot.elf",
-          "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.9/bfpilot.elf",
-          "sha256": "b9226a4321de09d434579d651b9fdbb5ce0ccbe5c65f86bb2e951c324da4df9f"
+          "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.4/bfpilot.elf",
+          "sha256": "5a8237630260026ad054d71fbbe661e433ac9ffa2cb4eea2785769c1eb7ee1c1"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-10-24T12:48:24+08:00"
+      "updated_at": "2026-08-12T02:08:09+08:00"
     },
     {
       "id": "ps5-payloads-atlas:bfplayer-standalone.elf",
@@ -33516,7 +33516,7 @@
       "name": "Daytona USA Deluxe",
       "summary": "Port of Daytona USA Deluxe for PSVita.",
       "author": "MDashK",
-      "version": "v.1.0",
+      "version": "v.1.10",
       "title_id": "DAYUSADX0",
       "description": "Daytona USA: Deluxe is a third-person and first-person arcade and racing game in the Daytona series. The game is an updated version of Sega Saturn's Circuit Edition. Compared to the original release, Deluxe features higher framerates and resolutions, as well as better draw distance. Exclusive to this version is a new track, Silver Ocean Causeway.",
       "requirements": "- Game Data Files: your own original Daytona USA Deluxe CD",
@@ -33527,10 +33527,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "daytona-usa-deluxe-1.0.vpk",
-          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/daytona-usa-deluxe-1.0.vpk",
-          "size": 1371197,
-          "md5": "83e1231c6d922f4bede935c145667ae8"
+          "filename": "4874-daytona-usa-deluxe-1.10.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/4874-daytona-usa-deluxe-1.10.vpk",
+          "size": 1375477,
+          "md5": "6da2f1eead568389271e15b92ed7aa55"
         }
       ],
       "popularity": 0,
@@ -48693,14 +48693,14 @@
           "format": "zip",
           "filename": "Fnaf3Wii.zip",
           "url": "https://hbb1.oscwii.org/api/contents/Fnaf3Wii/Fnaf3Wii.zip",
-          "size": 1605264
+          "size": 1115320
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-05-20T00:00:00+00:00"
+      "updated_at": "2026-12-06T06:05:59+00:00"
     },
     {
       "id": "vitadbtoo-psp:1913",
@@ -52432,25 +52432,25 @@
         "ps5"
       ],
       "name": "garlic-savemgr",
-      "summary": "",
+      "summary": "A Local Save Manager for your PS5",
       "author": "",
-      "version": "v2.0.2",
+      "version": "v2.0.4",
       "license": null,
       "icon_url": null,
-      "release_url": "https://git.etawen.dev/earthonion/garlic-savemgr",
+      "release_url": "https://github.com/earthonion/garlic-savemgr",
       "downloads": [
         {
           "format": "elf",
           "filename": "garlic-savemgr.elf",
-          "url": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/download/v2.0.2/garlic-savemgr.elf",
-          "sha256": null
+          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.4/garlic-savemgr.elf",
+          "sha256": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-27T12:33:49+08:00"
+      "updated_at": "2026-12-04T21:11:01+08:00"
     },
     {
       "id": "ps5-payloads-atlas:garlic-worker-ps5.elf",
@@ -52458,25 +52458,25 @@
         "ps5"
       ],
       "name": "garlic-worker",
-      "summary": "",
+      "summary": "Help decrypt, encrypt, and resign PS4/PS5 saves",
       "author": "",
-      "version": "v1.6.6",
+      "version": "v1.7.5",
       "license": null,
       "icon_url": null,
-      "release_url": "https://git.etawen.dev/earthonion/garlic-worker",
+      "release_url": "https://github.com/earthonion/garlic-worker",
       "downloads": [
         {
           "format": "elf",
           "filename": "garlic-worker-ps5.elf",
-          "url": "https://git.etawen.dev/earthonion/garlic-worker/releases/download/v1.6.6/garlic-worker-ps5.elf",
-          "sha256": null
+          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.5/garlic-worker-ps5.elf",
+          "sha256": "6de7ee28646b6bc1578365ee0c666f62d05e996f60f1a2e1d76e692e987c53bd"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-19T00:36:59+08:00"
+      "updated_at": "2026-12-06T01:20:59+08:00"
     },
     {
       "id": "vitadbtoo-psp:2741",
@@ -54022,7 +54022,7 @@
       "name": "Ghost in the Shell: First Assault",
       "summary": "Offline version of Ghost in the Shell: Stand Alone Complex First Assault Online with bots for PSVita.",
       "author": "arielxflores",
-      "version": "v.1.0",
+      "version": "v.1.1",
       "title_id": "GITS00001",
       "description": "Offline version of Ghost in the Shell: Stand Alone Complex First Assault Online with bots for PSVita.",
       "requirements": "- Game Data Files: your own copy of the PC game, converted with the GITSFA-Vita DataBuilder from the release page",
@@ -54034,9 +54034,9 @@
         {
           "format": "vpk",
           "filename": "GITSFA-Vita.vpk",
-          "url": "https://github.com/arielxflores/gitsfa-vita/releases/download/v1.0/GITSFA-Vita.vpk",
-          "size": 2156156,
-          "md5": "ca76c57357ba9a37bce9ea948aea3b9e"
+          "url": "https://github.com/arielxflores/gitsfa-vita/releases/download/v1.1/GITSFA-Vita.vpk",
+          "size": 2197999,
+          "md5": "8af7aa07108cf3661ad180d7cdc5a4e5"
         }
       ],
       "popularity": 0,
@@ -55178,7 +55178,7 @@
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
       "author": "quatric",
-      "version": "0.20.5",
+      "version": "0.21.0",
       "title_id": "000100014E3174CF",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/GodModeWii/icon.png",
@@ -55188,14 +55188,14 @@
           "format": "zip",
           "filename": "GodModeWii.zip",
           "url": "https://hbb1.oscwii.org/api/contents/GodModeWii/GodModeWii.zip",
-          "size": 9602106
+          "size": 9607964
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-28T00:00:00+00:00"
+      "updated_at": "2026-12-06T06:08:37+00:00"
     },
     {
       "id": "vitadbtoo-psp:2882",
@@ -56235,7 +56235,7 @@
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote · GameCube Controller · Classic Controller · SDHC",
       "author": "DevNull-l1r",
-      "version": "2.0",
+      "version": "2.1",
       "title_id": "000100014E89527E",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/GrabMii/icon.png",
@@ -56245,14 +56245,14 @@
           "format": "zip",
           "filename": "GrabMii.zip",
           "url": "https://hbb1.oscwii.org/api/contents/GrabMii/GrabMii.zip",
-          "size": 244127
+          "size": 245198
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-19T22:28:26+00:00"
+      "updated_at": "2026-12-06T06:11:42+00:00"
     },
     {
       "id": "vitadbtoo-psp:2110",
@@ -59067,6 +59067,32 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2012-02-18"
+    },
+    {
+      "id": "ps5-payloads-atlas:haul.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "Haul",
+      "summary": "See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and USB",
+      "author": "",
+      "version": "v0.3.1",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/dang3rzone/haul",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "haul.elf",
+          "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.3.1/haul.elf",
+          "sha256": "4c99dd8b0741f8e62fa3eef7f9f28c866b10d433c93d0a2bfd56353dca0eb55c"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-06T01:32:35+08:00"
     },
     {
       "id": "vitadbtoo-vita:682",
@@ -69925,14 +69951,14 @@
           "format": "zip",
           "filename": "kidpix.zip",
           "url": "https://hbb1.oscwii.org/api/contents/kidpix/kidpix.zip",
-          "size": 2601483
+          "size": 2601245
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-10-20T00:00:00+00:00"
+      "updated_at": "2026-12-06T06:08:52+00:00"
     },
     {
       "id": "open-shop-channel-wii:kidspaint",
@@ -71086,7 +71112,7 @@
       "name": "kstuff-lite",
       "summary": "",
       "author": "",
-      "version": "1.2-dr-test2",
+      "version": "1.2-dr-test1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/drakmor/kstuff-lite",
@@ -71094,15 +71120,15 @@
         {
           "format": "elf",
           "filename": "kstuff.elf",
-          "url": "https://github.com/drakmor/kstuff-lite/releases/download/1.2-dr-test2/kstuff.elf",
-          "sha256": "2b699d411079a21dba7c39a02993fc0fb21e52f434103e884a0c892fafe56b75"
+          "url": "https://github.com/drakmor/kstuff-lite/releases/download/1.2-dr-test1/kstuff.elf",
+          "sha256": "9c1b242eaed3704ef18be45d001a2c4ebf2d9222cfe3cbb0f0c3db33309abac9"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-06-12T05:24:28+08:00"
+      "updated_at": "2026-05-31T21:18:16+08:00"
     },
     {
       "id": "ps5-payloads-atlas:kstuff-lite-echostretch.elf",
@@ -73140,19 +73166,19 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3060812
+          "size": 3064072
         },
         {
           "format": "cia",
           "filename": "isle.cia",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-          "size": 2201536
+          "size": 2204096
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-05T06:18:16Z"
+      "updated_at": "2026-12-06T04:20:23Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -89857,7 +89883,7 @@
       "name": "NeoEnabler",
       "summary": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
       "author": "",
-      "version": "v0.7.1-experimental",
+      "version": "0.7.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/gasb07/neoenabler",
@@ -89865,15 +89891,15 @@
         {
           "format": "elf",
           "filename": "neo-manager.elf",
-          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.7.1-experimental/neo-manager.elf",
-          "sha256": "0be44a3d2f5f60550167844da991aafa859f733358077a1e45ee6cb77c1c064a"
+          "url": "https://github.com/gasb07/NeoEnabler/releases/download/0.7.0/neo-manager.elf",
+          "sha256": "4195e02fa9f1d3d6ecacdf37149db1ba4ba3e6261d6a10d47d3c92b56ce9d4c6"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-26T03:45:25+08:00"
+      "updated_at": "2026-11-16T18:20:02+08:00"
     },
     {
       "id": "vitadbtoo-psp:2584",
@@ -91831,7 +91857,7 @@
       "name": "NFS Carbon",
       "summary": "Port of Need for Speed Carbon for PSVita.",
       "author": "Swisha33",
-      "version": "v.0.3.0",
+      "version": "v.0.5.0",
       "title_id": "NFSCVITA0",
       "description": "Port of Need for Speed Carbon for PSVita.",
       "requirements": "- Game Data Files: PC",
@@ -91843,9 +91869,9 @@
         {
           "format": "vpk",
           "filename": "NFSCVita.vpk",
-          "url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.3.0/NFSCVita.vpk",
-          "size": 15561208,
-          "md5": "58b342846da45775a2396b8da8bd2b21"
+          "url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.5.0/NFSCVita.vpk",
+          "size": 15590349,
+          "md5": "b3fab2483b999a7543b1a6804fd5d832"
         }
       ],
       "popularity": 0,
@@ -96921,7 +96947,7 @@
       "name": "onionHEN",
       "summary": "Yet another HEN enabler for jailbroken PS5",
       "author": "",
-      "version": "nightly-2026-12-05",
+      "version": "v1.0.0-beta2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/aydencharles/onionhen",
@@ -96929,15 +96955,15 @@
         {
           "format": "elf",
           "filename": "onionhen.elf",
-          "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf",
-          "sha256": "ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b"
+          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
+          "sha256": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-05T06:28:49+08:00"
+      "updated_at": "2026-12-03T22:07:32+08:00"
     },
     {
       "id": "vitadbtoo-psp:4033",
@@ -111061,6 +111087,60 @@
       "updated_at": "2011-02-06"
     },
     {
+      "id": "ps4-store:806548872",
+      "platforms": [
+        "ps4"
+      ],
+      "name": "PS4 Homebrew Store — homebrew.elf",
+      "summary": "* Overhaul Modern Approach\r\n\r\n* Fixed Crashes, Bypass CDN update, Stable 60 fps base PS4\r\n\r\n* Re-enable the CDN self-update, add release signing script\r\n\r\nStore-Loader again always runs the CDN's /update/homebrew.elf after the\r\nrevocation and RSA checks; the pkg's own elf no longer bypasses them.\r\nOffline start reuses only the last Store.self that passed those checks.\r\n\r\ntools/sign-elf.py signs homebrew.elf with the mbedtls key in keys/ and\r\nwrites homebrew.elf.sig and remote.md5, checking against the shipped\r\nrsa.pub. keys/, release/ and the signing outputs are git-ignored.\r\n\r\n* Grid view, music, settings, extra sources and offline loader\r\n\r\nStore UI\r\n- Grid view next to the carousel (touchpad switches, choice is kept)\r\n- Generative lo-fi background music (R3 toggles); libSceAudioOut is\r\n  loaded at runtime so a missing library can't stop the Store starting\r\n- Settings screen on Options: music, layout, sources, version, exit\r\n- Extra store sources: PKG-Zone style hosts (store.db) and FPKGi lists\r\n  (GAMES.json etc.), merged into one catalog, added with the system\r\n  keyboard; the catalog reloads when the source list changes\r\n- Primary fonts linked into homebrew.elf, since the CDN update replaces\r\n  only the elf and older pkgs lack them\r\n- Cover budget raised to 32 for the grid\r\n\r\nLoader\r\n- Offline mode at every CDN step: last verified Store.self, or the\r\n  pkg's own build on a first launch without a connection\r\n- make SKIP_UPDATE=1 builds a test loader that runs the pkg's elf",
+      "author": "LightningMods",
+      "version": "4.7",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/LightningMods/PS4-Store/releases/tag/4.7",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "homebrew.elf",
+          "url": "https://github.com/LightningMods/PS4-Store/releases/download/4.7/homebrew.elf",
+          "size": 4312016,
+          "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
+        }
+      ],
+      "popularity": 3104,
+      "source": "PS4 Homebrew Store",
+      "source_url": "https://github.com/LightningMods/PS4-Store",
+      "license_url": null,
+      "updated_at": "2026-11-29T00:46:15Z"
+    },
+    {
+      "id": "ps4-hen:835654546",
+      "platforms": [
+        "ps4"
+      ],
+      "name": "PS4HEN — hen.bin",
+      "summary": "## What's Changed\n* Add 14.04 support by @yxbxO in https://github.com/Scene-Collective/ps4-hen/pull/81\n\n## New Contributors\n* @yxbxO made their first contribution in https://github.com/Scene-Collective/ps4-hen/pull/81\n\n**Full Changelog**: https://github.com/Scene-Collective/ps4-hen/compare/pre-release-main-186...pre-release-main-189",
+      "author": "Scene-Collective",
+      "version": "pre-release-main-189",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/Scene-Collective/ps4-hen/releases/tag/pre-release-main-189",
+      "downloads": [
+        {
+          "format": "bin",
+          "filename": "hen.bin",
+          "url": "https://github.com/Scene-Collective/ps4-hen/releases/download/pre-release-main-189/hen.bin",
+          "size": 501920,
+          "sha256": "2de1daf69b84906ce0ef18a1d5a37c96b5ee37bd9d8d28027512e4789948a134"
+        }
+      ],
+      "popularity": 96,
+      "source": "PS4HEN",
+      "source_url": "https://github.com/Scene-Collective/ps4-hen",
+      "license_url": null,
+      "updated_at": "2026-12-05T07:08:13Z"
+    },
+    {
       "id": "vitadbtoo-vita:560",
       "platforms": [
         "psvita"
@@ -111142,6 +111222,32 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2026-10-16T13:37:57+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:airplay-installer.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-airplay",
+      "summary": "AirPlay screen-mirroring receiver for jailbroken PS5: mirror an iPhone, iPad or Mac to your TV with sound, as a payload (not official)",
+      "author": "",
+      "version": "v0.1.2",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/rodri0x/ps5-airplay",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "airplay-installer.elf",
+          "url": "https://github.com/rodri0x/ps5-airplay/releases/download/v0.1.2/airplay-installer.elf",
+          "sha256": "70cd44bc1dbba4500ae6a9ff80b39046d8bf858a7ee275afc1b8dd36140824c7"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-10-14T03:03:26+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-app-dumper_v2.10.elf",
@@ -111409,7 +111515,7 @@
         "ps5"
       ],
       "name": "ps5-fpsunlocker-gta6",
-      "summary": "ViceTuner - Unlock FPS/FrameGen and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
+      "summary": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "author": "",
       "version": "v2.0.0",
       "license": null,
@@ -112054,30 +112160,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.7.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.8.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.7",
+      "version": "v13.1.8",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.7.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/ps5upload-13.1.7.elf",
-          "sha256": "b8d29139a03fba5c811c8bd429b449f42dcc55b858a4d62824133cceb11319de"
+          "filename": "ps5upload-13.1.8.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/ps5upload-13.1.8.elf",
+          "sha256": "c763621f2e606c2a5e93da3611bfe71459d17342d24064e2db060e3d320756b4"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-06T03:57:54+08:00"
+      "updated_at": "2026-12-06T09:47:56+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -130297,7 +130403,7 @@
       "name": "ReBOX",
       "summary": "Multi arcade board emulator for PSVita.",
       "author": "Reyanon",
-      "version": "v.0.20.31",
+      "version": "v.0.20.53",
       "title_id": "RBOX00001",
       "description": "Arcade board emulator with drivers ported from MAME 0.289, from 8-bit classics up to CPS3, Sega System 32, Cave CV1000 and PGM2. Put non-merged MAME 0.260 romsets in ux0:data/rebox/roms/.",
       "requirements": "",
@@ -130308,10 +130414,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "rebox-0.20.31.vpk",
-          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/rebox-0.20.31.vpk",
-          "size": 10751757,
-          "md5": "865a08321afedcfbc9c454a3d4ba8ab7"
+          "filename": "rebox-0.20.53.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/rebox-0.20.53.vpk",
+          "size": 10993585,
+          "md5": "0da43197afcf400b19cb01cdbfa0fe7b"
         }
       ],
       "popularity": 0,
@@ -132152,7 +132258,7 @@
       "name": "ReSys12",
       "summary": "Namco System 12 arcade emulator.",
       "author": "Reyanon",
-      "version": "v.0.1.330",
+      "version": "v.0.1.333",
       "title_id": "RSYS00012",
       "description": "ReSys12 is an emulator for the Namco System 12 arcade board, the PlayStation-based hardware used by Tekken Tag Tournament, Tekken 3, Soul Calibur, Ehrgeiz, Point Blank 2 and other Namco titles from 1997 to 2001.\nThe R3000A CPU, GTE and GPU emulation come from pcsx_rearmed, using its ARMv7 dynamic recompiler, NEON GTE and the gpu_neon software rasterizer. The System 12 board itself (ROM banking, KC0xx protection, ROM DMA, the H8/3002 sub CPU, the C352 sound chip, EEPROM and JVS I/O) is ported from MAME.\nThe main CPU, the GPU rasterizer and the sound run on separate CPU cores. Idle loops of the main CPU and the H8/3002 are skipped, and only the VRAM rows that changed are uploaded to the GPU. Every frame is emulated and drawn; there is no frame skipping.\n52 of the 59 MAME System 12 sets run, including fighting games, gun games (aimed with an analog stick) and driving games (wheel or lever on an analog stick). Games that need the CD-XA board (Um Jammer Lammy NOW!, Quest for Fame, Truck Kyosokyoku) are not supported.\nFeatures include a game list grouped by controller type with Playable / All / Favorites filters, save states with 10 slots and quick save, button remapping with turbo and combo keys, service mode access, aspect ratio and filter options, border artwork, and per-game settings.\nReSys12 is free software under the GNU GPL version 3.",
       "requirements": "",
@@ -132163,10 +132269,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "resys12-0.1.330.vpk",
-          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/resys12-0.1.330.vpk",
-          "size": 2113749,
-          "md5": "ebd4883314dd4f9e5821e3ba95cf122d"
+          "filename": "resys12-0.1.333.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/resys12-0.1.333.vpk",
+          "size": 2131510,
+          "md5": "70cf0ff71674f06171baf85e58513a2f"
         }
       ],
       "popularity": 0,
@@ -149639,7 +149745,7 @@
       "name": "Star Swarm",
       "summary": "Space shooter for PSVITA.",
       "author": "AnTaiCa",
-      "version": "v.1.50",
+      "version": "v.2.02",
       "title_id": "STSW00001",
       "description": "Space shooter for PSVITA.",
       "requirements": "",
@@ -149651,9 +149757,9 @@
         {
           "format": "vpk",
           "filename": "StarSwarm.vpk",
-          "url": "https://github.com/AnTaiCa/starswarm-vita/releases/download/v1.50/StarSwarm.vpk",
-          "size": 78787370,
-          "md5": "b617eb4652c698c7ee5ce675df7e4f0a"
+          "url": "https://github.com/AnTaiCa/starswarm-vita/releases/download/v2.02/StarSwarm.vpk",
+          "size": 78843362,
+          "md5": "a3baf8386fd7bc646cd3dd31c454f332"
         }
       ],
       "popularity": 0,
@@ -166365,7 +166471,7 @@
       ],
       "requirements": "wii · Wii Remote · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
       "author": "tobais200",
-      "version": "1.2",
+      "version": "1.3",
       "title_id": "000100014E371748",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/TwitchWii/icon.png",
@@ -166375,14 +166481,14 @@
           "format": "zip",
           "filename": "TwitchWii.zip",
           "url": "https://hbb1.oscwii.org/api/contents/TwitchWii/TwitchWii.zip",
-          "size": 3545943
+          "size": 3553431
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-28T00:00:00+00:00"
+      "updated_at": "2026-12-06T06:10:59+00:00"
     },
     {
       "id": "universal-db:MechanicalDragon0687/TWLFix-CFW",
@@ -179220,7 +179326,7 @@
       "name": "websrv",
       "summary": "A web server for jailbroken PS5s that accepts connections on port 8080",
       "author": "",
-      "version": "v0.35",
+      "version": "v0.34",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/ps5-payload-dev/websrv",
@@ -179228,15 +179334,15 @@
         {
           "format": "elf",
           "filename": "websrv-ps5.elf",
-          "url": "https://github.com/ps5-payload-dev/websrv/releases/download/v0.35/websrv-ps5.elf",
-          "sha256": "25501b41887a42789792d1367edd2fc892454bfe6b0b1519bc36456a581f264c"
+          "url": "https://github.com/ps5-payload-dev/websrv/releases/download/v0.34/websrv-ps5.elf",
+          "sha256": "54730c867c6e1148536fdcb370e63a7762d989ea87b62488ad4caff64d43f263"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-10-11T06:31:52+08:00"
+      "updated_at": "2026-08-03T03:51:42+08:00"
     },
     {
       "id": "vitadbtoo-psp:2231",
@@ -180118,14 +180224,14 @@
           "format": "zip",
           "filename": "wii-mobiclip-player.zip",
           "url": "https://hbb1.oscwii.org/api/contents/wii-mobiclip-player/wii-mobiclip-player.zip",
-          "size": 427189
+          "size": 400548
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-19T00:00:00+00:00"
+      "updated_at": "2026-12-06T06:10:30+00:00"
     },
     {
       "id": "open-shop-channel-wii:WiiModLite",
@@ -182504,7 +182610,7 @@
       "name": "WiliMini",
       "summary": "Bilibili client for PSP.",
       "author": "wilimini",
-      "version": "v.3.9",
+      "version": "v.3.11",
       "title_id": "UCJS10041",
       "description": "Bilibili client for PSP.",
       "requirements": "",
@@ -182515,10 +182621,10 @@
       "downloads": [
         {
           "format": "zip",
-          "filename": "WiliMini-v3.9.zip",
-          "url": "https://github.com/wilimini/WiliMini/releases/download/v3.9/WiliMini-v3.9.zip",
-          "size": 14232073,
-          "md5": "79610b99a01ee3ac3151ff03af6ea712"
+          "filename": "WiliMini-v3.11.zip",
+          "url": "https://github.com/wilimini/WiliMini/releases/download/v3.11/WiliMini-v3.11.zip",
+          "size": 14669255,
+          "md5": "4d8c73c1bf7eab339117e008a3a672f0"
         }
       ],
       "popularity": 0,
@@ -183374,7 +183480,7 @@
       "name": "Wolff's Store",
       "summary": "Client for the Wolff's Room homebrew collection.",
       "author": "WolffsRoom",
-      "version": "v.1.1.4",
+      "version": "v.1.1.8",
       "title_id": "WFFS00042",
       "description": "Client for the Wolff's Room homebrew collection.",
       "requirements": "",
@@ -183386,9 +183492,9 @@
         {
           "format": "vpk",
           "filename": "WolffsStore.vpk",
-          "url": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.1.4/WolffsStore.vpk",
-          "size": 7972179,
-          "md5": "f5f7ddb7b3fad7584a57ebcf98877604"
+          "url": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.1.8/WolffsStore.vpk",
+          "size": 7981723,
+          "md5": "0112d2d64379f3244d483e21f76c6050"
         }
       ],
       "popularity": 0,
@@ -184551,7 +184657,7 @@
       "name": "Xash3D-FWGS",
       "summary": "Port of Xash3D-FWGS for PSVITA.",
       "author": "Xash3D-FWGS Team & fgsfdsfgs",
-      "version": "Nightly 2026-12-03",
+      "version": "Nightly 2026-12-05",
       "title_id": "XASH10000",
       "description": "Port of Xash3D-FWGS for PSVITA.\nXash3D-FWGS is an open source re-creation of the GoldSrc engine, a modified Quake Engine running Half-Life, Counter Strike and Team Fortress.\n\nNOTE: Data files are slightly different from vitaXash3D. This means both versions can't be installed at the same time.",
       "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -184564,8 +184670,8 @@
           "format": "zip",
           "filename": "xash3d-fwgs-psvita.7z",
           "url": "https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-psvita.7z",
-          "size": 27959362,
-          "md5": "32a2f790e94be07806d17a69c65b4cc1"
+          "size": 27961583,
+          "md5": "b3aa46f725eae56110ee544c3fa2b1ab"
         },
         {
           "format": "data",
@@ -189402,18 +189508,5 @@
       "homepage": "https://github.com/Scene-Collective/ps4-hen"
     }
   ],
-  "errors": [
-    {
-      "source": "ps4-goldhen",
-      "error": "HTTP Error 403: rate limit exceeded"
-    },
-    {
-      "source": "ps4-store",
-      "error": "HTTP Error 403: rate limit exceeded"
-    },
-    {
-      "source": "ps4-hen",
-      "error": "HTTP Error 403: rate limit exceeded"
-    }
-  ]
+  "errors": []
 }
