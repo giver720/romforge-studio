@@ -4733,21 +4733,21 @@
       "categories": [
         "utilities"
       ],
-      "description": "可从 SD 卡、HTTP 地址或手机/电脑浏览器安装 NSP、NSZ、XCI、XCZ；本应用不托管任何游戏内容。安装受支持的《集合啦!动物森友会》本体或更新后会自动安装 3.0.3 动森 Game Agent，所有文件逐项 SHA-256 校验。\n\nInstalls NSP, NSZ, XCI and XCZ packages from the SD card, an HTTP address or a phone/computer browser; no game content is hosted by this app. Installs the Game Agent for 3.0.3 automatically after a supported game or update, with SHA-256 verification for every file.",
-      "added_at": "2026-10-24",
+      "description": "ACNH-Manager 用于安装、更新和管理动森 Game Agent，也可从 SD 卡、网址或手机/电脑浏览器安装游戏包。动森 Game Agent 运行在《集合啦！动物森友会》3.0.3 中，提供聊天码入包、我的设计和岛屿工具等增强功能。本应用不托管游戏内容。\n\nACNH-Manager installs, updates, and manages the Game Agent, and can also install game packages from an SD card, a URL, or a phone or computer browser. The Game Agent runs inside Animal Crossing: New Horizons 3.0.3 and adds chat-code item delivery, My Design, and island tools. This app does not host game content.",
+      "added_at": "2026-12-06",
       "summary": "Switch game installer and manager for the Game Agent.",
       "author": "acnh-game",
-      "version": "2.2.1",
+      "version": "2.4.7",
       "license": "GPLv3",
       "icon_url": null,
-      "release_url": "https://gitee.com/acnh-game/acnh-manager",
+      "release_url": "https://github.com/acnh-game/acnh-manager",
       "downloads": [
         {
           "format": "hbas",
           "filename": "acnh-manager.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/acnh-manager/manifest.install",
-          "size": 3754,
-          "sha256": "58111d1296a17dca99da23c806166da7459e9003c23da927c8562b49aa6fc08b"
+          "size": 4258,
+          "sha256": "432942e8320701855b26681b2fdddf3c9a4136e9131c1b53083265fcffa87f5e"
         }
       ],
       "popularity": 624,
@@ -4755,7 +4755,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-10-24"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "vitadbtoo-psp:4518",
@@ -9594,7 +9594,7 @@
       "name": "ARK-5",
       "summary": "Custom firmware for PSP and the PSVita ePSP.",
       "author": "PSP-Arkfive",
-      "version": "Nightly 2026-12-04",
+      "version": "Nightly 2026-12-06",
       "title_id": null,
       "description": "Custom firmware for PSP and the PSVita ePSP.",
       "requirements": "",
@@ -9607,8 +9607,8 @@
           "format": "zip",
           "filename": "ARK-5.zip",
           "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
-          "size": 350896,
-          "md5": "bdb77d69f727e271942fb8708fd4d59b"
+          "size": 354275,
+          "md5": "be27d4d04e2718ac92486b1643a9c854"
         }
       ],
       "popularity": 0,
@@ -48700,7 +48700,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-06T06:05:59+00:00"
+      "updated_at": "2026-05-20T00:00:00+00:00"
     },
     {
       "id": "vitadbtoo-psp:1913",
@@ -55195,7 +55195,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-06T06:08:37+00:00"
+      "updated_at": "2026-11-28T00:00:00+00:00"
     },
     {
       "id": "vitadbtoo-psp:2882",
@@ -59074,9 +59074,9 @@
         "ps5"
       ],
       "name": "Haul",
-      "summary": "See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and USB",
+      "summary": "See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and USB. Upgraded file management system.",
       "author": "",
-      "version": "v0.3.1",
+      "version": "v0.4.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/dang3rzone/haul",
@@ -59084,15 +59084,15 @@
         {
           "format": "elf",
           "filename": "haul.elf",
-          "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.3.1/haul.elf",
-          "sha256": "4c99dd8b0741f8e62fa3eef7f9f28c866b10d433c93d0a2bfd56353dca0eb55c"
+          "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.4.1/haul.elf",
+          "sha256": "ae052e0a35014ac911c207c870fc4c771e12436bff68902e4c49de10310de3bc"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-06T01:32:35+08:00"
+      "updated_at": "2026-12-07T01:50:27+08:00"
     },
     {
       "id": "vitadbtoo-vita:682",
@@ -59501,30 +59501,30 @@
       "updated_at": "2008-05-10"
     },
     {
-      "id": "ps5-payloads-atlas:hearbridge-1.4.3.elf",
+      "id": "ps5-payloads-atlas:hearbridge-1.4.4.elf",
       "platforms": [
         "ps5"
       ],
       "name": "HearBridge-PS5",
       "summary": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
       "author": "",
-      "version": "v1.4.3",
+      "version": "v1.4.4",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/x-f1reball-x/hearbridge-ps5",
       "downloads": [
         {
           "format": "elf",
-          "filename": "hearbridge-1.4.3.elf",
-          "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.3/HearBridge-1.4.3.elf",
-          "sha256": "cc3ed39ee208ab76d0da2b3e99596a7037474f6d7238f98452c23130bdc7f379"
+          "filename": "hearbridge-1.4.4.elf",
+          "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.4/HearBridge-1.4.4.elf",
+          "sha256": "25ae2e73a2ec0627c4d45f61a5f7c420fe688cbb4a7de2cf4167764d95d0f3d8"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-20T03:48:23+08:00"
+      "updated_at": "2026-12-07T01:04:11+08:00"
     },
     {
       "id": "vitadbtoo-psp:2135",
@@ -66535,6 +66535,37 @@
       "updated_at": "2026-11-02"
     },
     {
+      "id": "universal-db:Jaludex/3ds-Jnumcalc",
+      "platforms": [
+        "3ds"
+      ],
+      "name": "J's Numeric Calculator",
+      "summary": "Scientific calculator, interactive Desmos-style grapher, and numerical methods suite for Nintendo 3DS",
+      "author": "Jaludex",
+      "version": "v1.0.0",
+      "license": "MIT License",
+      "icon_url": "https://raw.githubusercontent.com/Jaludex/3ds-Jnumcalc/main/assets/icon.png",
+      "release_url": "https://github.com/Jaludex/3ds-Jnumcalc/releases",
+      "downloads": [
+        {
+          "format": "3dsx",
+          "filename": "3ds-Jnumcalc-1.0.0-3ds.3dsx",
+          "url": "https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.0.0/3ds-Jnumcalc-1.0.0-3ds.3dsx",
+          "size": 340224
+        },
+        {
+          "format": "cia",
+          "filename": "3ds-Jnumcalc-1.0.0-3ds.cia",
+          "url": "https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.0.0/3ds-Jnumcalc-1.0.0-3ds.cia",
+          "size": 432064
+        }
+      ],
+      "source": "Universal-DB",
+      "source_url": "https://db.universal-team.net/",
+      "license_url": null,
+      "updated_at": "2026-12-06T06:39:39Z"
+    },
+    {
       "id": "hbas-switch:J2MENXX",
       "platforms": [
         "switch"
@@ -66914,7 +66945,7 @@
       "name": "Jazz² Resurrection",
       "summary": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "author": "deathkiller",
-      "version": "Nightly 2026-12-04 (84c0623)",
+      "version": "Nightly 2026-12-06 (b60953b)",
       "title_id": "JAZZ20000",
       "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -66927,8 +66958,8 @@
           "format": "vpk",
           "filename": "jazz2-resurrection.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
-          "size": 9285486,
-          "md5": "6ca84f64f5eb63b0ce45bad59b0314ee"
+          "size": 9362450,
+          "md5": "eb35a18c4fb7dc2ad9cfadf8539186cd"
         }
       ],
       "popularity": 0,
@@ -69958,7 +69989,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-06T06:08:52+00:00"
+      "updated_at": "2026-10-20T00:00:00+00:00"
     },
     {
       "id": "open-shop-channel-wii:kidspaint",
@@ -73201,8 +73232,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7201997,
-          "md5": "d2da349fef99dabab3fd548a335e29c3"
+          "size": 7203061,
+          "md5": "0f508d0a4b27e5cbe837bfc8b18260ea"
         }
       ],
       "popularity": 0,
@@ -104076,7 +104107,7 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.5.10",
+      "version": "v1.5.11",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
@@ -104084,14 +104115,14 @@
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.10/PictoRelay.cia",
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.11/PictoRelay.cia",
           "size": 7387072
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-05T02:38:41Z"
+      "updated_at": "2026-12-06T17:20:46Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -111107,7 +111138,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 3104,
+      "popularity": 3249,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -111134,7 +111165,7 @@
           "sha256": "2de1daf69b84906ce0ef18a1d5a37c96b5ee37bd9d8d28027512e4789948a134"
         }
       ],
-      "popularity": 96,
+      "popularity": 128,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -111510,30 +111541,30 @@
       "updated_at": "2026-06-19T20:34:09+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:vicetuner_v2.0.0.elf",
+      "id": "ps5-payloads-atlas:vicetuner_v2.1.0.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-fpsunlocker-gta6",
-      "summary": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
+      "summary": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "author": "",
-      "version": "v2.0.0",
+      "version": "v2.1.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/hsgod/ps5-fpsunlocker-gta6",
       "downloads": [
         {
           "format": "elf",
-          "filename": "vicetuner_v2.0.0.elf",
-          "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.0.0/ViceTuner_v2.0.0.elf",
-          "sha256": "a1053262b03730a0854be070f61cda08379a4201955bb2c2e248714b1ccfaba5"
+          "filename": "vicetuner_v2.1.0.elf",
+          "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.0/ViceTuner_v2.1.0.elf",
+          "sha256": "96fa56c7915721136f6270efa15aefb833fe765363f57b12b42246f78c16a505"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-04T15:44:46+08:00"
+      "updated_at": "2026-12-06T17:57:50+08:00"
     },
     {
       "id": "ps5-payloads-atlas:game-compressor.elf",
@@ -112160,30 +112191,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.8.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.10.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.8",
+      "version": "v13.1.10",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.8.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/ps5upload-13.1.8.elf",
-          "sha256": "c763621f2e606c2a5e93da3611bfe71459d17342d24064e2db060e3d320756b4"
+          "filename": "ps5upload-13.1.10.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-13.1.10.elf",
+          "sha256": "6bf0789e619a249e8fdc6af278491859c63810b75bdb391ea5fa8cb622e975ed"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-06T09:47:56+08:00"
+      "updated_at": "2026-12-06T23:51:37+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -162574,7 +162605,7 @@
       "name": "TJAP_3DS",
       "summary": "TJAPlayer for 3DS - Music game of the TJA file.",
       "author": "TogeToge & MarioGames",
-      "version": "v2.4.4B",
+      "version": "v2.4.5",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/LuMariGames/TJAP_3DS/main/resource/icon.png",
       "release_url": "https://github.com/LuMariGames/TJAP_3DS/releases",
@@ -162582,20 +162613,20 @@
         {
           "format": "3dsx",
           "filename": "TJAP_3DS.3dsx",
-          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.4B/TJAP_3DS.3dsx",
-          "size": 10263960
+          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5/TJAP_3DS.3dsx",
+          "size": 10276360
         },
         {
           "format": "cia",
           "filename": "TJAP_3DS.cia",
-          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.4B/TJAP_3DS.cia",
-          "size": 10433472
+          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5/TJAP_3DS.cia",
+          "size": 10441664
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-27T04:01:59Z"
+      "updated_at": "2026-11-30T03:19:49Z"
     },
     {
       "id": "vitadbtoo-psp:984",
@@ -166153,35 +166184,35 @@
       "updated_at": "2022-09-11"
     },
     {
-      "id": "universal-db:git-effl/Tux-Pong",
+      "id": "universal-db:git-effl/Tux-Paddle",
       "platforms": [
         "3ds"
       ],
-      "name": "Tux Pong!",
+      "name": "Tux Paddle!",
       "summary": "A fork of the Scratch Version of Nate Pong, built on the Scratch Everywhere! runtime. Based on Tux,the mascot for Linux,and Konqi,the mascot for KDE.",
       "author": "effL",
-      "version": "v1.2",
+      "version": "v1.3",
       "license": "Main App: GNU Lesser General Public License v3.0 / MIT License / Fonts: CC BY-SA 3.0 / SIL Open Font License ",
-      "icon_url": "https://raw.githubusercontent.com/git-effl/Tux-Pong/refs/heads/main/gfx/icon.png",
-      "release_url": "https://github.com/git-effl/Tux-Pong/releases",
+      "icon_url": "https://raw.githubusercontent.com/git-effl/Tux-Paddle/refs/heads/master/gfx/icon.png",
+      "release_url": "https://github.com/git-effl/Tux-Paddle/releases",
       "downloads": [
         {
           "format": "3dsx",
-          "filename": "tuxpong.3dsx",
-          "url": "https://github.com/git-effl/Tux-Paddle/releases/download/v1.2/tuxpong.3dsx",
-          "size": 35610312
+          "filename": "tuxpaddle.3dsx",
+          "url": "https://github.com/git-effl/Tux-Paddle/releases/download/v1.3/tuxpaddle.3dsx",
+          "size": 35744124
         },
         {
           "format": "cia",
-          "filename": "tuxpong.cia",
-          "url": "https://github.com/git-effl/Tux-Paddle/releases/download/v1.2/tuxpong.cia",
-          "size": 34005952
+          "filename": "tuxpaddle.cia",
+          "url": "https://github.com/git-effl/Tux-Paddle/releases/download/v1.3/tuxpaddle.cia",
+          "size": 34141120
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-29T12:50:26Z"
+      "updated_at": "2026-12-06T09:10:25Z"
     },
     {
       "id": "vitadbtoo-psp:4261",
@@ -166488,7 +166519,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-06T06:10:59+00:00"
+      "updated_at": "2026-12-03T00:00:00+00:00"
     },
     {
       "id": "universal-db:MechanicalDragon0687/TWLFix-CFW",
@@ -179495,30 +179526,30 @@
       "updated_at": "2026-11-11"
     },
     {
-      "id": "ps5-payloads-atlas:wfm-7zip-helper-v26.04-0.elf",
+      "id": "ps5-payloads-atlas:wfm-7zip-helper-v26.06-0.elf",
       "platforms": [
         "ps5"
       ],
       "name": "wfm-7zip-helper",
       "summary": "A separate extraction helper based on 7zip for PS5 Web File Manager.",
       "author": "",
-      "version": "v26.04-0",
+      "version": "v26.06-0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/owendswang/wfm-7zip-helper",
       "downloads": [
         {
           "format": "elf",
-          "filename": "wfm-7zip-helper-v26.04-0.elf",
-          "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.04-0/wfm-7zip-helper-v26.04-0.elf",
-          "sha256": "6acc2972d358dfc92b5ac66cf8cb9ca8613c096bde56ce790077a6831fb17825"
+          "filename": "wfm-7zip-helper-v26.06-0.elf",
+          "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.06-0/wfm-7zip-helper-v26.06-0.elf",
+          "sha256": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-10-22T23:27:06+08:00"
+      "updated_at": "2026-12-07T02:19:50+08:00"
     },
     {
       "id": "vitadbtoo-psp:2587",
@@ -180231,7 +180262,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-06T06:10:30+00:00"
+      "updated_at": "2026-11-19T00:00:00+00:00"
     },
     {
       "id": "open-shop-channel-wii:WiiModLite",
@@ -184657,7 +184688,7 @@
       "name": "Xash3D-FWGS",
       "summary": "Port of Xash3D-FWGS for PSVITA.",
       "author": "Xash3D-FWGS Team & fgsfdsfgs",
-      "version": "Nightly 2026-12-05",
+      "version": "Nightly 2026-12-06",
       "title_id": "XASH10000",
       "description": "Port of Xash3D-FWGS for PSVITA.\nXash3D-FWGS is an open source re-creation of the GoldSrc engine, a modified Quake Engine running Half-Life, Counter Strike and Team Fortress.\n\nNOTE: Data files are slightly different from vitaXash3D. This means both versions can't be installed at the same time.",
       "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -184670,8 +184701,8 @@
           "format": "zip",
           "filename": "xash3d-fwgs-psvita.7z",
           "url": "https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-psvita.7z",
-          "size": 27961583,
-          "md5": "b3aa46f725eae56110ee544c3fa2b1ab"
+          "size": 27961739,
+          "md5": "1ab6a8472a55ebefb738be4997a3dfbe"
         },
         {
           "format": "data",
