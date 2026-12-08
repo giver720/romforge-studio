@@ -2050,7 +2050,7 @@
       "name": "3DS Recorder",
       "summary": "Record games, the HOME Menu and apps on your 3DS",
       "author": "Max Bolhar",
-      "version": "v1.7.0",
+      "version": "v2.0.2",
       "license": "MIT License",
       "icon_url": "https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/icon.png",
       "release_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases",
@@ -2058,20 +2058,20 @@
         {
           "format": "3dsx",
           "filename": "3ds-recorder.3dsx",
-          "url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/3ds-recorder.3dsx",
-          "size": 8619624
+          "url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.2/3ds-recorder.3dsx",
+          "size": 8851516
         },
         {
           "format": "cia",
           "filename": "3ds-recorder.cia",
-          "url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/3ds-recorder.cia",
-          "size": 8397760
+          "url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.2/3ds-recorder.cia",
+          "size": 8852416
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-23T20:23:14Z"
+      "updated_at": "2026-12-07T19:49:34Z"
     },
     {
       "id": "universal-db:memeToasty/3ds_sorting",
@@ -3953,6 +3953,31 @@
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
       "updated_at": "2026-04-08T10:56:01Z"
+    },
+    {
+      "id": "universal-db:wavemotion-dave/A7800DS",
+      "platforms": [
+        "3ds"
+      ],
+      "name": "A7800DS",
+      "summary": "Atari 7800 DS Emulator - updated from Alekmaul's original. Striving for accuracy and speed on the venerable DS handheld. Don't expect perfect emulation but things are good enough to enjoy Atari's last major 8-bit console.",
+      "author": "AlekMaul / wavemotion-dave",
+      "version": "5.3",
+      "license": null,
+      "icon_url": "https://db.universal-team.net/assets/images/icons/a7800ds.png",
+      "release_url": "https://github.com/wavemotion-dave/A7800DS/releases",
+      "downloads": [
+        {
+          "format": "nds",
+          "filename": "A7800DS.nds",
+          "url": "https://github.com/wavemotion-dave/A7800DS/releases/download/5.3/A7800DS.nds",
+          "size": 658432
+        }
+      ],
+      "source": "Universal-DB",
+      "source_url": "https://db.universal-team.net/",
+      "license_url": null,
+      "updated_at": "2026-12-01T20:46:50Z"
     },
     {
       "id": "universal-db:wavemotion-dave/A8DS",
@@ -13464,7 +13489,7 @@
       "name": "Battle for Bikini Bottom",
       "summary": "Port of SpongeBob SquarePants: Battle for Bikini Bottom for PSVITA, based on the decompilation.",
       "author": "Rinnegatamante",
-      "version": "v.1.2",
+      "version": "v.1.3",
       "title_id": "BBVT00002",
       "description": "Port of SpongeBob SquarePants: Battle for Bikini Bottom for PSVITA, based on the decompilation.",
       "requirements": "- Game Data Files: your own copy of Battle for Bikini Bottom",
@@ -13476,9 +13501,9 @@
         {
           "format": "vpk",
           "filename": "bfbb.vpk",
-          "url": "https://github.com/Rinnegatamante/bfbb-vita/releases/download/v.1.2/bfbb.vpk",
-          "size": 4458754,
-          "md5": "9766870dca95086cb5775def9d30e9a5"
+          "url": "https://github.com/Rinnegatamante/bfbb-vita/releases/download/v.1.3/bfbb.vpk",
+          "size": 4459352,
+          "md5": "5e569a5e4b6358153a1099cbf47206b8"
         }
       ],
       "popularity": 0,
@@ -32783,7 +32808,7 @@
       "name": "Dancing Every Night",
       "summary": "A community rhythm game in the spirit of osu!",
       "author": "m-a-fr",
-      "version": "v.1.1.0",
+      "version": "v.1.2.0",
       "title_id": "DNEN00001",
       "description": "A community rhythm game in the spirit of osu!",
       "requirements": "",
@@ -32794,10 +32819,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "DancingEveryNight-1.1.0.vpk",
-          "url": "https://github.com/m-a-fr/dancing-every-night/releases/download/v1.1.0/DancingEveryNight-1.1.0.vpk",
-          "size": 23215572,
-          "md5": "47a2e223917947b58b0a31595dcda67a"
+          "filename": "DancingEveryNight-1.2.0.vpk",
+          "url": "https://github.com/m-a-fr/dancing-every-night/releases/download/v1.2.0/DancingEveryNight-1.2.0.vpk",
+          "size": 23371480,
+          "md5": "7355cd0e0a0b49c6f2b51fbf8b2403f5"
         }
       ],
       "popularity": 0,
@@ -56634,7 +56659,7 @@
       "name": "GreenVita (xconsole)",
       "summary": "Xbox Cloud Gaming and Xbox remote play for PSVita, continued fork of GreenVita.",
       "author": "joaopedr00000",
-      "version": "v.0.3.8",
+      "version": "v.0.3.9",
       "title_id": "GREENVITA",
       "description": "Xbox Cloud Gaming and Xbox remote play for PSVita, continued fork of GreenVita.",
       "requirements": "",
@@ -56646,9 +56671,9 @@
         {
           "format": "vpk",
           "filename": "green-vita.vpk",
-          "url": "https://github.com/joaopedr00000/green-vita-xconsole/releases/download/v0.3.8/green-vita.vpk",
-          "size": 13255918,
-          "md5": "8f79f91671e5a128d4f94f2d7a870e10"
+          "url": "https://github.com/joaopedr00000/green-vita-xconsole/releases/download/v0.3.9/green-vita.vpk",
+          "size": 13260556,
+          "md5": "00d0785ea6d229e92ef164c6e0d2aaf6"
         }
       ],
       "popularity": 0,
@@ -58801,7 +58826,7 @@
       "name": "HardRPG",
       "summary": "RPG Maker games player for PSVita.",
       "author": "Asukate",
-      "version": "v.0.6.2-alpha",
+      "version": "v.0.7.0-alpha",
       "title_id": "HARDRPG01",
       "description": "RPG Maker games player for PSVita.",
       "requirements": "- libshacccg.suprx",
@@ -58812,10 +58837,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "HardRPG-0.6.2.vpk",
-          "url": "https://github.com/Asukate/mkxp-z-vita/releases/download/v0.6.2-alpha/HardRPG-0.6.2.vpk",
-          "size": 31072439,
-          "md5": "430065555bbc2936cd6a940c7bbec6f2"
+          "filename": "HardRPG-0.7.0.vpk",
+          "url": "https://github.com/Asukate/mkxp-z-vita/releases/download/v0.7.0-alpha/HardRPG-0.7.0.vpk",
+          "size": 43101054,
+          "md5": "0b04fb5c75a2a36d67f1bb532e939161"
         }
       ],
       "popularity": 0,
@@ -59051,7 +59076,7 @@
       "name": "Haul",
       "summary": "See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and USB. Upgraded file management system.",
       "author": "",
-      "version": "v0.4.1",
+      "version": "v0.6.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/dang3rzone/haul",
@@ -59059,15 +59084,15 @@
         {
           "format": "elf",
           "filename": "haul.elf",
-          "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.4.1/haul.elf",
-          "sha256": "ae052e0a35014ac911c207c870fc4c771e12436bff68902e4c49de10310de3bc"
+          "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.6.0/haul.elf",
+          "sha256": "141bdb4d3b3b90476b14c681363061a15f10cfeb27b1edb556440420196ec08c"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-07T01:50:27+08:00"
+      "updated_at": "2026-12-08T03:53:49+08:00"
     },
     {
       "id": "vitadbtoo-vita:682",
@@ -63482,7 +63507,7 @@
       "name": "Ignition",
       "summary": "Port of Ignition for PSVita.",
       "author": "xesf",
-      "version": "v.0.5.0",
+      "version": "v.0.6.1",
       "title_id": "IGNT00001",
       "description": "Port of Ignition for PSVita.",
       "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
@@ -63493,10 +63518,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "ignition-vita-v0.5.0.vpk",
-          "url": "https://github.com/xesf/ignition/releases/download/v0.5.0/ignition-vita-v0.5.0.vpk",
-          "size": 461672,
-          "md5": "b267283f96374bda710b2be139675488"
+          "filename": "ignition-vita-v0.6.1.vpk",
+          "url": "https://github.com/xesf/ignition/releases/download/v0.6.1/ignition-vita-v0.6.1.vpk",
+          "size": 463761,
+          "md5": "a4a32c2586fd0aab03fdc220caef2c64"
         }
       ],
       "popularity": 0,
@@ -64650,7 +64675,7 @@
       "name": "Inotia 3",
       "summary": "Port of Inotia 3 for PSVITA.",
       "author": "MetalSyntax",
-      "version": "v.1.0.3",
+      "version": "v.1.0.4",
       "title_id": "INOTIA3PV",
       "description": "Port of Inotia 3 for PSVITA.",
       "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- fd_fix.skprx in ur0:tai\n- Game Data Files: Inotia 3 in ux0:data/inotia3",
@@ -64662,9 +64687,9 @@
         {
           "format": "vpk",
           "filename": "inotia3.vpk",
-          "url": "https://github.com/MetalSyntax/Inotia3-vita/releases/download/1.0.3/inotia3.vpk",
-          "size": 1141562,
-          "md5": "ada1c455b57b05d972d35c2d0a54362e"
+          "url": "https://github.com/MetalSyntax/Inotia3-vita/releases/download/1.0.4/inotia3.vpk",
+          "size": 1641679,
+          "md5": "0d0bb85fd229d88d4a953117cb9dea78"
         }
       ],
       "popularity": 0,
@@ -70130,7 +70155,7 @@
       "name": "Kingdom Hearts 358/2 Days",
       "summary": "Port of Kingdom Hearts 358/2 Days for PSVita.",
       "author": "ggdrn",
-      "version": "v.1.3.1",
+      "version": "v.1.4.0",
       "title_id": "KHDD00358",
       "description": "Port of Kingdom Hearts 358/2 Days for PSVita.",
       "requirements": "- libshacccg.suprx\n- Game Data Files: NDS",
@@ -70141,10 +70166,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "khdays-vita-1.3.1.vpk",
-          "url": "https://github.com/ggdrn/KH-DAYS-VITA/releases/download/1.3.1/khdays-vita-1.3.1.vpk",
-          "size": 4405379,
-          "md5": "eaef3a27ca58c63035a5f69bca947c50"
+          "filename": "khdays-vita-1.4.0.vpk",
+          "url": "https://github.com/ggdrn/KH-DAYS-VITA/releases/download/1.4.0/khdays-vita-1.4.0.vpk",
+          "size": 3775982,
+          "md5": "6a1a93f164fadc7350039df21b4ea87a"
         }
       ],
       "popularity": 0,
@@ -75357,7 +75382,7 @@
       "name": "LPZ-Framegen",
       "summary": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
       "author": "",
-      "version": "v1.3.4",
+      "version": "v1.3.6",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/lilpez/lpz-framegen",
@@ -75365,15 +75390,15 @@
         {
           "format": "elf",
           "filename": "lpz_framegen.elf",
-          "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.4/lpz_framegen.elf",
-          "sha256": "54c70f0a5ffacb02e5ee70db0d74e5b5532d6145d340924e58ab57699865c635"
+          "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.6/lpz_framegen.elf",
+          "sha256": "87f1f738122a23fc37b543da516c816c67ddd1788959be7d8dcc67bf00b6e0fa"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-07T08:13:36+08:00"
+      "updated_at": "2026-12-08T09:35:21+08:00"
     },
     {
       "id": "vitadbtoo-psp:3234",
@@ -79111,7 +79136,7 @@
       "name": "Manhunt",
       "summary": "Port of Manhunt and Manhunt 2 for PSVita.",
       "author": "xesf",
-      "version": "v.0.10.12",
+      "version": "v.0.11.0",
       "title_id": "MHRE00001",
       "description": "Port of Manhunt and Manhunt 2 for PSVita.",
       "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
@@ -79122,10 +79147,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "manhunt-v0.10.12-vita.vpk",
-          "url": "https://github.com/xesf/manhunt-releases/releases/download/v0.10.12/manhunt-v0.10.12-vita.vpk",
-          "size": 1892630,
-          "md5": "76709c8fdca634a57e5622216fd21374"
+          "filename": "manhunt-v0.11.0-vita.vpk",
+          "url": "https://github.com/xesf/manhunt-releases/releases/download/v0.11.0/manhunt-v0.11.0-vita.vpk",
+          "size": 1925774,
+          "md5": "0a1f62541708b2cce21edd693434981f"
         }
       ],
       "popularity": 0,
@@ -91956,7 +91981,7 @@
       "name": "NFS Most Wanted (germanalvarez15)",
       "summary": "Port of Need for Speed: Most Wanted (PS2) for PSVita.",
       "author": "germanalvarez15",
-      "version": "v.1.6.3",
+      "version": "v.1.7.0",
       "title_id": "NFSMWVITA",
       "description": "Port of Need for Speed: Most Wanted (PS2) for PSVita.",
       "requirements": "- Game Data Files: your own copy of Need for Speed: Most Wanted (PS2)",
@@ -91968,14 +91993,14 @@
         {
           "format": "vpk",
           "filename": "nfsmw.vpk",
-          "url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.6.3/nfsmw.vpk",
-          "size": 3283880,
-          "md5": "cc36559fce567788baed0ccd524c828e"
+          "url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.0/nfsmw.vpk",
+          "size": 3707112,
+          "md5": "f78db796069aa29acb3f046c0a3076ee"
         },
         {
           "format": "data",
           "filename": "assets.zip",
-          "url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.6.3/assets.zip"
+          "url": "https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.0/assets.zip"
         }
       ],
       "popularity": 0,
@@ -91992,7 +92017,7 @@
       "name": "NFS Underground 2 (danos-x5)",
       "summary": "Port of Need for Speed Underground 2 for PSVita.",
       "author": "danos-x5",
-      "version": "v.0.9.4",
+      "version": "v.0.9.5",
       "title_id": "NFSU2VITA",
       "description": "A fan project that enables you to play your own PC copy of Need For Speed Underground 2 (Version 1.2) on your PS VITA. This is not the game files for Need For Speed Underground 2. You must provide your own legally obtained copy of the game. This project provides a compatibility layer along with performance optimisations to allow the PC version of the game to run on a PS VITA system.\nThis is not a decompilation or rewrite of the game. The game's own code is translated to C++ ahead of time from your copy of SPEED2.EXE, and the gameplay itself (physics, AI, career, saves) is left as it is.",
       "requirements": "- Game Data Files: PC",
@@ -92004,9 +92029,9 @@
         {
           "format": "vpk",
           "filename": "NFSU2VITA.vpk",
-          "url": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.4/NFSU2VITA.vpk",
-          "size": 12727234,
-          "md5": "e5e0eb94733166275c4e1dca86886f3f"
+          "url": "https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.5/NFSU2VITA.vpk",
+          "size": 12740731,
+          "md5": "5587462c0147ead0ae0e6ac4b13290d2"
         }
       ],
       "popularity": 0,
@@ -104082,7 +104107,7 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.5.11",
+      "version": "v1.5.12",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
@@ -104090,14 +104115,14 @@
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.11/PictoRelay.cia",
-          "size": 7387072
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.12/PictoRelay.cia",
+          "size": 7388608
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-06T17:20:46Z"
+      "updated_at": "2026-12-07T16:19:04Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -109930,7 +109955,7 @@
       "name": "Prince of Persia Classic",
       "summary": "Port of Prince of Persia Classic for PSVITA.",
       "author": "MetalSyntax",
-      "version": "v.01.55",
+      "version": "v.01.60",
       "title_id": "POPC00001",
       "description": "Port of Prince of Persia Classic for PSVITA.",
       "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- fd_fix.skprx in ur0:tai\n- Game Data Files: Android APK, renamed to original.apk, in ux0:data/popclassic",
@@ -109941,10 +109966,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "popclassic-v01.55.vpk",
-          "url": "https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port/releases/download/v01.55/popclassic-v01.55.vpk",
-          "size": 1971148,
-          "md5": "2c8c95aba276ff3543fb05bc8d21ee1c"
+          "filename": "popclassic.vpk",
+          "url": "https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port/releases/download/v01.60/popclassic.vpk",
+          "size": 3220978,
+          "md5": "4b0a1639edd72b32a53cac7a6a215727"
         }
       ],
       "popularity": 0,
@@ -110831,7 +110856,7 @@
       "name": "PS Vita Recovery",
       "summary": "Diagnostic and recovery environment for PSVita.",
       "author": "DrinkingSubset",
-      "version": "v.1.2.3",
+      "version": "v.1.2.5",
       "title_id": "RECM00001",
       "description": "Diagnostic and recovery environment for PSVita.",
       "requirements": "",
@@ -110842,10 +110867,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "VitaRecovery_v1.2.3.vpk",
-          "url": "https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project/releases/download/v1.2.3/VitaRecovery_v1.2.3.vpk",
-          "size": 602773,
-          "md5": "c09ac3a88774b3b215728af029df1995"
+          "filename": "VitaRecovery_v1.2.5.vpk",
+          "url": "https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project/releases/download/v1.2.5/VitaRecovery_v1.2.5.vpk",
+          "size": 609899,
+          "md5": "0b6275260186911e8fc73a6fc10de390"
         }
       ],
       "popularity": 0,
@@ -111113,7 +111138,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 3325,
+      "popularity": 3467,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -111140,7 +111165,7 @@
           "sha256": "2de1daf69b84906ce0ef18a1d5a37c96b5ee37bd9d8d28027512e4789948a134"
         }
       ],
-      "popularity": 142,
+      "popularity": 180,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -111308,30 +111333,30 @@
       "updated_at": "2026-10-05T22:00:24+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5cleanup_v1.5.elf",
+      "id": "ps5-payloads-atlas:ps5cleanup_v1.6.elf",
       "platforms": [
         "ps5"
       ],
       "name": "PS5-Cleanup",
       "summary": "Clean up a jailbroken PS5 like new, no reinstall.",
       "author": "",
-      "version": "v1.5",
+      "version": "v1.6",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/xxbneutzernamexx/ps5-cleanup",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5cleanup_v1.5.elf",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/ps5cleanup_v1.5.elf",
-          "sha256": "ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb"
+          "filename": "ps5cleanup_v1.6.elf",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/ps5cleanup_v1.6.elf",
+          "sha256": "41e4bea53f211b99a5611d82a7c77ff356d89849a141833380307e2be1b36e81"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-05T18:09:36+08:00"
+      "updated_at": "2026-12-08T05:57:14+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-kbm-bridge-v019.elf",
@@ -111516,30 +111541,30 @@
       "updated_at": "2026-06-19T20:34:09+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:vicetuner_v2.1.0.elf",
+      "id": "ps5-payloads-atlas:vicetuner_v2.1.1.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-fpsunlocker-gta6",
       "summary": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "author": "",
-      "version": "v2.1.0",
+      "version": "v2.1.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/hsgod/ps5-fpsunlocker-gta6",
       "downloads": [
         {
           "format": "elf",
-          "filename": "vicetuner_v2.1.0.elf",
-          "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.0/ViceTuner_v2.1.0.elf",
-          "sha256": "96fa56c7915721136f6270efa15aefb833fe765363f57b12b42246f78c16a505"
+          "filename": "vicetuner_v2.1.1.elf",
+          "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
+          "sha256": "8378200a9e42f173d530dd6a0f5ba1970518712f2a8f32e0c2dc1cb53661e639"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-06T17:57:50+08:00"
+      "updated_at": "2026-12-07T18:42:26+08:00"
     },
     {
       "id": "ps5-payloads-atlas:game-compressor.elf",
@@ -112010,30 +112035,30 @@
       "updated_at": "2026-12-07T12:59:34+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:webkit-autoloader-installer_v0.8.4.elf",
+      "id": "ps5-payloads-atlas:webkit-autoloader-installer_v0.9.0.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-webkit-autoloader",
       "summary": "An automated payload loader for exploited PS5 consoles",
       "author": "",
-      "version": "v0.8.4",
+      "version": "v0.9.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/itsplk/ps5-webkit-autoloader",
       "downloads": [
         {
           "format": "elf",
-          "filename": "webkit-autoloader-installer_v0.8.4.elf",
-          "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
-          "sha256": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6"
+          "filename": "webkit-autoloader-installer_v0.9.0.elf",
+          "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
+          "sha256": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-23T09:00:21+08:00"
+      "updated_at": "2026-12-08T01:53:09+08:00"
     },
     {
       "id": "ps5-payloads-atlas:browser_appcache_remove.elf",
@@ -112166,30 +112191,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.12.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.14.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.12",
+      "version": "v13.1.14",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.12.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/ps5upload-13.1.12.elf",
-          "sha256": "0f64c1cc9f638e5945f89d95092b0620a44d48cb97821db0fa3cb4acc2ff241d"
+          "filename": "ps5upload-13.1.14.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.14/ps5upload-13.1.14.elf",
+          "sha256": "a4191c475f291b91985d7c0c7365cb6dd783bcb06a4098a548b135aeb42ea629"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-07T14:37:25+08:00"
+      "updated_at": "2026-12-08T05:55:10+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -126550,6 +126575,32 @@
       "updated_at": "2005-07-03"
     },
     {
+      "id": "ps5-payloads-atlas:pswloader.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "PSWloader",
+      "summary": "Native Windows 11 on PS5",
+      "author": "",
+      "version": "v1.3.31",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/mr-native/pswloader",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "pswloader.elf",
+          "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.3.31/PSWloader.elf",
+          "sha256": "60490f9822c626b1446deb38777fa032e4654d30b7043c27a87bdf2bc5b3636f"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-07T11:27:30+08:00"
+    },
+    {
       "id": "vitadbtoo-psp:3671",
       "platforms": [
         "psp"
@@ -129724,7 +129775,7 @@
       "name": "Rayman Fiesta Run",
       "summary": "Port of Rayman Fiesta Run for PSVita.",
       "author": "MetalSyntax",
-      "version": "v.0.1",
+      "version": "v.0.3",
       "title_id": "PSVRFR001",
       "description": "Port of Rayman Fiesta Run for PSVita.",
       "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: iOS",
@@ -129736,9 +129787,9 @@
         {
           "format": "vpk",
           "filename": "raymanfiesta.vpk",
-          "url": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita/releases/download/v0.1/raymanfiesta.vpk",
-          "size": 2009077,
-          "md5": "076c784b0dad8e2d149a08677be3070e"
+          "url": "https://github.com/MetalSyntax/Rayman-Fiesta-Run-vita/releases/download/v0.3/raymanfiesta.vpk",
+          "size": 3198405,
+          "md5": "de6446aa75136953bcf3f84cdaaa5de8"
         }
       ],
       "popularity": 0,
@@ -130409,7 +130460,7 @@
       "name": "ReBOX",
       "summary": "Multi arcade board emulator for PSVita.",
       "author": "Reyanon",
-      "version": "v.0.20.53",
+      "version": "v.1.0.0",
       "title_id": "RBOX00001",
       "description": "Arcade board emulator with drivers ported from MAME 0.289, from 8-bit classics up to CPS3, Sega System 32, Cave CV1000 and PGM2. Put non-merged MAME 0.260 romsets in ux0:data/rebox/roms/.",
       "requirements": "",
@@ -130420,10 +130471,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "rebox-0.20.53.vpk",
-          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/rebox-0.20.53.vpk",
-          "size": 10993585,
-          "md5": "0da43197afcf400b19cb01cdbfa0fe7b"
+          "filename": "rebox-1.0.0.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/rebox-1.0.0.vpk",
+          "size": 14654516,
+          "md5": "373e8fdd840046eb97ec70370e46ed92"
         }
       ],
       "popularity": 0,
@@ -183486,7 +183537,7 @@
       "name": "Wolff's Store",
       "summary": "Client for the Wolff's Room homebrew collection.",
       "author": "WolffsRoom",
-      "version": "v.1.1.8",
+      "version": "v.1.1.9",
       "title_id": "WFFS00042",
       "description": "Client for the Wolff's Room homebrew collection.",
       "requirements": "",
@@ -183498,9 +183549,9 @@
         {
           "format": "vpk",
           "filename": "WolffsStore.vpk",
-          "url": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.1.8/WolffsStore.vpk",
-          "size": 7981723,
-          "md5": "0112d2d64379f3244d483e21f76c6050"
+          "url": "https://github.com/WolffsRoom/WolffsStore/releases/download/v1.1.9/WolffsStore.vpk",
+          "size": 7351172,
+          "md5": "d86e015ae0f5535ab8ec44f1046d88b4"
         }
       ],
       "popularity": 0,
@@ -188106,7 +188157,7 @@
       "name": "Zenonia 2 (MetalSyntax)",
       "summary": "Port of Zenonia 2 for PSVita.",
       "author": "MetalSyntax",
-      "version": "v.1.40",
+      "version": "v.1.50",
       "title_id": "PSVZ00002",
       "description": "Port of the Android version of Zenonia 2 for PSVita.",
       "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- fd_fix.skprx in ur0:tai\n- Game Data Files: Zenonia 2 (Android) in ux0:data/zenonia2",
@@ -188118,9 +188169,9 @@
         {
           "format": "vpk",
           "filename": "zenonia_2.vpk",
-          "url": "https://github.com/MetalSyntax/Zenonia2-psvita-port/releases/download/v1.40/zenonia_2.vpk",
-          "size": 973727,
-          "md5": "cd453581ed73a9f7a2833e89b98b4d7e"
+          "url": "https://github.com/MetalSyntax/Zenonia2-psvita-port/releases/download/v1.50/zenonia_2.vpk",
+          "size": 2177146,
+          "md5": "ac69e38ceafbbd045485d30b5ced502d"
         }
       ],
       "popularity": 0,
@@ -188137,7 +188188,7 @@
       "name": "Zenonia 3",
       "summary": "Port of Zenonia 3 for PSVITA.",
       "author": "MetalSyntax",
-      "version": "v.01.40",
+      "version": "v.01.50",
       "title_id": "PSVZ00003",
       "description": "Port of Zenonia 3 for PSVITA.",
       "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- fd_fix.skprx in ur0:tai\n- Game Data Files: Zenonia 3 in ux0:data/zenonia3",
@@ -188149,9 +188200,9 @@
         {
           "format": "vpk",
           "filename": "zenonia_3.vpk",
-          "url": "https://github.com/MetalSyntax/zenonia3-psvita-port/releases/download/v01.40/zenonia_3.vpk",
-          "size": 1812693,
-          "md5": "635a2300cc5a1492a36bf579acffef93"
+          "url": "https://github.com/MetalSyntax/zenonia3-psvita-port/releases/download/v01.50/zenonia_3.vpk",
+          "size": 3014615,
+          "md5": "a5250bd092953992753ee4ec0912130a"
         }
       ],
       "popularity": 0,
