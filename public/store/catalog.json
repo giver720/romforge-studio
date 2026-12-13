@@ -4732,10 +4732,10 @@
         "utilities"
       ],
       "description": "Edits the pocket slots (20, 30 or 40, as many as you have unlocked), Bells, Nook Miles and the house loan of the primary resident, directly on the console. Fork of ACNH Save Editor by cbreezy210: the save engine is his, the interface is new.\n\n- Pick an item once, then each press of Y drops it in the next empty slot. Occupied slots are never overwritten.\n- Every change is staged and shown in a Review screen (before > after); nothing is written until you press Apply.\n- Quantities stop at each item's real stack limit; about 10,500 items that never stack are marked 1/slot.\n- 69 built-in favorites, plus your own, managed in the app.\n- Turnips panel: this week's Stalk Market prices, read from the save (read-only).\n- Integrity hashes recomputed and checked before every write; SD backups before every write and a pre-edit backup.\n\nWARNING: this app writes to your save. Back up your save with JKSV or Checkpoint first, and use it offline. Launch it by holding R while starting Animal Crossing (title override), not from the Album.\n\nItem data from NHSE (GPL-3.0), font Varela Round (OFL 1.1).",
-      "added_at": "2026-11-23",
+      "added_at": "2026-11-27",
       "summary": "On-console pocket and Bells editor for Animal Crossing: New Horizons 3.0.x",
       "author": "chatelp",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "license": "MIT",
       "icon_url": null,
       "release_url": "https://github.com/chatelp/ACNH-Power-Pockets",
@@ -4744,8 +4744,8 @@
           "format": "hbas",
           "filename": "ACNH-Power-Pockets.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/ACNH-Power-Pockets/manifest.install",
-          "size": 9182,
-          "sha256": "9fe438b7e01eab148e8804f6801419ef56bf8e47f777f063d0636272309a8df3"
+          "size": 9772,
+          "sha256": "c11b68722174108be04bd3f1a69724f595dc580946feceae7d56e60bfece2d6e"
         }
       ],
       "popularity": 79,
@@ -4753,7 +4753,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "hbas-switch:acnh-manager",
@@ -6237,7 +6237,7 @@
       "added_at": "2026-09-09",
       "summary": "GUI for chiaki-ng",
       "author": "xlanor",
-      "version": "1.0.5",
+      "version": "1.0.8",
       "license": "Affero GPLv3",
       "icon_url": null,
       "release_url": "https://github.com/xlanor/akira",
@@ -6247,7 +6247,7 @@
           "filename": "Akira.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/Akira/manifest.install",
           "size": 27035,
-          "sha256": "4760bef12d718c181e69d20aafa0e52336db46c0c0467b7ec20da71b8ad5fdc2"
+          "sha256": "2a8bf87f0c4c7302984747da5570118295eb620b53a776935f87af15394ca3fc"
         }
       ],
       "popularity": 4349,
@@ -6255,7 +6255,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-12-01"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-psp:1944",
@@ -21772,10 +21772,10 @@
         "utilities"
       ],
       "description": "A multi-purpose file manager for the Nintendo Wii U.\n\nFeatures\n\nBrowse full Wii U filesystem\nNavigate with D-Pad\nView file information (name, size, type)\nCreate new files and folders\nCopy and paste files/folders\nMove files/folders\nRename files and folders\nDelete files and folders\nSide panel menu for quick access to operations\n\nText Editor\n\nView and edit text files (.txt, .json, .log, .ini, .cfg, .xml, .md)\nLine-by-line editing with native Wii U keyboard\nInsert and delete lines\nView and edit modes\nSave dialog on close when modified (Save, Save As, or Discard)\n\nImage Viewer\n\nView PNG/JPG images\nZoom in/out controls\nPan when zoomed\nReset zoom and position\n\nVideo Player\n\nPlay MP4, AVI, MKV, and MOV video files (WIP)\nPlayback controls (Play/Pause)\nSeek forward/backward (10 seconds)\nProgress bar with time display\n\nAudio Player\n\nPlay MP3 audio files (Other codecs are planned)\nPlayback controls (Play/Pause)\nSeek forward/backward (10 seconds)\nProgress bar with time display",
-      "added_at": "2026-08-26",
+      "added_at": "2026-12-11",
       "summary": "A multi-purpose file manager",
       "author": "SudoTronics",
-      "version": "2.0",
+      "version": "3.0",
       "license": "GPLv3",
       "icon_url": null,
       "release_url": "https://github.com/Sudachi-E/Cafe-Xplorer",
@@ -21784,8 +21784,8 @@
           "format": "hbas",
           "filename": "CafXplorer.hbas",
           "url": "https://wiiu.cdn.fortheusers.org/packages/CafXplorer/manifest.install",
-          "size": 72521,
-          "sha256": "ae5c3c683d028e2552d29816efd0fb2c27227b425f2ba5cfc7295b96f9fb1b30"
+          "size": 78376,
+          "sha256": "cd06f7e4358af2d8c48c119bd49209d6203338bb1c081834e5ed2c28c00e73e6"
         }
       ],
       "popularity": 10610,
@@ -21793,7 +21793,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
       "license_url": null,
-      "updated_at": "2026-08-27"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "hbas-wiiu:cafmediaplayer",
@@ -24940,22 +24940,22 @@
       "name": "ChatNow",
       "summary": "Nintendo 3DS chatting app with Miis, images, voice and video calls.",
       "author": "jamesrhg",
-      "version": "v1.0.3",
+      "version": "v1.0.4",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/jamesrhg/chatnow/refs/heads/main/meta/icon.png",
       "release_url": "https://github.com/jamesrhg/chatnow/releases",
       "downloads": [
         {
           "format": "cia",
-          "filename": "ChatNow-v1.0.3.cia",
-          "url": "https://github.com/jamesrhg/chatnow/releases/download/v1.0.3/ChatNow-v1.0.3.cia",
-          "size": 62407616
+          "filename": "ChatNow.cia",
+          "url": "https://github.com/jamesrhg/chatnow/releases/download/v1.0.4/ChatNow.cia",
+          "size": 58651584
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-30T02:34:51Z"
+      "updated_at": "2026-12-13T05:53:55Z"
     },
     {
       "id": "hbas-switch:ChatNX",
@@ -45387,10 +45387,10 @@
         "utilities"
       ],
       "description": "A File Manager application that allows you to connect the Switch to remote FTP, SMB, WebDAV servers to transfer and manage files.",
-      "added_at": "2026-03-31",
+      "added_at": "2026-12-04",
       "summary": "Remote File Manager for FTP, SMB, WebDAV",
       "author": "cy33hc",
-      "version": "1.14",
+      "version": "1.15",
       "license": "GPLv3",
       "icon_url": null,
       "release_url": "https://github.com/cy33hc/switch-ezremote-client",
@@ -45399,8 +45399,8 @@
           "format": "hbas",
           "filename": "ezRemoteClient.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/ezRemoteClient/manifest.install",
-          "size": 34514,
-          "sha256": "72b119d4292652a68577709ddaefe8cca9bdc8c339035be94ccc7a3f53b5f9b7"
+          "size": 34531,
+          "sha256": "4b4071a688df9d7d5b9c28d896440337523862db69f9103c2e4d1e39cfaf01dc"
         }
       ],
       "popularity": 30790,
@@ -45408,7 +45408,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-04-01"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-psp:3927",
@@ -50233,10 +50233,10 @@
         "games"
       ],
       "description": "Grab your Joy-Cons and get funky! This is Friday Night Funkin' V-Slice 0.8.7, the same version you play today on PC and mobile, ported 1:1 to the Nintendo Switch. Every week, Weekend 1, Erect and Pico mixes, Freeplay, Character Select, the animated cutscenes with sound and HD Rumble on the hits.\n\nBEFORE YOU PLAY\n\n1) Open it with full memory. Hold R while you launch any game from the HOME menu and pick Friday Night Funkin' from the homebrew menu (a forwarder on your HOME menu works too). Opening it from the Album gives the game too little memory.\n\n2) Stay online the first time. To keep things legal, this homebrew comes without the game's art and music. On first launch it downloads the official files (about 734 MB) straight from The Funkin' Crew's GitHub, checks every one of them and starts the game. Lost the connection or closed the game? It picks up right where it left off. You need about 1.1 GB free on the SD card.\n\nNo internet on the console? No problem: the screen tells you how to copy the files from a computer instead.\n\nWorried about privacy? The download only talks to GitHub. No Nintendo servers, no account, no telemetry, and nothing about your console (serial number included) ever leaves it. DNS blockers like 90DNS are fine as long as GitHub is not blocked.\n\nMODS\n\nAfter the first launch you will find a \"mods\" folder in /switch/Friday-Night-Funkin/ on your SD card. Drop your V-Slice (Polymod) mods there, just like on PC. Mods are brand new on Switch, so if one does not work, let us know on GitHub. Psych Engine mods are not compatible: this is V-Slice.\n\nYour saves live in the same folder.\n\n- - - - - - - - - - - - - - - - - - - -\n\nLICENCES AND CREDITS\n\nUnofficial fan port, not affiliated with The Funkin' Crew Inc. or Nintendo. Friday Night Funkin' and its art, music and characters belong to The Funkin' Crew Inc.; the game files are downloaded from their own repository for your personal use, so please do not share them. If you love the game, support the official release!\n\nLicences: game and port code under the Apache License 2.0. Built with FFmpeg (LGPL 2.1+), OpenAL Soft (LGPL 2.0+), SDL2 (zlib), curl (curl licence) and other devkitPro libraries under their own licences. The full source to rebuild this .nro is on GitHub.\n\nCredits: The Funkin' Crew (Friday Night Funkin'), FunkinNXTeam for the first V-Slice Switch port this one grew from, Slushi for lime-nx and hx_libnx, devkitPro, HaxeFlixel, OpenFL and lime.\n\nSource code: https://github.com/leleletus/Funkin",
-      "added_at": "2026-10-28",
+      "added_at": "2026-12-10",
       "summary": "The real FNF V-Slice 0.8.7 on your Switch, 1:1 with the PC and mobile versions",
       "author": "leleletus",
-      "version": "0.8.7-nx-release-1",
+      "version": "1.2.0",
       "license": "Apache-2.0",
       "icon_url": null,
       "release_url": "https://github.com/leleletus/Funkin",
@@ -50245,8 +50245,8 @@
           "format": "hbas",
           "filename": "FNFVSliceNX.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/FNFVSliceNX/manifest.install",
-          "size": 81926,
-          "sha256": "6fe01d51318b05bedc4b85b2ae8736d3a1126fa69a3053e322171fe1f0036a5c"
+          "size": 82134,
+          "sha256": "e487c7d5bc24bef3a1c2829fcf256acf0a2aa3ecc8c0ea64aed9f4880d4d9425"
         }
       ],
       "popularity": 1296,
@@ -50254,7 +50254,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-vita:5203",
@@ -60631,7 +60631,7 @@
       "name": "Haul",
       "summary": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
       "author": "",
-      "version": "v0.8.0",
+      "version": "v1.0.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/dang3rzone/haul",
@@ -60639,15 +60639,15 @@
         {
           "format": "elf",
           "filename": "haul.elf",
-          "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.8.0/haul.elf",
-          "sha256": "d8656cd3885f0876d910ebf7dc25529d22c0a514bf0e7ef09cd050bf0f83e7f3"
+          "url": "https://github.com/Dang3rZone/Haul/releases/download/v1.0.0/haul.elf",
+          "sha256": "469ab124400c1ddc713aba8fc077233c41e705451bf1c9fb4a1817b74a65d0ac"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-12T22:56:55+08:00"
+      "updated_at": "2026-12-14T03:51:35+08:00"
     },
     {
       "id": "vitadbtoo-vita:682",
@@ -68784,7 +68784,7 @@
       "name": "Jazz² Resurrection",
       "summary": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "author": "deathkiller",
-      "version": "Nightly 2026-12-12 (2b048be)",
+      "version": "Nightly 2026-12-12 (c430428)",
       "title_id": "JAZZ20000",
       "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -68797,8 +68797,8 @@
           "format": "vpk",
           "filename": "jazz2-resurrection.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
-          "size": 9752945,
-          "md5": "d3d68b7ab4e87b85d725d23532401185"
+          "size": 9755411,
+          "md5": "dddf34abbd9cd94d63d0ccf44540c1e3"
         }
       ],
       "popularity": 0,
@@ -71371,10 +71371,10 @@
         "games"
       ],
       "description": "Enhanced version of the MS-DOS classic 3D shooter Ken's Labyrinth.\n\nLAB3D/SDL is a port of Ken's Labyrinth to modern operating systems, using\nOpenGL for graphics output and the SDL library to provide user input, sound\noutput, threading, and some graphics support functions. Music output is\nthrough Adlib emulation or MIDI (MIDI only on Windows, Linux and other\noperating systems with OSS-compatible sound APIs).\n\nThis code has been tested on Windows 98, Windows ME, Windows XP,\nSuSE Linux 7.2 and 8.1, Debian Linux 2.2, SunOS 5.8 (Solaris 8) and\nFreeBSD 4.7.\n\nImprovements over the original Ken's Labyrinth:\n\n- Runs natively on 32-bit Windows or Unix.\n- Supports big-endian CPUs.\n- Uses OpenGL to provide hardware accelerated, anti-aliased graphics with\n  trilinear interpolation in true colour (where available).\n- Hi-res texture support.\n- Multiple simultaneous sound effects.\n- Improved General MIDI music.\n- Adlib emulation.\n- Game controller support.\n- Many bug fixes.\n\n",
-      "added_at": "2026-09-30",
+      "added_at": "2026-12-05",
       "summary": "Ken's Labyrinth Port",
       "author": "sacredbanana",
-      "version": "4.4.0",
+      "version": "4.4.1",
       "license": "Custom",
       "icon_url": null,
       "release_url": "https://github.com/sacredbanana/lab3d-sdl/releases",
@@ -71384,7 +71384,7 @@
           "filename": "Kens-Labyrinth.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/Kens-Labyrinth/manifest.install",
           "size": 21281,
-          "sha256": "97331ec5ebc51992ac94fd2e74a95e2a07fe7c6fa9904e3eb7c9a8eb6157923e"
+          "sha256": "31ca140996a582560f9962a1ac781d3546fe45afc418791d4f84a30fac2b7027"
         }
       ],
       "popularity": 2338,
@@ -71392,7 +71392,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-09-30"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-psp:2150",
@@ -72902,7 +72902,7 @@
       ],
       "requirements": "wii · wii_mini · vwii · Wii Remote · Classic Controller · GameCube Controller · SDHC",
       "author": "Korbo",
-      "version": "8.9.0",
+      "version": "8.9.1",
       "title_id": "000100014EB9B936",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/korbodonut/icon.png",
@@ -72912,14 +72912,14 @@
           "format": "zip",
           "filename": "korbodonut.zip",
           "url": "https://hbb1.oscwii.org/api/contents/korbodonut/korbodonut.zip",
-          "size": 2312778
+          "size": 1193125
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-29T19:11:31+00:00"
+      "updated_at": "2026-12-13T17:19:50+00:00"
     },
     {
       "id": "open-shop-channel-wii:KoreanKii",
@@ -73052,9 +73052,9 @@
         "ps5"
       ],
       "name": "kraken-mount",
-      "summary": "Minimalist PS5 game mounter",
+      "summary": "Minimalist PS5/PS4 game mounter and Library manager",
       "author": "",
-      "version": "v0.4.5",
+      "version": "v0.5.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/quer3q/kraken-mount",
@@ -73062,15 +73062,15 @@
         {
           "format": "elf",
           "filename": "kraken-mount.elf",
-          "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
-          "sha256": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f"
+          "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
+          "sha256": "bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-10T22:09:02+08:00"
+      "updated_at": "2026-12-13T19:42:21+08:00"
     },
     {
       "id": "vitadbtoo-psp:2785",
@@ -91667,7 +91667,7 @@
       "name": "Nazi Zombies Portable: Reboot",
       "summary": "3D shooter game for PSP. Created by: Blubswillrule: Coding, Models, GFX, Sounds, Music Ju[s]tice: Maps, Models, GFX Jukki: Coding Biodude: Sounds Dr_Mabuse1981: Sounds Naievil: Coding, NX Maintaining MotoLegacy: Coding, GFX, Music Derped_Crusader: Models, GFX",
       "author": "NZP Team",
-      "version": "Nightly 2026-12-02",
+      "version": "Nightly 2026-12-12",
       "title_id": "NZPO01089",
       "description": "",
       "requirements": "",
@@ -91680,8 +91680,8 @@
           "format": "zip",
           "filename": "nzportable-psp.zip",
           "url": "https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-psp.zip",
-          "size": 72990480,
-          "md5": "4a137e20e4d021ea084739d82c0b7c2c"
+          "size": 73002527,
+          "md5": "57d91c06f614153a338cbdab4bea1309"
         }
       ],
       "popularity": 0,
@@ -91713,7 +91713,7 @@
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-12T19:02:05Z"
+      "updated_at": "2026-12-12T23:01:23Z"
     },
     {
       "id": "hbas-switch:NaziZombiesPortable",
@@ -91756,7 +91756,7 @@
       "name": "Nazi Zombies: Portable",
       "summary": "Nazi Zombies: Portable, a fan-made zombies game on a Quake engine, for PSVITA.",
       "author": "NZP Team",
-      "version": "Nightly 2026-12-02",
+      "version": "Nightly 2026-12-12",
       "title_id": "NZZMBSPTB",
       "description": "Nazi Zombies: Portable, a fan-made zombies game on a Quake engine, for PSVITA.",
       "requirements": "- Data files: extract the data archive to ux0:data/",
@@ -91769,8 +91769,8 @@
           "format": "vpk",
           "filename": "nzportable-vita.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita.vpk",
-          "size": 2870215,
-          "md5": "bee2cb5da47a202d6ab2dd75174e2d17"
+          "size": 2871551,
+          "md5": "5cdf980796306b542a57cbdfefcd844f"
         },
         {
           "format": "data",
@@ -94299,7 +94299,7 @@
       "name": "nexHEN",
       "summary": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
       "author": "",
-      "version": "v1.05",
+      "version": "v1.10",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/itsjokerzz/nexhen",
@@ -94307,15 +94307,15 @@
         {
           "format": "elf",
           "filename": "nexhen-ps5.elf",
-          "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
-          "sha256": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1"
+          "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
+          "sha256": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-10T07:26:33+08:00"
+      "updated_at": "2026-12-13T19:19:01+08:00"
     },
     {
       "id": "vitadbtoo-psp:2181",
@@ -99601,7 +99601,7 @@
       "name": "onionHEN",
       "summary": "Yet another toolbox for jailbroken PS5",
       "author": "",
-      "version": "v1.0.0-beta6",
+      "version": "v1.0.0-beta7",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/aydencharles/onionhen",
@@ -99609,15 +99609,15 @@
         {
           "format": "elf",
           "filename": "onionhen.elf",
-          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta6/OnionHEN.elf",
-          "sha256": "59df71ea09c878cd881c64ab727c57894ae02f50ca1dab1652df52c8dde0c4b8"
+          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta7/OnionHEN.elf",
+          "sha256": "7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-11T20:51:20+08:00"
+      "updated_at": "2026-12-13T20:19:33+08:00"
     },
     {
       "id": "vitadbtoo-psp:4033",
@@ -100630,10 +100630,10 @@
         "utilities"
       ],
       "description": "OpenHomeNX is a Pokémon hub for Nintendo Switch homebrew and R36S/ArkOS, powered by OpenHome's Rust conversion core.\n\nWhat it does:\n- ROM launcher with a built-in cover art scraper: browse and launch your whole GBA/GB/GBC library from the app, with real 2D/3D box art downloaded automatically for every game\n- Local cross-generation bank with self-trade evolution: move any Pokémon between 13 stored formats (Gen 1-9), and evolve trade-only Pokémon (Kadabra, held-item lines...) with no second console needed\n- Multi-device save sync via a self-hosted server: pair once over LAN (mDNS auto-discovery), and every device you own stays in sync automatically at every boot\n- Backpack: full item editing across generations, not just Pokémon\n\nSupported games:\n- Gen 9: Scarlet / Violet, Legends: Z-A\n- Gen 8: Sword / Shield, Brilliant Diamond / Shining Pearl, Legends: Arceus\n- Gen 7: Let's Go Pikachu! / Eevee!, Sun / Moon, Ultra Sun / Ultra Moon\n- Gen 6: X / Y, Omega Ruby / Alpha Sapphire\n- Gen 5: Black / White / Black 2 / White 2 (save write-back)\n- Gen 4: Diamond / Pearl / Platinum / HeartGold / SoulSilver\n- Gen 3: FireRed / LeafGreen, Ruby / Sapphire / Emerald (imported saves)\n- Gen 2: Gold / Silver / Crystal\n- Gen 1: Red / Blue / Yellow\n\nAlso included:\n- Full party and box editing: species, level, IVs/EVs, nature, ability, moves, held item, ball, OT/met data, shininess, gender\n- Backpack editing across generations: Gen 1/2 GB bags, Gen 3 RSE/FRLG (tabbed catalog, atomic gifting, anomaly scan with journal and fixes), Gen 4/5 DS bags with per-game pockets and CRC-preserving writes\n- Multi-select / drag-and-drop, box view (ZL/ZR), search/filter, 7 themes, 9 languages\n- On-device launcher installer (Sphaira-based, NCA in RAM, no prod.keys), Stable/Beta update channels, auto-check at boot, in-app update with SHA256 verification\n- On-console save backup/restore with history, WonderCard injection, LED indicator, unified settings config\n- HOME-style UI (SDL2) with full touch support, gallery/classic view toggle, favorites, zoom stick, persistent reorderable dock\n- OpenHome Rust core via FFI for maximum generation support and legality (PKHeX parity)\n- Free, open source (GPL-3.0), powered by the OpenHome conversion core",
-      "added_at": "2026-09-28",
+      "added_at": "2026-12-11",
       "summary": "Pokémon hub for Switch and R36S/ArkOS: ROM launcher with cover art scraper, cross-generation bank with self-trade evolution, multi-device save sync, and full backpack editing.",
       "author": "JostenSyon",
-      "version": "0.3.7",
+      "version": "0.3.8",
       "license": "GPL-3.0-or-later",
       "icon_url": null,
       "release_url": "https://github.com/JostenSyon/OpenHomeNX",
@@ -100642,8 +100642,8 @@
           "format": "hbas",
           "filename": "OpenHomeNX.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/OpenHomeNX/manifest.install",
-          "size": 19450,
-          "sha256": "9b60d5d2a43b8ba4ba6eb8bb27ef3cc92e7730344c00783a1e51dcfd3b1a7b98"
+          "size": 19598,
+          "sha256": "e1dbd761c2371a1ff2aa6c725fdc677a40149ec44c2e10114baae1bcf9d64274"
         }
       ],
       "popularity": 821,
@@ -100651,7 +100651,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-10-18"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-vita:378",
@@ -114040,7 +114040,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 4297,
+      "popularity": 4428,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -114067,7 +114067,7 @@
           "sha256": "2de1daf69b84906ce0ef18a1d5a37c96b5ee37bd9d8d28027512e4789948a134"
         }
       ],
-      "popularity": 375,
+      "popularity": 398,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -114235,56 +114235,56 @@
       "updated_at": "2026-10-05T22:00:24+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5cleanup_v1.7.elf",
+      "id": "ps5-payloads-atlas:ps5cleanup_v1.8.elf",
       "platforms": [
         "ps5"
       ],
       "name": "PS5-Cleanup",
       "summary": "Clean up a jailbroken PS5 like new, no reinstall.",
       "author": "",
-      "version": "v1.7",
+      "version": "v1.8",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/xxbneutzernamexx/ps5-cleanup",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5cleanup_v1.7.elf",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/ps5cleanup_v1.7.elf",
-          "sha256": "95805443e3a1bd5e4187dcdd4b30d6edab26e865b7d05590b9d98e1759cb0a3e"
+          "filename": "ps5cleanup_v1.8.elf",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/ps5cleanup_v1.8.elf",
+          "sha256": "38d0424a4ca88fe922e97a3816e2fd07a57afe7e53b996df1fd88c8f484df0ad"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-09T08:41:14+08:00"
+      "updated_at": "2026-12-13T23:24:13+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5-control-hub-v021.elf",
+      "id": "ps5-payloads-atlas:ps5-control-hub-v026.elf",
       "platforms": [
         "ps5"
       ],
       "name": "PS5-Control-Hub",
       "summary": "Mouse and keyboard support for unsupported PS5 games",
       "author": "",
-      "version": "v0.21",
+      "version": "v0.26",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/coru182/ps5-control-hub",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5-control-hub-v021.elf",
-          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/ps5-control-hub-v021.elf",
-          "sha256": "4452070f4452f6fd5b8c7c91bf5132a2c5776515840915e35a0e5ea879ce55e2"
+          "filename": "ps5-control-hub-v026.elf",
+          "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-v026.elf",
+          "sha256": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-09T08:54:56+08:00"
+      "updated_at": "2026-12-13T12:21:40+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-date-time-sync.elf",
@@ -114625,32 +114625,6 @@
       "updated_at": "2026-12-05T06:43:11+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5-fg-f7c.elf",
-      "platforms": [
-        "ps5"
-      ],
-      "name": "ps5-mvfg-fsr4",
-      "summary": "Private working copy of Swordpdf/ps5-mvfg (GPL-3.0) for FSR4-Lite upscaler research",
-      "author": "",
-      "version": "fsr4-f7c-20261213",
-      "license": null,
-      "icon_url": null,
-      "release_url": "https://github.com/windystrife/ps5-mvfg-fsr4",
-      "downloads": [
-        {
-          "format": "elf",
-          "filename": "ps5-fg-f7c.elf",
-          "url": "https://github.com/windystrife/ps5-mvfg-fsr4/releases/download/fsr4-f7c-20261213/ps5-fg-f7c.elf",
-          "sha256": "8c0d47904fc623d8fa53721719f6e84cbfbab01a60a7f8d4350f4a9ce7fb4c62"
-        }
-      ],
-      "source": "PS5 Payloads Atlas",
-      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
-      "license_url": null,
-      "popularity": null,
-      "updated_at": "2026-12-13T03:53:11+08:00"
-    },
-    {
       "id": "ps5-payloads-atlas:patchdl_0.3.16.elf",
       "platforms": [
         "ps5"
@@ -114883,6 +114857,32 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2026-10-10T01:12:13+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5-fg-f7c.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-vicefx",
+      "summary": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
+      "author": "",
+      "version": "fsr4-f7c-20261213",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/windystrife/ps5-vicefx",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5-fg-f7c.elf",
+          "url": "https://github.com/windystrife/ps5-vicefx/releases/download/fsr4-f7c-20261213/ps5-fg-f7c.elf",
+          "sha256": "8c0d47904fc623d8fa53721719f6e84cbfbab01a60a7f8d4350f4a9ce7fb4c62"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-13T03:53:11+08:00"
     },
     {
       "id": "ps5-payloads-atlas:web-browser-fullscreen-v0.1b.elf",
@@ -115124,30 +115124,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.34.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.35.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.34",
+      "version": "v13.1.35",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.34.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.34/ps5upload-13.1.34.elf",
-          "sha256": "4a135341d8efdc33d80302c858c7807a349aec0431aa7452895673af597e2a1c"
+          "filename": "ps5upload-13.1.35.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/ps5upload-13.1.35.elf",
+          "sha256": "768636f80de90a17d496cd41ad0af71a670cec03127b46718d4e841498d98976"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-13T09:45:47+08:00"
+      "updated_at": "2026-12-13T14:50:29+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -151850,10 +151850,10 @@
         "utilities"
       ],
       "description": "A homebrew menu for the switch.\n\nFeatures: \nLaunch homebrew\nFile browser\nAppstore\nCreate / installer forwarders for homebrew\nTheme browser, powered by Themezer\nAnd many more! \n A homebrew menu for the switch.",
-      "added_at": "2026-12-03",
+      "added_at": "2026-12-11",
       "summary": "A hbmenu alternative",
       "author": "iTotalJustice",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "license": "GPLv3",
       "icon_url": null,
       "release_url": "https://github.com/ITotalJustice/sphaira",
@@ -151862,8 +151862,8 @@
           "format": "hbas",
           "filename": "sphaira.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/sphaira/manifest.install",
-          "size": 5537,
-          "sha256": "2ff0cce88e62e1a5cb4784fb7bd79509c78b0cbd35e05dc65f2b3ea33bd8bac0"
+          "size": 5615,
+          "sha256": "39bdd16dff2a09a781859c25466d9447362ea30e5af457e3a6b61b9a0bb88246"
         }
       ],
       "popularity": 71064,
@@ -151871,7 +151871,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-psp:3311",
@@ -159365,10 +159365,10 @@
       "name": "sys-con 1.x (2024)",
       "categories": [],
       "description": "Connect any USB controller to your Nintendo Switch.\n\nSys-con v1.x is a Nintendo Switch module that adds support for all HID and XID joysticks and gamepads to the Nintendo Switch.\n\nSupport all USB controllers: PC controllers, Wheels, Dualshock 3, Dualshock 4, Dualsense (PS5), XBOX, XBOX360, XBOXONE, ...",
-      "added_at": "2026-11-26",
+      "added_at": "2026-12-05",
       "summary": "Support for XBOX/PS/PC controllers",
       "author": "o0Zz",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "license": "GPLv3",
       "icon_url": null,
       "release_url": "https://github.com/o0Zz/sys-con",
@@ -159377,8 +159377,8 @@
           "format": "hbas",
           "filename": "syscon1x2024.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/syscon1x2024/manifest.install",
-          "size": 529,
-          "sha256": "2de59cba7a18adc358da6f95d26279844d796f3c10942183076ffe5d0f011b6d"
+          "size": 530,
+          "sha256": "4225c39db3db18d2dba2fb231375e17367945591968bf576494b83c52067a04e"
         }
       ],
       "popularity": 81753,
@@ -159386,7 +159386,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-12-01"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "open-shop-channel-wii:SysCheckHDE",
@@ -167218,10 +167218,10 @@
         "utilities"
       ],
       "description": "Browse, preview, import and export textures either through a web browser on any device on the same network, or directly on the console. Automatically backs up your save before making any changes.",
-      "added_at": "2026-11-20",
+      "added_at": "2026-12-07",
       "summary": "Tools for Tomodachi life ltd directly on Switch",
       "author": "miiazertyy",
-      "version": "2.0.0",
+      "version": "2.0.2",
       "license": "MIT",
       "icon_url": null,
       "release_url": "https://github.com/miiazertyy/TomoToolNX",
@@ -167230,8 +167230,8 @@
           "format": "hbas",
           "filename": "TomoToolNX.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/TomoToolNX/manifest.install",
-          "size": 43149,
-          "sha256": "e930115e7011afe0d876c1c2dd347c00e409a2f13c7b49b515abce8a6cdd882c"
+          "size": 43299,
+          "sha256": "ffc416379cfa01df2f51947c1de0afcef325e562272d13fdd251d65321edba43"
         }
       ],
       "popularity": 6982,
@@ -167239,7 +167239,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-psp:2481",
@@ -168367,7 +168367,7 @@
       "added_at": "2026-11-25",
       "summary": "Real-time in-game translation overlay for Nintendo Switch",
       "author": "SertAy",
-      "version": "2.0.0-fix",
+      "version": "2.0.0",
       "license": "Custom",
       "icon_url": null,
       "release_url": "https://github.com/sertay1/TranslateNX",
@@ -168377,7 +168377,7 @@
           "filename": "TranslateNX.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/TranslateNX/manifest.install",
           "size": 13139,
-          "sha256": "b209c67b8143de1e287942339e893803854b2a8647d3f9bfb8eae7fa451b7582"
+          "sha256": "9a290b1b8dd0ce87eab8afa39f5cab76eb2f460ceb93a752b9efb857b3dd0659"
         }
       ],
       "popularity": 2586,
@@ -168385,7 +168385,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-psp:2520",
@@ -175553,30 +175553,30 @@
       "updated_at": "2023-02-11T20:33:51Z"
     },
     {
-      "id": "ps5-payloads-atlas:vicetuner_v2.3.0.elf",
+      "id": "ps5-payloads-atlas:vicetuner_v2.3.1.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ViceTuner",
       "summary": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "author": "",
-      "version": "v2.3.0",
+      "version": "v2.3.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/hsgod/vicetuner",
       "downloads": [
         {
           "format": "elf",
-          "filename": "vicetuner_v2.3.0.elf",
-          "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.0/ViceTuner_v2.3.0.elf",
-          "sha256": "61e41f3c9a4f1509611fc8e367fc96123b9d77dabb429dfbd9eb797cefe7ac63"
+          "filename": "vicetuner_v2.3.1.elf",
+          "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.1/ViceTuner_v2.3.1.elf",
+          "sha256": "3d420197ae7cfdf60c49d12a2f5cd4dc2b1d72d5d42f8cc8d4b0e70d86f78c3f"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-11T20:57:45+08:00"
+      "updated_at": "2026-12-13T21:13:36+08:00"
     },
     {
       "id": "vitadbtoo-vita:541",
@@ -183449,10 +183449,10 @@
         "games"
       ],
       "description": "A card game based on a well known cooperative board game, with full rules enforcement, to play solo or (ultimately) multiplayer. Defeat villains with your team of heroes\nThese archives do not include resource files (images in particular). Resources will be automatically downloaded when the game starts (and it can take a while), unless you provide a separate \"core.zip\" file with those resources",
-      "added_at": "2026-11-16",
+      "added_at": "2026-12-07",
       "summary": "Solo/Coop card game",
       "author": "Wololo",
-      "version": "1.9.0",
+      "version": "1.10.0",
       "license": "Affero GPLv3",
       "icon_url": null,
       "release_url": "https://github.com/frwololo/warnel-chawpiovs",
@@ -183461,8 +183461,8 @@
           "format": "hbas",
           "filename": "WarnelChawpiovs.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/WarnelChawpiovs/manifest.install",
-          "size": 75381,
-          "sha256": "8d41894869ce691826dd2d3cc92a57546d1a822dc6f58fcd77348d0b2f00bfea"
+          "size": 77965,
+          "sha256": "4be37834b6cfb34402e4ef4300075a18f889af578de9efb39f4e3a8ab62e8d5a"
         }
       ],
       "popularity": 124,
@@ -183470,7 +183470,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-19"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-psp:2440",
@@ -191564,10 +191564,10 @@
         "utilities"
       ],
       "description": "YTB Player is a YouTube client for Switch homebrew, built on Switch-NewPipe (mirusu400) with the screens redone after YouTube's tablet app. It works with the buttons and the touch screen.\n\n- Home with category chips, Shorts with their own player, channel pages with tabs\n- A watch page with comments and replies, related videos and playlists\n- Signed in: subscriptions with filters, Watch later, Liked videos, your playlists, notifications\n- Player: up to 1080p docked and 720p handheld, a quality and speed menu, chapters, subtitles, SponsorBlock, resume, autoplay\n- Sign in over Wi-Fi from a computer: no Google password is typed on the Switch\n- English, Turkish and Korean\n\nIts files live in sdmc:/switch/ytb-player/; coming from Switch-NewPipe, the settings, history and login are copied over. Not affiliated with YouTube or Google.",
-      "added_at": "2026-09-26",
+      "added_at": "2026-12-09",
       "summary": "YouTube, laid out like the tablet app",
       "author": "muratgokce",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "license": "GPLv3",
       "icon_url": null,
       "release_url": "https://github.com/murat303/ytb-player",
@@ -191576,8 +191576,8 @@
           "format": "hbas",
           "filename": "YTBPlayer.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/YTBPlayer/manifest.install",
-          "size": 32797,
-          "sha256": "72a8c27a0bfe40ead5bbc1d20240382eafe849709f60a45acd86f6fef9909058"
+          "size": 32798,
+          "sha256": "772371a2b934563644220d0f39ee6024ac1d8e772738d48ba4ab814147cfd82c"
         }
       ],
       "popularity": 4368,
@@ -191585,7 +191585,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-10-30"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "ps5-payloads-atlas:ytps5.elf",
@@ -191595,7 +191595,7 @@
       "name": "ytps5-sponsorblock",
       "summary": "YouTube ad blocker + SponsorBlock for the official PS5 video app (jailbroken FW 8.20). One ELF via Payload Manager, native settings, no app packages, keys, or DRM tools. Research/educational. Tested with PPSA01652.",
       "author": "",
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/mastershivnath007/ytps5-sponsorblock",
@@ -191603,15 +191603,15 @@
         {
           "format": "elf",
           "filename": "ytps5.elf",
-          "url": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.2.0/ytps5.elf",
-          "sha256": "bbbf486e1e5c632916a22f86381e2948cbefd8d8bbd3ffa33978b954499b1036"
+          "url": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.3.0/ytps5.elf",
+          "sha256": "522327b90f73e28b1ae047fcdd7fb0b994087d32e312adaeda1c64f125ef89ac"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-05T15:29:27+08:00"
+      "updated_at": "2026-12-13T14:22:51+08:00"
     },
     {
       "id": "open-shop-channel-wii:YGO-DT_DLC_Tool",
