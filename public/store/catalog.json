@@ -2778,7 +2778,7 @@
       "name": "3dslibris",
       "summary": "An ebook and manga reader for Nintendo 3DS",
       "author": "Rigle",
-      "version": "v4.0.1",
+      "version": "v4.1.0",
       "license": "Other",
       "icon_url": "https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/icon-32x32.png",
       "release_url": "https://github.com/RigleGit/3dslibris/releases",
@@ -2786,38 +2786,38 @@
         {
           "format": "3dsx",
           "filename": "3dslibris-debug.3dsx",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.0.1/3dslibris-debug.3dsx",
-          "size": 16248912
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.0/3dslibris-debug.3dsx",
+          "size": 16262784
         },
         {
           "format": "cia",
           "filename": "3dslibris-debug.cia",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.0.1/3dslibris-debug.cia",
-          "size": 14656448
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.0/3dslibris-debug.cia",
+          "size": 14664640
         },
         {
           "format": "zip",
           "filename": "3dslibris-sdmc.zip",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.0.1/3dslibris-sdmc.zip",
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.0/3dslibris-sdmc.zip",
           "size": 5298918
         },
         {
           "format": "3dsx",
           "filename": "3dslibris.3dsx",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.0.1/3dslibris.3dsx",
-          "size": 16493664
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.0/3dslibris.3dsx",
+          "size": 16508408
         },
         {
           "format": "cia",
           "filename": "3dslibris.cia",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.0.1/3dslibris.cia",
-          "size": 14889920
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.0/3dslibris.cia",
+          "size": 14898112
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-11T23:39:30Z"
+      "updated_at": "2026-12-13T21:15:36Z"
     },
     {
       "id": "universal-db:s4ammy/3DSLink",
@@ -3302,6 +3302,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-11"
+    },
+    {
+      "id": "vitadbtoo-vita:5266",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "60 Seconds Vita",
+      "summary": "Port of 60 Seconds! Reatomized for PSVita.",
+      "author": "Rawr78910",
+      "version": "v.1.00",
+      "title_id": "SXTY00060",
+      "description": "60 Seconds Vita is an unofficial, AI-assisted fan port of 60 Seconds! Reatomized for the PS Vita and PS TV. It's a native homebrew remake of the game's engine that plays the Apocalypse mode in English, on every difficulty, with Ted or Dolores: a 60-second scavenge through the house, then survival in the shelter journal until the rescue or the end.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/30428a9856664b2bfef7625906248964b4657c9e490ce1879146cb3ac9b3b90a.png",
+      "screenshots": [],
+      "release_url": "https://mrmanheadquarters.github.io/Vita-Vibecoded-Games/games/60-seconds-vita.html",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2039-sixty.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2039-sixty.vpk",
+          "size": 1454658,
+          "md5": "d01935a2d77c2a27f9bde05ee9aa76f5"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-psp:3885",
@@ -4503,6 +4534,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-01-06"
+    },
+    {
+      "id": "vitadbtoo-vita:5261",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "AC-130 Spectre",
+      "summary": "3D thermal-view gunship shooter for PSVita.",
+      "author": "Rawr78910",
+      "version": "v.1.0",
+      "title_id": "ACSP00130",
+      "description": "AC-130 Spectre puts you in the gunner's seat. The camera orbits the map as the plane circles overhead, with a real lens zoom so you can pull in close on the action.\nLittle robot targets show up on the thermal feed. They hide inside buildings when shot at and run out when their building is hit or destroyed, while SAM sites stay on the map as threats you have to take out to survive. Its look is inspired by a Roblox game; it isn't affiliated with it.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/b05fe2896cd373d9b58e1418d201cb73d2d2e12ecd21581feaffc522367a5598.png",
+      "screenshots": [],
+      "release_url": "https://mrmanheadquarters.github.io/Vita-Vibecoded-Games/games/ac130-spectre.html",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2042-AC130Spectre_5.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2042-AC130Spectre_5.vpk",
+          "size": 4355141,
+          "md5": "ea92d0130a96e3ae88f3c1fe2bba581d"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-psp:3317",
@@ -7214,7 +7276,7 @@
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · SDHC",
       "author": "cmyksoda",
-      "version": "1.3.3",
+      "version": "1.4.0",
       "title_id": "000100014E7B61B2",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/am2r/icon.png",
@@ -7224,14 +7286,14 @@
           "format": "zip",
           "filename": "am2r.zip",
           "url": "https://hbb1.oscwii.org/api/contents/am2r/am2r.zip",
-          "size": 54209839
+          "size": 54211436
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-28T00:00:00+00:00"
+      "updated_at": "2026-12-08T00:00:00+00:00"
     },
     {
       "id": "hbas-wiiu:AM64DSPatcher",
@@ -17373,6 +17435,38 @@
       "updated_at": "2022-05-01"
     },
     {
+      "id": "open-shop-channel-wii:BlueBoxDodge",
+      "platforms": [
+        "wii"
+      ],
+      "name": "Blue Box Dodge",
+      "summary": "Don't hit the pipes!",
+      "description": "\nBlue Box Dodge is a fast-paced arcade game.\nControl the blue cube, dodge the pipes,\nearn achievements, and beat your high score!\nfor bugs, ideas, or, you know, suggestions!\n    ",
+      "categories": [
+        "games"
+      ],
+      "requirements": "wii · Wii Remote · GameCube Controller · SDHC",
+      "author": "Doosan99",
+      "version": "1.0",
+      "title_id": "000100014EBA99C6",
+      "license": null,
+      "icon_url": "https://hbb1.oscwii.org/api/contents/BlueBoxDodge/icon.png",
+      "release_url": null,
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "BlueBoxDodge.zip",
+          "url": "https://hbb1.oscwii.org/api/contents/BlueBoxDodge/BlueBoxDodge.zip",
+          "size": 362373
+        }
+      ],
+      "source": "Open Shop Channel",
+      "source_url": "https://oscwii.org/",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-14T00:00:00+00:00"
+    },
+    {
       "id": "vitadbtoo-psp:2919",
       "platforms": [
         "psp"
@@ -27122,10 +27216,10 @@
         "games"
       ],
       "description": "ClanBomber for Nintendo Switch is a homebrew port of ClanBomber2, the SDL2 fork of the classic Linux Bomberman-style multiplayer game by Andreas Hundt and Denis Oliver Kropp.\n\nDrop bombs, kick boxes, dodge explosions, and outlast everyone else on screen. Up to 8 players battle simultaneously across 33 hand-crafted maps — from tight death corridors to wide arenas. Drop your own .map files into sdmc:/switch/clanbomber/maps/ to extend the rotation. Two AI difficulty modes fill in for missing humans.\n\nFeatures:\n- 1 to 8 local players, JoyCon / Pro Controller / split JoyCons\n- D-Pad or left analog stick for movement, A or B to drop bombs\n- Minus button quits to main menu\n- 8 selectable character skins, team play, configurable round timer\n- 33 bundled maps plus user maps from SD card\n- Chiptune soundtrack and original SFX\n- Handheld and docked mode\n\nFree, open source under GPLv2-or-later. Source on GitHub.",
-      "added_at": "2026-05-14",
+      "added_at": "2026-12-13",
       "summary": "Multiplayer Bomberman-style action",
       "author": "Mayo0x0",
-      "version": "1.1",
+      "version": "1.2",
       "license": "GPLv2",
       "icon_url": null,
       "release_url": "https://github.com/Mayo0x0/Clanbomber2-Nintendo-Switch-Port",
@@ -27135,7 +27229,7 @@
           "filename": "Clanbomber.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/Clanbomber/manifest.install",
           "size": 13199,
-          "sha256": "ca438a8ecb4b2d2c8d1a696c9852ee7480dfdde1565d450885b7444d50c3a282"
+          "sha256": "970a28931e9b7eb01962cbfe868f7590d873b20a5951c527f97af127b4652646"
         }
       ],
       "popularity": 152,
@@ -27143,7 +27237,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-05-20"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-vita:1609",
@@ -55379,6 +55473,37 @@
       "updated_at": "2019-04-02"
     },
     {
+      "id": "vitadbtoo-vita:5262",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Get Yoked Vita",
+      "summary": "Port of Get Yoked for PSVita.",
+      "author": "Rawr78910",
+      "version": "v.1.00",
+      "title_id": "GYOK00002",
+      "description": "Get Yoked for the PS Vita is an unofficial, AI-assisted fan port of the bodybuilding deckbuilder Get Yoked, built as a native PS Vita homebrew app.\nThe original game's art, audio and text belong to its developers. They're used here with the developers' permission to use the game's assets in this project. This port is not made or supported by them.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/2d8f16eede3727398b476465824718cf4ae574a58f8a21707065deb5eab191de.png",
+      "screenshots": [],
+      "release_url": "https://mrmanheadquarters.github.io/Vita-Vibecoded-Games/games/get-yoked.html",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2040-GetYoked.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2040-GetYoked.vpk",
+          "size": 53297972,
+          "md5": "048deabdd0b40a182af6edf08e6569f1"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
+    },
+    {
       "id": "vitadbtoo-psp:4302",
       "platforms": [
         "psp"
@@ -66815,6 +66940,37 @@
       "updated_at": "2024-04-30"
     },
     {
+      "id": "vitadbtoo-vita:5272",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Interspecies Cave",
+      "summary": "Port of Udonge in Interspecies Cave for PSVita.",
+      "author": "me11yb3an",
+      "version": "v.1.03.1",
+      "title_id": "UDONGCAVE",
+      "description": "A port of the PC Steam version of Udonge in Interspecies Cave, a +18 fast paced side-scroller.",
+      "requirements": "- libshacccg.suprx\n- DMR.skprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/c819a86d13dfc9c84806a04ec4a7b3723cf744611d0d7548010160df8a5c1848.png",
+      "screenshots": [],
+      "release_url": "https://github.com/me11yb3an/Interspecies-Cave-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "UDONGCAVE.vpk",
+          "url": "https://github.com/me11yb3an/Interspecies-Cave-Vita/releases/download/v1.03.1/UDONGCAVE.vpk",
+          "size": 4984510,
+          "md5": "20a03d3fae4c1cc8877383dfb2c544b2"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
+    },
+    {
       "id": "vitadbtoo-vita:1289",
       "platforms": [
         "psvita"
@@ -68784,7 +68940,7 @@
       "name": "Jazz² Resurrection",
       "summary": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "author": "deathkiller",
-      "version": "Nightly 2026-12-12 (c430428)",
+      "version": "Nightly 2026-12-14 (81f7b06)",
       "title_id": "JAZZ20000",
       "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -68797,8 +68953,8 @@
           "format": "vpk",
           "filename": "jazz2-resurrection.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
-          "size": 9755411,
-          "md5": "dddf34abbd9cd94d63d0ccf44540c1e3"
+          "size": 9755117,
+          "md5": "60d9fd64c55132f3feaa591e410db641"
         }
       ],
       "popularity": 0,
@@ -72919,7 +73075,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-13T17:19:50+00:00"
+      "updated_at": "2026-12-12T16:55:57+00:00"
     },
     {
       "id": "open-shop-channel-wii:KoreanKii",
@@ -76599,6 +76755,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-11"
+    },
+    {
+      "id": "vitadbtoo-vita:5258",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Little Inferno Vita",
+      "summary": "Port of Little Inferno for PSVita.",
+      "author": "Rinnegatamante",
+      "version": "v.1.0",
+      "title_id": "INFERNO01",
+      "description": "This port runs the Android ARMv7 build of Tomorrow Corporation's Little Inferno on PS Vita. The loader maps the game's native libraries, supplies the Android interfaces it needs, and renders through SDL2 and vitaGL.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- CapUnlocker.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/504701da7ec0f25e064ad12a827a48f81a5d90ef54b23407ddd3b673b18697a4.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Rinnegatamante/inferno-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2035-Inferno.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/vitadb2035-Inferno.vpk",
+          "size": 2987612,
+          "md5": "0dba024ac6c1ff2cf277df58629f11c8"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-psp:3462",
@@ -87680,6 +87867,37 @@
       "updated_at": "2014-01-01"
     },
     {
+      "id": "vitadbtoo-vita:5259",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "MODERNFLOW",
+      "summary": "Native PS Vita game launcher with four view styles.",
+      "author": "Eurycake",
+      "version": "v.0.5.2",
+      "title_id": "MODFLWC01",
+      "description": "ModernFlow is a native PS Vita game launcher written in C and inspired by RetroFlow and HexFlow. It launches PS Vita, PSP/PS1, and emulator games across four view styles with themes, artwork downloads, categories, and backup/restore.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/f0a2d1fc944393b1deee29dc5f53b72efac3820459d9903b30a38e2cab1215e5.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Eurycake/Modernflow/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "ModernFlow.v0.5.2.vpk",
+          "url": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.2/ModernFlow.v0.5.2.vpk",
+          "size": 10062722,
+          "md5": "88f852fcf7bf36b6656f0c7edf1e2944"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
+    },
+    {
       "id": "universal-db:Swiftloke/ModMoon",
       "platforms": [
         "3ds"
@@ -97683,10 +97901,10 @@
         "utilities"
       ],
       "description": "A Nintendo Switch homebrew application that reads a download URL from a `.ini` configuration file, fetches the file over HTTP or HTTPS, and saves it to a predefined directory on the SD card — overwriting any existing file.\n\nFeatures\n\n- HTTP & HTTPS support via libnx BSD sockets and the native Switch SSL service\n- Automatic redirects — follows up to 5 HTTP 3xx redirects\n- Progress bar with KB counter and percentage (when Content-Length is known)\n- Chunked transfer (Transfer-Encoding: chunked) support\n- Self-signed certificate support via `ssl_verify = false`\n- SD card enforcement — the app refuses to write anywhere other than `sdmc:/`, protecting the Switch NAND from accidental or malicious writes\n- Path traversal protection — `..` sequences in `destination` and `filename` are rejected\n\nconfiguration file is created at first launch:\n/switch/NXSimpleDownloader/config.ini",
-      "added_at": "2026-05-23",
+      "added_at": "2026-12-13",
       "summary": "A simple file downloader",
       "author": "Mayo0x0",
-      "version": "1.0",
+      "version": "1.0.1",
       "license": "n/a",
       "icon_url": null,
       "release_url": "https://github.com/Mayo0x0/NXSimpleDownloader",
@@ -97695,8 +97913,8 @@
           "format": "hbas",
           "filename": "NXSimpleDownloader.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/NXSimpleDownloader/manifest.install",
-          "size": 281,
-          "sha256": "0fe36bd298000b40d1b94226256e90ce3226918e5d67f22d70822a7fb3100cd0"
+          "size": 285,
+          "sha256": "5ea9c4b9372bd69e3dd547b95b0fe612f6a8b546c5363a17f9edb23f5db9b5dd"
         }
       ],
       "popularity": 1033,
@@ -97704,7 +97922,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-07-31"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "hbas-switch:NXCGOL",
@@ -99601,7 +99819,7 @@
       "name": "onionHEN",
       "summary": "Yet another toolbox for jailbroken PS5",
       "author": "",
-      "version": "v1.0.0-beta7",
+      "version": "v1.0.0-beta8",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/aydencharles/onionhen",
@@ -99609,15 +99827,15 @@
         {
           "format": "elf",
           "filename": "onionhen.elf",
-          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta7/OnionHEN.elf",
-          "sha256": "7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b"
+          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
+          "sha256": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-13T20:19:33+08:00"
+      "updated_at": "2026-12-14T21:14:07+08:00"
     },
     {
       "id": "vitadbtoo-psp:4033",
@@ -102444,6 +102662,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2008-05-27"
+    },
+    {
+      "id": "vitadbtoo-vita:5257",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Otakio",
+      "summary": "Manga reader for PSVita.",
+      "author": "Garryth69 & Creckeryop",
+      "version": "v.1.1.6",
+      "title_id": "OTAK00001",
+      "description": "Manga reader for the PS Vita: library, reader, offline downloads, .cbz/.zip import and backups. A fork of NOBORU, with features inspired by Mihon.\nInterface in English, Portuguese (Brazil), Spanish, French, German, Italian, Russian, Japanese and Chinese (Simplified and Traditional).",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/0675496db5b9a7a6d78f19b4a372faf7b76787f0b223a5d3c2cdd4c2257ad3a2.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Garryth69/otakio/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Otakio-1.1.6.vpk",
+          "url": "https://github.com/Garryth69/otakio/releases/download/v1.1.6/Otakio-1.1.6.vpk",
+          "size": 12467147,
+          "md5": "023999f79c91482bfb55dc3fdab06edc"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-vita:1253",
@@ -106916,7 +107165,7 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.6.2",
+      "version": "v1.7.0",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
@@ -106924,14 +107173,14 @@
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.6.2/PictoRelay.cia",
-          "size": 7442368
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.0/PictoRelay.cia",
+          "size": 7509952
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-09T20:38:01Z"
+      "updated_at": "2026-12-13T22:00:49Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -112912,6 +113161,37 @@
       "updated_at": "2007-05-08"
     },
     {
+      "id": "vitadbtoo-vita:5263",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Princesse Lila",
+      "summary": "A first platformer for 4-year-olds.",
+      "author": "Hoopshaker",
+      "version": "v.02.10",
+      "title_id": "PRLA00001",
+      "description": "Princesse Lila is an original platform game made for young children (around 4 years old) who cannot read yet. Every instruction is spoken in French, there is no text to read, no death, no timer and no game over: a fall simply puts the princess back a little earlier, and every button makes her jump.\nThe game has 42 short levels in 7 worlds, picked on a world map.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/f57cb1286566b682b133dc013382d5dbdb4a2a52d5b436eaf0f31e6920935f58.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Hoopshaker/princesse-lila/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "princesse-02.10.vpk",
+          "url": "https://github.com/Hoopshaker/princesse-lila/releases/download/v02.10/princesse-02.10.vpk",
+          "size": 31774959,
+          "md5": "0ec8d5e3258ef151fc86c0788ac7a816"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
+    },
+    {
       "id": "vitadbtoo-vita:297",
       "platforms": [
         "psvita"
@@ -113503,6 +113783,37 @@
       "updated_at": "2026-09-13"
     },
     {
+      "id": "vitadbtoo-vita:5264",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Project Zero",
+      "summary": "Port of Fatal Frame for PSVita.",
+      "author": "Anezium",
+      "version": "v.1.00-beta",
+      "title_id": "PZEROEU01",
+      "description": "Explore Himuro Mansion with the Camera Obscura. This unofficial port by Anezium runs directly on PS Vita at 960 Ã— 544. It builds on MikuPan and Himuro by the Mikompilation team.",
+      "requirements": "- Game Data Files: PS2",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/0d73158e3350b0190134b99d6adb75abc4a86ff1329c6d81f91c9bf8f62071b1.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Anezium/MikuPan-PSVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Project-Zero-EU-25th.vpk",
+          "url": "https://github.com/Anezium/MikuPan-PSVita/releases/download/v1.00-beta/Project-Zero-EU-25th.vpk",
+          "size": 10457729,
+          "md5": "76e81481649655ed6ce62f0259020310"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
+    },
+    {
       "id": "vitadbtoo-psp:1884",
       "platforms": [
         "psp"
@@ -114040,7 +114351,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 4428,
+      "popularity": 4506,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -114067,7 +114378,7 @@
           "sha256": "2de1daf69b84906ce0ef18a1d5a37c96b5ee37bd9d8d28027512e4789948a134"
         }
       ],
-      "popularity": 398,
+      "popularity": 409,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -114875,7 +115186,7 @@
           "format": "elf",
           "filename": "ps5-fg-f7c.elf",
           "url": "https://github.com/windystrife/ps5-vicefx/releases/download/fsr4-f7c-20261213/ps5-fg-f7c.elf",
-          "sha256": "8c0d47904fc623d8fa53721719f6e84cbfbab01a60a7f8d4350f4a9ce7fb4c62"
+          "sha256": "91feaf6f6b4e79e63dd6322d3dc819aa92a6db5be421717fce4f7e0b7de26d14"
         }
       ],
       "source": "PS5 Payloads Atlas",
@@ -115124,30 +115435,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.35.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.38.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.35",
+      "version": "v13.1.38",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.35.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/ps5upload-13.1.35.elf",
-          "sha256": "768636f80de90a17d496cd41ad0af71a670cec03127b46718d4e841498d98976"
+          "filename": "ps5upload-13.1.38.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/ps5upload-13.1.38.elf",
+          "sha256": "5db9d90a1a1e9fdcd681dc5aee755ccd72cca87ca2e36a8818b7727f078b0720"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-13T14:50:29+08:00"
+      "updated_at": "2026-12-14T20:35:12+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -131586,6 +131897,37 @@
       "updated_at": "2011-04-27"
     },
     {
+      "id": "vitadbtoo-vita:5265",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Quilt Cats",
+      "summary": "Meowdoku-like game for PSVita.",
+      "author": "Rawr78910",
+      "version": "v.1.0",
+      "title_id": "QCAT00001",
+      "description": "Quilt Cats is a Meowdoku-like game for the PS Vita: a cat logic puzzle in the same style as the phone game Meowdoku, rebuilt for the Vita's buttons. Every level is a quilt split into coloured patches, and your job is to place cats so that every row, every column and every patch gets exactly one cat.\nMark the squares you've ruled out with an X, and keep an eye on your three hearts: mistakes cost a life. Finish a quilt to get a star rating, your time and your best time. It's a fan-made homebrew tribute and isn't affiliated with the makers of Meowdoku.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/3850363718100597804a1f3ebf8e1724ee8923fd6fe25c9314a8856dee2e2466.png",
+      "screenshots": [],
+      "release_url": "https://mrmanheadquarters.github.io/Vita-Vibecoded-Games/games/quilt-cats.html",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2041-QuiltCats.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2041-QuiltCats.vpk",
+          "size": 1459814,
+          "md5": "618d26b8e2b1f310065c78f50fdb6eb7"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
+    },
+    {
       "id": "vitadbtoo-psp:2241",
       "platforms": [
         "psp"
@@ -137441,7 +137783,7 @@
       ],
       "name": "Roku-Remote-3DS",
       "summary": "A personal Nintendo 3DS homebrew remote for a Roku device on your home network.",
-      "author": "nohsaidnottoplay-blip",
+      "author": "Noj.Via.Khan",
       "version": "Roku-Remote-3DS-v1.4.0",
       "license": "Other",
       "icon_url": "https://raw.githubusercontent.com/nohsaidnottoplay-blip/Roku-Remote-3DS/refs/heads/main/icon.png",
@@ -158084,10 +158426,10 @@
         "utilities"
       ],
       "description": "Switch Frame Tap is a sysmodule that streams the game you are playing - picture and sound - to a Windows, Linux or macOS PC, with no capture card and no dock. It reads the game's finished frames and encodes them with the Switch's own H.264 encoder: native 1080p at 60 fps.\n\n- Play a Switch Lite (or any Switch) on a big screen: a USB cable in handheld, or the network (Wi-Fi or the dock's LAN port) to play docked\n- Game audio, also in games that block recording (optional), and recording to MP4 on the PC\n- Native-resolution PNG screenshots on a button combo, also next to the system's Album screenshots\n- Webcam mode: the Switch shows up as a USB camera, for OBS (H.264, 1080p60) or any camera app (uncompressed, 720p)\n- Stream the HOME menu and the console's overlays too: the volume bar, quick settings, power menu and Tesla/Ultrahand menus (optional)\n- Turn the Switch's screen off while you stream\n- This manager app for the settings and to install the optional tools (Ultrahand, SaltyNX, ReverseNX-RT, sys-clk or Horizon OC), plus a Tesla/Ultrahand overlay; it updates itself from GitHub\n\nNeeds Atmosphere (firmware 21 to 23) and a viewer from the GitHub releases page: Windows, Linux, macOS or Android / Android TV. It reads the running game like a debugger; with cheats loaded for a game it reads through Atmosphere's cheat engine, which is slower.",
-      "added_at": "2026-11-20",
+      "added_at": "2026-12-04",
       "summary": "Stream your games to a PC at 1080p60",
       "author": "Papux200",
-      "version": "0.7.23",
+      "version": "0.7.26",
       "license": "GPLv2",
       "icon_url": null,
       "release_url": "https://github.com/TomasUribe/switch-frame-tap",
@@ -158096,8 +158438,8 @@
           "format": "hbas",
           "filename": "SwitchFrameTap.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/SwitchFrameTap/manifest.install",
-          "size": 10122,
-          "sha256": "5bde06574be20258132367771a35079d8a3612e0950f47ac58d4d7b099afbfac"
+          "size": 10140,
+          "sha256": "bf030399ba0ee2910d3b6cbbe4ed72b2de559fa8c160aaa93809b54cd6178de9"
         }
       ],
       "popularity": 2792,
@@ -158105,7 +158447,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-23"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "hbas-switch:SwitchFTPClient",
@@ -158153,7 +158495,7 @@
       "added_at": "2026-12-03",
       "summary": "A rhythm game for Nintendo Switch",
       "author": "Rodrigo Ferreira",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "license": "MIT",
       "icon_url": null,
       "release_url": "https://github.com/R-drg/switch-hero",
@@ -158162,8 +158504,8 @@
           "format": "hbas",
           "filename": "SwitchHero.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/SwitchHero/manifest.install",
-          "size": 30155,
-          "sha256": "e0056f92704bdfc36de2980b6f067223b2ae8b6b25f572f0b4dd9cc4caf5f239"
+          "size": 30171,
+          "sha256": "5657df7549191516334f2c7645ee7f8500b752469e148c99b81cea1181cb7be8"
         }
       ],
       "popularity": 1649,
@@ -158171,7 +158513,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "hbas-switch:SwitchNotificationLED",
@@ -158569,10 +158911,10 @@
         "utilities"
       ],
       "description": "Switchfin is third-party PC player for Jellyfin that provides a native user interface to browse and play movies and series.\nSupported media items: movies, series, seasons, episodes\nDirect play and transcoding",
-      "added_at": "2026-11-21",
+      "added_at": "2026-12-09",
       "summary": "Nintendo Switch Jellyfin client",
       "author": "dragonflylee",
-      "version": "0.9.6",
+      "version": "1.0.0",
       "license": "Apache v2",
       "icon_url": null,
       "release_url": "https://github.com/dragonflylee/switchfin",
@@ -158581,8 +158923,8 @@
           "format": "hbas",
           "filename": "Switchfin.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/Switchfin/manifest.install",
-          "size": 33722,
-          "sha256": "3450d808b4f556aac6125451b56f39efe100ca7764acc82d2ecf5ad73addde91"
+          "size": 33918,
+          "sha256": "f51e3281eae897303642b5a47b1a8c6910afaf5a03ad94aa64b37b1a2b98afc8"
         }
       ],
       "popularity": 62405,
@@ -158590,7 +158932,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-11-30"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-vita:1258",
@@ -165017,22 +165359,34 @@
       "name": "TheXTech",
       "summary": "The full port of the SMBX engine from VB6 into C++ and SDL2, FreeImage and MixerX",
       "author": "TheXTech Developers",
-      "version": "v1.7.4.2-hotfix",
+      "version": "v1.7.4.3",
       "license": "GNU General Public License v3.0",
       "icon_url": "https://raw.githubusercontent.com/TheXTech/TheXTech/main/resources/icon/thextech_48.png",
       "release_url": "https://github.com/TheXTech/TheXTech/releases",
       "downloads": [
         {
           "format": "zip",
-          "filename": "thextech-3ds-v1.7.4.2.zip",
-          "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.2-hotfix/thextech-3ds-v1.7.4.2.zip",
-          "size": 4227140
+          "filename": "thextech-3ds-assets-aod-v1.7.4.3.zip",
+          "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.3/thextech-3ds-assets-aod-v1.7.4.3.zip",
+          "size": 60789396
+        },
+        {
+          "format": "zip",
+          "filename": "thextech-3ds-assets-smbx13-v1.7.4.3.zip",
+          "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.3/thextech-3ds-assets-smbx13-v1.7.4.3.zip",
+          "size": 44728315
+        },
+        {
+          "format": "zip",
+          "filename": "thextech-3ds-v1.7.4.3.zip",
+          "url": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.3/thextech-3ds-v1.7.4.3.zip",
+          "size": 4246857
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-10-25T02:34:30Z"
+      "updated_at": "2026-12-13T18:24:35Z"
     },
     {
       "id": "vitadbtoo-vita:727",
@@ -167640,6 +167994,37 @@
       "updated_at": "2021-03-10"
     },
     {
+      "id": "vitadbtoo-vita:5271",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Total Overdose",
+      "summary": "Port of Total Overdose for PSVita.",
+      "author": "andry90120",
+      "version": "v.1.0.1",
+      "title_id": "TODR00002",
+      "description": "An unofficial, non-commercial PS Vita port of Total Overdose: A Gunslinger's Tale in Mexico (PC, 2005), made by static recompilation of the original PC executable: the game's own code and logic run natively on the Vita, at 960ÃƒÆ’Ã¢â‚¬â€544 and 30 fps, with PS2-style controls and native PS Vita trophies. On the console the installed game is called Total Overdose (title ID TODR00002).",
+      "requirements": "- CapUnlocker.skprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/1954e2da1a01a84735392bad374471c4f6870353fdb55933daea9e8711d5a00f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/andry90120/TODVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "TODR.vpk",
+          "url": "https://github.com/andry90120/TODVita/releases/download/v1.0.1/TODR.vpk",
+          "size": 13285861,
+          "md5": "4d3525c94b367df6d23c38b38c939de6"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
+    },
+    {
       "id": "hbas-switch:TotKUnexplored",
       "platforms": [
         "switch"
@@ -167795,6 +168180,130 @@
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
       "updated_at": "2026-11-30T20:58:27Z"
+    },
+    {
+      "id": "vitadbtoo-vita:5268",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Touhou 07 Native Vita",
+      "summary": "Port of Touhou Youyoumu for PSVita.",
+      "author": "kan8223-dotcom",
+      "version": "v.1.0.0",
+      "title_id": "TH07VT300",
+      "description": "This is an unofficial port of Touhou Youyoumu for PS Vita. It uses the same game core as the PSP version ( th07-psp-native ), running directly on the Vita's CPU and rendering directly on the Vita's GPU (GXM).",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/225edc95e70c61a85d4c971cad99e6c8f605b3ea9167dec93f8ca6f163d97603.png",
+      "screenshots": [],
+      "release_url": "https://github.com/kan8223-dotcom/th07-vita-native/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "th07-vita-native.vpk",
+          "url": "https://github.com/kan8223-dotcom/th07-vita-native/releases/download/v1.0.0/th07-vita-native.vpk",
+          "size": 6288105,
+          "md5": "a8d6706a08cc8d8b2d5a1617c9bf6596"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
+    },
+    {
+      "id": "vitadbtoo-vita:5270",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Touhou 10 Native Vita",
+      "summary": "Port of Touhou Fuujinroku for PSVita.",
+      "author": "kan8223-dotcom",
+      "version": "v.1.0.0",
+      "title_id": "TH10V0000",
+      "description": "This is an unofficial port of Touhou Fuujinroku ~ Mountain of Faith. for PS Vita. It uses the same game logic as the PSP version ( th10-psp-native ), but renders directly on the Vita's GPU (GXM).",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/2dbc9985e1461944e01ddc9c04a678992c6df6eb07358102b39ff654aca162f9.png",
+      "screenshots": [],
+      "release_url": "https://github.com/kan8223-dotcom/th10-vita-native/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "th10-vita-native.vpk",
+          "url": "https://github.com/kan8223-dotcom/th10-vita-native/releases/download/v1.0.0/th10-vita-native.vpk",
+          "size": 1474486,
+          "md5": "629da5f1a2001cfd5a06404cb2610d45"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
+    },
+    {
+      "id": "vitadbtoo-vita:5267",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Touhou 6 Native Vita",
+      "summary": "Port of Touhou Koumakyou for PSVita.",
+      "author": "kan8223-dotcom",
+      "version": "v.1.0.1",
+      "title_id": "TH06NV000",
+      "description": "This is an unofficial port of Touhou Koumakyou for PS Vita. It uses the same game logic as the PSP version ( th06-psp-native ), but renders directly on the Vita's GPU (GXM).",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/5e5b463d681e78b5de8762fc8e7b16e7c45df5ace811155315ceece4da328e7e.png",
+      "screenshots": [],
+      "release_url": "https://github.com/kan8223-dotcom/th06-vita-native/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "th06-vita-native.vpk",
+          "url": "https://github.com/kan8223-dotcom/th06-vita-native/releases/download/v1.0.1/th06-vita-native.vpk",
+          "size": 5821679,
+          "md5": "327814768658f03f79d8e8f1134e75a1"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
+    },
+    {
+      "id": "vitadbtoo-vita:5269",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Touhou 8 Native Vita",
+      "summary": "Port of Touhou Eiyosho",
+      "author": "kan8223-dotcom",
+      "version": "v.1.0.1",
+      "title_id": "TH08UP000",
+      "description": "It is an unofficial port to play Touhou Eiyosho on PS Vita. The same game logic as the PSP version ( th08-psp-native ) is drawn directly on Vita's GPU (GXM).",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/9f46667c12619e181f03b77b388f19b7105588a9f0d4b9f88321fb16dd5cd6cc.png",
+      "screenshots": [],
+      "release_url": "https://github.com/kan8223-dotcom/th08-vita-native/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "th08-vita-native.vpk",
+          "url": "https://github.com/kan8223-dotcom/th08-vita-native/releases/download/v1.0.1/th08-vita-native.vpk",
+          "size": 5666028,
+          "md5": "837eecbb5ea22ba16e5ec50e0b70a299"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-psp:3062",
@@ -170469,14 +170978,14 @@
         "wii"
       ],
       "name": "TwitchWii",
-      "summary": "Unofficial Twitch client for the Nintendo Wii",
-      "description": "Watch Twitch live streams and videos on your Wii. Browse a live home grid and a category catalog, search for channels, open a channel page, play recent VODs, watch a channel's most popular clips, and use live chat (read anonymously, or write when signed in). An active channel poll is shown at the top of the chat with live results (read-only). Use the D-Pad to pick an option and A to open a QR code and vote on twitch.tv from your phone; the Wii does not vote.\n\nSign in with a QR code (Twitch Device Code Grant). The session is saved on SD, or on USB if no SD is present, and can be refreshed or signed out from Settings. Follow and Subscribe open a QR code to the official Twitch page on your phone; the Wii does not make payments or change follows by itself. VODs play from the beginning; there is no seek or resume. 4:3 and 16:9 are supported.\n\nThe interface is available in English, Spanish, French, German, Italian, Dutch, Portuguese (Brazil), Japanese, Simplified and Traditional Chinese, and Korean. It is picked from the console language and can be changed in Settings; the choice is saved on SD or USB.\n\nAn optional companion server (server/twitchwii_server.py) can run on a PC on your network. Enter its IP in Settings to use HTTP proxy or transcoded playback. Without a server, the Wii talks to Twitch over HTTPS for thumbnails, avatars, box art, banners, public VODs, and chat.\n\nControls: Wii Remote pointer and buttons, including the D-Pad. A Classic Controller, a GameCube controller, and a USB keyboard are also supported.\n\nThis is an unofficial fan project, not affiliated with or endorsed by Twitch Interactive, Inc. or Nintendo. Intro music: Claude Debussy, Reverie, performed by David Hernando Vitores (CC BY-SA 4.0, Wikimedia Commons). CJK glyph subset from Noto Sans CJK (SIL OFL 1.1). Licensed under GPL-3.0.",
+      "summary": "Unofficial Twitch client for the Wii (requires IOS58)",
+      "description": "Watch Twitch live streams and videos on your Wii. Browse a live home grid and a category catalog, search for channels, open a channel page, play recent VODs, watch a channel's most popular clips, and use live chat (read anonymously, or write when signed in). An active channel poll is shown at the top of the chat with live results (read-only). Use the D-Pad to pick an option and A to open a QR code and vote on twitch.tv from your phone; the Wii does not vote.\n\nSign in with a QR code at twitch.tv/activate. One sign-in is used for chat, followed channels and video, so the app uses your account benefits (Turbo, channel subscriptions, subscriber-only VODs). With that sign-in, live streams also show your channel points balance, and a Claim chest button appears when a bonus chest is available (it is only claimed when you press it). The session is saved on SD, or on USB if no SD is present, and can be refreshed or signed out from Settings. Follow and Subscribe open a QR code to the official Twitch page on your phone; the Wii does not make payments or change follows by itself. VODs start from the beginning; seek with the progress bar or skip 10 seconds back/forward with 1/2. The playback position is not remembered (no resume). Past broadcasts (VODs) show their original live chat as a replay synced to the playback position (+ toggles it; clips have no chat). 4:3 and 16:9 are supported.\n\nThe interface is available in English, Spanish, French, German, Italian, Dutch, Portuguese (Brazil), Japanese, Simplified and Traditional Chinese, and Korean. It is picked from the console language and can be changed in Settings; the choice is saved on SD or USB.\n\nThe Wii talks to Twitch over HTTPS for thumbnails, avatars, box art, banners, VODs, and chat.\n\nRequires IOS58. It is part of System Menu 4.3 and is also on the Wii U (vWii) and the Wii mini; the Homebrew Channel starts the app on IOS58. Wii mini users: IOS58 must be present (do not replace it with a regular Wii IOS). Works on Wii, on Wii U in Wii mode (the picture is set to 16:9 on the Wii U; the GamePad mirrors the TV, but its buttons only work in a Wii VC inject) and on Wii mini (no SD card: settings and session are saved on USB; in the channel (WAD) version they are saved in the Wii internal memory when there is no SD card or USB drive, so the only USB port can be used for the network adapter; network only with a USB LAN adapter, enabled once with Ethernet Enabler, otherwise the app says there is no network connection).\n\nControls: Wii Remote pointer and buttons, including the D-Pad. A Classic Controller, a GameCube controller, and a USB keyboard are also supported.\n\nThis is an unofficial fan project, not affiliated with or endorsed by Twitch Interactive, Inc. or Nintendo. Intro music: Claude Debussy, Reverie, performed by David Hernando Vitores (CC BY-SA 4.0, Wikimedia Commons). CJK glyph subset from Noto Sans CJK (SIL OFL 1.1). Wii U GamePad code: libwiidrc by FIX94 (MIT, see LICENSE-libwiidrc). Licensed under GPL-3.0.",
       "categories": [
         "multimedia"
       ],
       "requirements": "wii · Wii Remote · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
       "author": "tobais200",
-      "version": "1.3",
+      "version": "1.8.2",
       "title_id": "000100014E371748",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/TwitchWii/icon.png",
@@ -170486,14 +170995,14 @@
           "format": "zip",
           "filename": "TwitchWii.zip",
           "url": "https://hbb1.oscwii.org/api/contents/TwitchWii/TwitchWii.zip",
-          "size": 3553431
+          "size": 3680842
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-03T00:00:00+00:00"
+      "updated_at": "2026-12-13T00:00:00+00:00"
     },
     {
       "id": "universal-db:MechanicalDragon0687/TWLFix-CFW",
@@ -171625,10 +172134,10 @@
         "utilities"
       ],
       "description": "WARNING: This will overwrite Tesla Menu if already installed. Includes ppkantorski's nx-ovlloader fork. \n\nUltrahand Overlay is a Tesla Menu replacement built from the ground up off of libtesla that provides powerful C/C++ commands through the usage of its own custom interpretive programming language (similar to Shell/BASH). It is a versatile tool that enables you to create and share custom command-based packages, providing enhanced functionality for managing files and directories on your SD card.\n\nWith Ultrahand, you have the flexibility to customize and shape your file management system according to your needs, empowering you with greater control over your system configurations.\n\nSupport the dev on Ko-fi: https://ko-fi.com/ppkantorski",
-      "added_at": "2026-12-01",
+      "added_at": "2026-12-06",
       "summary": "The fully craft-able overlay executor.",
       "author": "ppkantorski",
-      "version": "2.6.4",
+      "version": "2.6.5",
       "license": "GPLv2",
       "icon_url": null,
       "release_url": "https://github.com/ppkantorski/Ultrahand-Overlay",
@@ -171637,8 +172146,8 @@
           "format": "hbas",
           "filename": "UltrahandOverlay.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/UltrahandOverlay/manifest.install",
-          "size": 2915,
-          "sha256": "7ec55299bb680201a556e348941a42a54c9e35515271f5b6ea5385eca18af845"
+          "size": 2932,
+          "sha256": "e4de68f2dddbf5d1aa8b57220fc15a81d078d7ebfeedcf20368c3ac533fe7e82"
         }
       ],
       "popularity": 100613,
@@ -171646,7 +172155,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-psp:3309",
@@ -175553,30 +176062,30 @@
       "updated_at": "2023-02-11T20:33:51Z"
     },
     {
-      "id": "ps5-payloads-atlas:vicetuner_v2.3.1.elf",
+      "id": "ps5-payloads-atlas:vicetuner_v2.3.2.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ViceTuner",
       "summary": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "author": "",
-      "version": "v2.3.1",
+      "version": "v2.3.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/hsgod/vicetuner",
       "downloads": [
         {
           "format": "elf",
-          "filename": "vicetuner_v2.3.1.elf",
-          "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.1/ViceTuner_v2.3.1.elf",
-          "sha256": "3d420197ae7cfdf60c49d12a2f5cd4dc2b1d72d5d42f8cc8d4b0e70d86f78c3f"
+          "filename": "vicetuner_v2.3.2.elf",
+          "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.2/ViceTuner_v2.3.2.elf",
+          "sha256": "530488763e8f0dcc3c4013d84cacf8d1ddac845cfe45d3b687cf53b81fb53fb4"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-13T21:13:36+08:00"
+      "updated_at": "2026-12-14T17:02:05+08:00"
     },
     {
       "id": "vitadbtoo-vita:541",
@@ -180679,6 +181188,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-18"
+    },
+    {
+      "id": "vitadbtoo-vita:5273",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "VitaSubsonic",
+      "summary": "Music plater for Navidrome/Subsonic servers and more.",
+      "author": "radi7777",
+      "version": "v.00.40",
+      "title_id": "VSUB00001",
+      "description": "VitaSubsonic is a native music player for Navidrome and other Subsonic compatible servers, with support for own files, internet radio and podcasts. Its interface is modelled on the desktop client Feishin and is usable by touch or buttons.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/59d2c5441c718f3f9ddf83315785c892139b064657e91211b79743c409b9e34b.png",
+      "screenshots": [],
+      "release_url": "https://github.com/radi7777/VitaSubsonic/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "VitaSubsonic.vpk",
+          "url": "https://github.com/radi7777/VitaSubsonic/releases/download/v00.40/VitaSubsonic.vpk",
+          "size": 3119617,
+          "md5": "351030c86be92565b7752c43fa3e0cd4"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-13"
     },
     {
       "id": "vitadbtoo-vita:129",
@@ -191595,7 +192135,7 @@
       "name": "ytps5-sponsorblock",
       "summary": "YouTube ad blocker + SponsorBlock for the official PS5 video app (jailbroken FW 8.20). One ELF via Payload Manager, native settings, no app packages, keys, or DRM tools. Research/educational. Tested with PPSA01652.",
       "author": "",
-      "version": "v1.3.0",
+      "version": "v1.4.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/mastershivnath007/ytps5-sponsorblock",
@@ -191603,15 +192143,15 @@
         {
           "format": "elf",
           "filename": "ytps5.elf",
-          "url": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.3.0/ytps5.elf",
-          "sha256": "522327b90f73e28b1ae047fcdd7fb0b994087d32e312adaeda1c64f125ef89ac"
+          "url": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.4.0/ytps5.elf",
+          "sha256": "b8b663587daa186e5978f724abe1f8bb3120bcedfd76b61c417c1fd59dbf990e"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-13T14:22:51+08:00"
+      "updated_at": "2026-12-14T14:58:48+08:00"
     },
     {
       "id": "open-shop-channel-wii:YGO-DT_DLC_Tool",
