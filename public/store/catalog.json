@@ -9997,7 +9997,7 @@
       "name": "ARK-5",
       "summary": "Custom firmware for PSP and the PSVita ePSP.",
       "author": "PSP-Arkfive",
-      "version": "Nightly 2026-12-11",
+      "version": "Nightly 2026-12-15",
       "title_id": null,
       "description": "Custom firmware for PSP and the PSVita ePSP.",
       "requirements": "",
@@ -10010,8 +10010,8 @@
           "format": "zip",
           "filename": "ARK-5.zip",
           "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
-          "size": 354567,
-          "md5": "5983077dae1193b91b82abda4a13092a"
+          "size": 354887,
+          "md5": "1a66195eb27031f359a462b6113cee9d"
         }
       ],
       "popularity": 0,
@@ -17286,11 +17286,11 @@
       ],
       "name": "Bloopair",
       "categories": [],
-      "description": "Notice: Bloopair is no longer developed to support older custom firmwares (Mocha, Haxchi, and Coldboot Haxchi). Going forward, all future releases will only work with Tiramisu. If you are currently using an older custom firmware, please locate the other Bloopair listing for your custom firmware.\n\nBloopair allows connecting controllers from other consoles like native Wii U Pro Controllers on the Wii U.\nIt temporarily applies patches to the IOS-PAD module responsible for Bluetooth controller connections.\n\nFeatures:\n- Connect up to 7 controllers wirelessly via Bluetooth\n- Rumble support\n- Battery levels\n\nSupported controllers:\n- Nintendo Switch Pro Controller\n- Nintendo Switch Joy-Con\n- Nintendo Switch Online SNES / N64 Controller\n- Microsoft Xbox One S/X Controller\n- Sony DualShock 3 Controller\n- Sony DualShock 4 Controller\n- Sony DualSense Controller\n\nNote: The Series S/X Controllers are currently not supported due to missing Bluetooth LE support\n\nNote: To pair a DualShock 3 to the console, see the Pairing a DualShock 3 section\n\nUsage:\n1. Run Bloopair from the Homebrew Launcher. Once launched, the Wii U Menu should open.\n2. Once back in the Wii U menu, press the SYNC button on your console and controller.\n3. Wait until the controller is connected.\nIf a controller had been paired in the past, simply turn it on again and it should reconnect.\nAfter rebooting the console or exiting System Settings, relaunch Bloopair.\n\nPairing a DualShock 3:\nThe DualShock 3 needs to be paired using a USB cable. After the initial pairing it can be used like any other wireless Bluetooth controller.\n- While launching Bloopair from the Homebrew Launcher, hold down the A button on the Gamepad.\n- You should now be in the USB pairing menu.\n- Connect the DualShock 3 using a USB cable to the front or back ports of the console.\n- The screen will say \"Paired!\" once the controller has been successfully paired.\n- You can now remove the USB cable from the controller. Press the PS button to connect it to the console.\n- Press the B button to exit to the Home Menu\nThe DualShock 3 is now ready to use with the console.",
-      "added_at": "2023-06-25",
+      "description": "Bloopair allows connecting controllers from other consoles like native Wii U Pro Controllers on the Wii U.\nIt temporarily applies patches to the IOS-PAD module responsible for Bluetooth controller connections.\n\nFeatures:\n- Connect up to 7 controllers wirelessly via Bluetooth\n- Rumble support\n- Battery levels\n- Button and stick remapping (only for Bloopair controllers)\n\nSupported controllers\n- Nintendo Switch Pro Controller\n- Nintendo Switch Joy-Con\n- Nintendo Switch Online SNES / N64 Controller\n- Nintendo Switch 2 Pro Controller\n- Nintendo Switch 2 Joy-Con\n- Nintendo Switch 2 Gamecube Controller\n- Microsoft Xbox One S/X Controller\n- Microsoft Xbox Series S/X Controller\n- Sony DualShock 3 Controller\n(To pair a DualShock 3 to the console, see the Pairing a DualShock 3 section of the README on Github).\n- Sony DualShock 4 Controller\n- Sony DualSense Controller\n- Google Stadia Controller.\n\nUsage:\nOnce you're booted into Aroma or Tiramisu and are in the Wii U menu, press the SYNC button on your console and controller.\nWait until the Controller is connected.\nIf a controller had been paired in the past, simply turn it on again and it should reconnect.\n\nKoopair:\nKoopair is the Bloopair companion app which comes with Bloopair.\n\nKoopair supports:\n\nTesting connected controllers\nCreating mappings for buttons and sticks\nEditing controller options\nManaging configuration files\nPairing DualShock 3 controllers\n\nFAQ / Troubleshooting:\n**My controller doesn't pair to the console**\nMake sure Bloopair is running and both the console and the controller are in SYNC mode.\nAlso make sure the controller is on the supported list.\nWait for about a minute, and if nothing happens restart your console and redo the process.\nYou can also try clearing controller syncs.\n\n**Will you add support for controller xyz?**\nPossibly, I've for now added support for all the controllers I currently own. Maybe I can get a few more controllers which I could add support for.\nPull requests for different controllers are always welcome.\n\n**Where are configuration files stored?**\nBloopair loads configuration files from the wiiu/bloopair folder on your SD Card.\nThis means configurations work across multiple environments.\n\n**Where are device pairings stored?**\nStarting with Bloopair v1.1.0 pairings are stored in the wiiu/bloopair/devices folder on your SD Card.\nSee the wiki for more information about this format.",
+      "added_at": "2026-10-25",
       "summary": "Allows connecting controllers from other consoles like native Wii U Pro Controllers on the Wii U",
       "author": "GaryOderNichts",
-      "version": "1.0.3",
+      "version": "1.1.0",
       "license": "GPLv2",
       "icon_url": null,
       "release_url": "https://github.com/GaryOderNichts/Bloopair/releases",
@@ -17299,8 +17299,8 @@
           "format": "hbas",
           "filename": "Bloopair-Tiramisu.hbas",
           "url": "https://wiiu.cdn.fortheusers.org/packages/Bloopair-Tiramisu/manifest.install",
-          "size": 6112,
-          "sha256": null
+          "size": 6834,
+          "sha256": "10ef1e5f42e574b3dda54ce7f39ced79dff0c11b3fc2c3a6b5aff30578619ec5"
         }
       ],
       "popularity": 159116,
@@ -17308,7 +17308,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
       "license_url": null,
-      "updated_at": "2025-04-09"
+      "updated_at": "2026-12-15"
     },
     {
       "id": "hbas-wiiu:Bloopair",
@@ -33579,7 +33579,7 @@
       "name": "DaedalusX64 Vita",
       "summary": "Nintendo 64 emulator for PSVita, a port of DaedalusX64 through vitaGL.",
       "author": "Rinnegatamante",
-      "version": "Nightly 2026-11-24",
+      "version": "Nightly 2026-12-15",
       "title_id": "DEDALOX64",
       "description": "Nintendo 64 emulator for PSVita, a port of DaedalusX64 through vitaGL.",
       "requirements": "- libshacccg.suprx in ur0:data",
@@ -33592,8 +33592,8 @@
           "format": "vpk",
           "filename": "DaedalusX64.vpk",
           "url": "https://github.com/Rinnegatamante/DaedalusX64-vitaGL/releases/download/Nightly/DaedalusX64.vpk",
-          "size": 3152182,
-          "md5": "ae06dd38ba00cdacb3902795c0a910c6"
+          "size": 3162175,
+          "md5": "0622e1088af43501dd4ac090a414f783"
         }
       ],
       "popularity": 0,
@@ -49480,10 +49480,10 @@
       "name": "FlashNX",
       "categories": [],
       "description": "Plays .swf games from your SD card, or downloads them on the console: the Import tab opens on Flashpoint Archive shelves (a random studio, random games), searches the whole archive and fetches a game with its cover and companion files. AS1 and AS2 run well, much of AS3 too. Up to four players, and a single Joy-Con held sideways is a whole controller. Controls are remapped per game on a picture of the controller, and each game keeps its own screen mode, rotation, zoom, filter and CPU overclock. Hold R while starting any game from the HOME Menu, then pick FlashNX, or it will not have the memory to run a game. Atmosphère required. Flash emulation by Ruffle (ruffle.rs).",
-      "added_at": "2026-12-01",
+      "added_at": "2026-12-15",
       "summary": "Play your Flash (.swf) games on Switch, powered by Ruffle.",
       "author": "Jonathan8520",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "license": "MIT",
       "icon_url": null,
       "release_url": "https://github.com/Jonathan8520/FlashNX",
@@ -49492,8 +49492,8 @@
           "format": "hbas",
           "filename": "FlashNX.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/FlashNX/manifest.install",
-          "size": 21162,
-          "sha256": "283bbc0e9a0280dd88668e24142df4cc1767621a4d7731f6da0128b59f8ad7c4"
+          "size": 21210,
+          "sha256": "022658172bd2b47c4ea43d6066df580a40e51291f56ce803ecd185eba1bf6c77"
         }
       ],
       "popularity": 4462,
@@ -49501,7 +49501,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-12-04"
+      "updated_at": "2026-12-15"
     },
     {
       "id": "vitadbtoo-vita:1771",
@@ -52194,6 +52194,37 @@
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
       "updated_at": "2026-08-16T00:39:02Z"
+    },
+    {
+      "id": "vitadbtoo-vita:5284",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "FTL Vita",
+      "summary": "Port of Faster than Light for PSVita.",
+      "author": "Botarguirix",
+      "version": "v.0.13_TEST",
+      "title_id": "FTLP00001",
+      "description": "FTLVita is a fork of FTL-PSP that brings the reimplementation of FTL: Faster Than Light to the PS Vita. It is not an emulator or a translation of the original game: the engine, rules, UI and data converter are a clean-room reimplementation written by Monk1mmmmm for the PSP (MIT license), and that is by far the biggest part of the work.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/7db8428d1ff1eb042fca50ba780a9c59975a5869bc9971613aad752e4818d722.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Botarguirix/FTLVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "FTLVita-v0.13.vpk",
+          "url": "https://github.com/Botarguirix/FTLVita/releases/download/v0.13_TEST/FTLVita-v0.13.vpk",
+          "size": 2288993,
+          "md5": "8d5403bcc485690fc30e7aca1a9341f2"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-16"
     },
     {
       "id": "vitadbtoo-vita:1575",
@@ -60932,7 +60963,7 @@
       "name": "Haul",
       "summary": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
       "author": "",
-      "version": "v1.1.0",
+      "version": "v1.2.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/dang3rzone/haul",
@@ -60940,15 +60971,15 @@
         {
           "format": "elf",
           "filename": "haul.elf",
-          "url": "https://github.com/Dang3rZone/Haul/releases/download/v1.1.0/haul.elf",
-          "sha256": "34cca10ea2c1471d0b7c8da2bf77cb53e80d659f686f2a90fec5c15897ca90f3"
+          "url": "https://github.com/Dang3rZone/Haul/releases/download/v1.2.0/haul.elf",
+          "sha256": "e28d9714edcf8c05fd822d043f2c26d9f251784547256ec4c65c49e1c9834299"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-15T01:40:45+08:00"
+      "updated_at": "2026-12-15T23:48:44+08:00"
     },
     {
       "id": "vitadbtoo-vita:682",
@@ -64065,6 +64096,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2011-06-12"
+    },
+    {
+      "id": "vitadbtoo-vita:5289",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Hot Wheels: Stunt Track Driver",
+      "summary": "Port of Hot Wheels: Stunt Track Driver for PSVita.",
+      "author": "czfznknpys-art",
+      "version": "v.0.0.9-alpha",
+      "title_id": "STNT00001",
+      "description": "Port of Hot Wheels: Stunt Track Driver for PSVita.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/baa67911df793bdf966521770cadf651af8e5be747455baebe7040f6c30baf56.png",
+      "screenshots": [],
+      "release_url": "https://github.com/czfznknpys-art/hot-wheels-stunt-track-driver/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "STUNT-v0.0.9-alpha.vpk",
+          "url": "https://github.com/czfznknpys-art/hot-wheels-stunt-track-driver/releases/download/vita-v0.0.9-alpha/STUNT-v0.0.9-alpha.vpk",
+          "size": 351022,
+          "md5": "8ceb25acdd466bea6ec8f3ce7952cb1e"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-16"
     },
     {
       "id": "hbas-switch:hot_pocolate",
@@ -72665,6 +72727,37 @@
       "updated_at": "2026-12-15"
     },
     {
+      "id": "vitadbtoo-vita:5285",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Kingdom Rush Frontiers",
+      "summary": "Port of Kingdom Rush Frontiers for PSVita.",
+      "author": "Przemek031",
+      "version": "v.1.0",
+      "title_id": "KRFR00001",
+      "description": "Kingdom Rush Frontiers is a tower defense game by Ironhide Game Studio and the sequel to Kingdom Rush. The war leaves the kingdom of Linirea for distant lands: the player builds and upgrades archer, barracks, mage and artillery towers, unlocks new specialized towers, and uses spells, reinforcements and heroes against waves of enemies across deserts, jungles and the underground.\nThis is an unofficial native port of the Android version (6.4.18). The original game runs on the LÃ–VE 0.10.2 engine with LuaJIT; the port builds LÃ–VE 0.10.2 natively for the PS Vita on top of SDL2 and vitaGL and runs the original, unmodified game scripts and assets. Campaign stages, the world map, heroes, the gem shop and the encyclopedia are supported with touch controls, and the game follows the Vita system language. Shader-based visual effects (glow, outline, tint) and Google services (sign-in, cloud saves, purchases, ads) are not available.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/ba6374c52d4b9de5d5e83a413a44a9d2f8d3b8b7677013ff026e5678af6ad53b.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Przemek031/kingdomrush-frontiers-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "KingdomRushFrontiers.vpk",
+          "url": "https://github.com/Przemek031/kingdomrush-frontiers-vita/releases/download/v1.0/KingdomRushFrontiers.vpk",
+          "size": 4145800,
+          "md5": "9a6e3b1ba7985b4ba1279b5c0bfc6b35"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-16"
+    },
+    {
       "id": "vitadbtoo-vita:5237",
       "platforms": [
         "psvita"
@@ -73588,7 +73681,7 @@
       "name": "kstuff-ng",
       "summary": "",
       "author": "",
-      "version": "v1.04",
+      "version": "v1.05",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/echostretch/kstuff-ng",
@@ -73596,15 +73689,15 @@
         {
           "format": "elf",
           "filename": "kstuff-ng.elf",
-          "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
-          "sha256": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00"
+          "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
+          "sha256": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-05T07:19:32+08:00"
+      "updated_at": "2026-12-16T15:09:44+08:00"
     },
     {
       "id": "vitadbtoo-psp:3347",
@@ -75625,8 +75718,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7204819,
-          "md5": "5335958117f2f34e4b3b78403c3e426c"
+          "size": 7206117,
+          "md5": "dc9083b31e089d60a04a631ebdbd8c9e"
         }
       ],
       "popularity": 0,
@@ -77868,7 +77961,7 @@
       "name": "LPZ-Framegen",
       "summary": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
       "author": "",
-      "version": "v1.3.6",
+      "version": "v2.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/lilpez/lpz-framegen",
@@ -77876,15 +77969,15 @@
         {
           "format": "elf",
           "filename": "lpz_framegen.elf",
-          "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.6/lpz_framegen.elf",
-          "sha256": "87f1f738122a23fc37b543da516c816c67ddd1788959be7d8dcc67bf00b6e0fa"
+          "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v2.0/lpz_framegen.elf",
+          "sha256": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-08T09:35:21+08:00"
+      "updated_at": "2026-12-16T10:20:56+08:00"
     },
     {
       "id": "vitadbtoo-psp:3234",
@@ -81206,6 +81299,37 @@
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
       "updated_at": "2026-08-26T17:42:11Z"
+    },
+    {
+      "id": "vitadbtoo-vita:5286",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "MainMenu.vpk",
+      "summary": "Puzzle game for PSVita with a twist.",
+      "author": "krescentmoon",
+      "version": "v.1.0",
+      "title_id": "MMNU00001",
+      "description": "Puzzle game with a lame twist, the main menu is the whole game.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/782d428a25bf97b65ecef1cf9e2b3f8f283fe22bab37977d94b7de7c31de3733.png",
+      "screenshots": [],
+      "release_url": "https://krescentmoon.itch.io/mainmenuvpk",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2070-MainMenu.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2070-MainMenu.vpk",
+          "size": 329794,
+          "md5": "84a9239850888e533ac6b68ac5ddd38a"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-16"
     },
     {
       "id": "vitadbtoo-psp:5041",
@@ -99233,6 +99357,37 @@
       "updated_at": "2013-01-20"
     },
     {
+      "id": "vitadbtoo-vita:5287",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Nyx",
+      "summary": "Action platformer for PSVita.",
+      "author": "Faber Pixel",
+      "version": "v.1.0",
+      "title_id": "NYXG00001",
+      "description": "You play as Nyx, a private investigator who survived a forbidden alchemical experiment with Icore (a glowing emerald ectoplasmic energy). Armed with a runic cybernetic arm and a bionic eye that sees beyond the veil of death, you'll explore the cursed streets of Nocturne City, uncover hidden clues, and fight off nightmares in 16-bit pixel art.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/82c2eb440fb2d3a03175bb6bfe9dc04eb71158aef03cbf7c861ed888a25f20d8.png",
+      "screenshots": [],
+      "release_url": "https://faber-pixel.itch.io/nyx-is-an-original-2d-dark-noir-occult-action-platformer-built-natively-for-play",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2066-Nyx.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2066-Nyx.vpk",
+          "size": 56235547,
+          "md5": "5f18b85789eba50cb5bdc4e383ec17ad"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-16"
+    },
+    {
       "id": "vitadbtoo-psp:4665",
       "platforms": [
         "psp"
@@ -101716,6 +101871,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2019-04-23"
+    },
+    {
+      "id": "vitadbtoo-vita:5288",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "OpenSK Vita",
+      "summary": "Engine rewrite of TES V: Skyrim for PSVita.",
+      "author": "j-w-i",
+      "version": "v.0.1.0-beta",
+      "title_id": "OSKV00001",
+      "description": "A game engine, written from scratch for the PlayStation Vita, that plays The Elder Scrolls V: Skyrim using the data from your own copy of the game.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/ae3a1d47a6670a59d398fab253547dc3fe9c17e658a618e05c73afcf4d5dbd84.png",
+      "screenshots": [],
+      "release_url": "https://github.com/j-w-i/OpenSK-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "OpenSKVita-0.1.0-beta.vpk",
+          "url": "https://github.com/j-w-i/OpenSK-Vita/releases/download/v0.1.0-beta/OpenSKVita-0.1.0-beta.vpk",
+          "size": 1470000,
+          "md5": "ee03ceac9580165cc488a3e2f9335bfd"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-16"
     },
     {
       "id": "vitadbtoo-vita:4856",
@@ -114709,7 +114895,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 4632,
+      "popularity": 4715,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -114736,7 +114922,7 @@
           "sha256": "2de1daf69b84906ce0ef18a1d5a37c96b5ee37bd9d8d28027512e4789948a134"
         }
       ],
-      "popularity": 428,
+      "popularity": 442,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -115294,30 +115480,30 @@
       "updated_at": "2026-12-05T06:43:11+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:patchdl_0.3.16.elf",
+      "id": "ps5-payloads-atlas:patchdl_0.3.17.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-patchdl",
       "summary": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
       "author": "",
-      "version": "v0.3.16",
+      "version": "v0.3.17",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/knutwurst/ps5-patchdl",
       "downloads": [
         {
           "format": "elf",
-          "filename": "patchdl_0.3.16.elf",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.16/patchdl_0.3.16.elf",
-          "sha256": "2a8396ee08da771d6dca41a26d4a2242e12737ac2d37844b2f9ba9728b59bd40"
+          "filename": "patchdl_0.3.17.elf",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/patchdl_0.3.17.elf",
+          "sha256": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-12T20:46:24+08:00"
+      "updated_at": "2026-12-16T02:48:24+08:00"
     },
     {
       "id": "ps5-payloads-atlas:pldmgr_v0.6.6.elf",
@@ -115424,30 +115610,30 @@
       "updated_at": "2026-11-01T03:42:13+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:syslang-zh-hans-v0.4.elf",
+      "id": "ps5-payloads-atlas:syslang-zh-hans-v0.3.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-syslang",
       "summary": "PS5 payload for switching the ShellUI system language.",
       "author": "",
-      "version": "v0.4",
+      "version": "v0.3",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/owendswang/ps5-syslang",
       "downloads": [
         {
           "format": "elf",
-          "filename": "syslang-zh-hans-v0.4.elf",
-          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.4/syslang-zh-Hans-v0.4.elf",
-          "sha256": "21a76d605cc8637b4d7f12e4cbccd3b1e5a0edbdc3e10be0579819d6f5fdc19d"
+          "filename": "syslang-zh-hans-v0.3.elf",
+          "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-zh-Hans-v0.3.elf",
+          "sha256": "9a5c270219aae9e3df64f03f487da2c3f1c5613026fb04ee6077cf75881874ba"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-10T22:31:26+08:00"
+      "updated_at": "2026-10-19T00:22:59+08:00"
     },
     {
       "id": "ps5-payloads-atlas:tabshifter.elf",
@@ -168422,7 +168608,7 @@
       "name": "topos_3ds-video-player",
       "summary": " topos — True SBS 3D (and normal 2D) Video Player for 3DS | RGB888, MVD Hardware Decode, Smooth & Clean ",
       "author": "mockmodular",
-      "version": "1.12.3.4",
+      "version": "0.12.3.6",
       "license": "GNU General Public License v3.0",
       "icon_url": "https://raw.githubusercontent.com/mockmodular/topos_3ds-video-player/main/resource/icon.png",
       "release_url": "https://github.com/mockmodular/topos_3ds-video-player/releases",
@@ -168430,14 +168616,14 @@
         {
           "format": "cia",
           "filename": "topos.cia",
-          "url": "https://github.com/mockmodular/topos_3ds-video-player/releases/download/1.12.3.4/topos.cia",
+          "url": "https://github.com/mockmodular/topos_3ds-video-player/releases/download/0.12.3.6/topos.cia",
           "size": 9978816
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-02T19:43:17Z"
+      "updated_at": "2026-12-15T19:21:51Z"
     },
     {
       "id": "vitadbtoo-psp:2721",
@@ -169401,6 +169587,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2008-01-01"
+    },
+    {
+      "id": "vitadbtoo-vita:5290",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Transistor (port)",
+      "summary": "Port of Transistor for PSVita.",
+      "author": "Botarguirix",
+      "version": "v.0.1-prealpha",
+      "title_id": "TRSV00001",
+      "description": "Port of Transistor for PSVita.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/e325f81e4bd2324a15c20b0653bd4af07e8a554c9d75b19ca57c14ef71ef0ada.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Botarguirix/TransistorVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "TransistorVita-v0.1-prealpha.vpk",
+          "url": "https://github.com/Botarguirix/TransistorVita/releases/download/v0.1-prealpha/TransistorVita-v0.1-prealpha.vpk",
+          "size": 2222143,
+          "md5": "9034c294ff3f9dc86f6dffd5c4cba07e"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-16"
     },
     {
       "id": "hbas-switch:TranslateNX",
@@ -170609,6 +170826,12 @@
           "filename": "TSSM-Dehydrated-0.9.10-Windows-x86.zip",
           "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-Windows-x86.zip",
           "size": 6261036
+        },
+        {
+          "format": "zip",
+          "filename": "TSSM-Dehydrated-0.9.10-macOS.zip",
+          "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-macOS.zip",
+          "size": 13956246
         }
       ],
       "source": "Universal-DB",
@@ -180255,6 +180478,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2020-03-26"
+    },
+    {
+      "id": "vitadbtoo-vita:5291",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "VitaHome",
+      "summary": "Home assistant dashboards for lights, covers, outlets, heating and sensors.",
+      "author": "radi7777",
+      "version": "v.1.3.5",
+      "title_id": "VHOM00001",
+      "description": "VitaHome is a native client for Home Assistant. It shows dashboards with tiles and is usable by touch or buttons.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/bf01e58fbbaf6a1b8d1aabe03f45b4bae100c46e26e70fb8b1bc8e3ac3aae616.png",
+      "screenshots": [],
+      "release_url": "https://github.com/radi7777/VitaHome/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "VitaHome.vpk",
+          "url": "https://github.com/radi7777/VitaHome/releases/download/v1.3.5/VitaHome.vpk",
+          "size": 3156684,
+          "md5": "8d9cc13b36938b13531c37a251d436d1"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-16"
     },
     {
       "id": "vitadbtoo-vita:1122",
@@ -192785,6 +193039,37 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2022-03-15T00:00:00+00:00"
+    },
+    {
+      "id": "vitadbtoo-vita:5292",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Yu-Gi-Oh! Legacy of the Duelist - Link Evolution",
+      "summary": "Port of Yu-Gi-Oh! Legacy of the Duelist: Link Evolution for PSVita.",
+      "author": "Rinnegatamante",
+      "version": "v.1.0",
+      "title_id": "YGOLE0005",
+      "description": "Port of Yu-Gi-Oh! Legacy of the Duelist: Link Evolution for PSVita, based on the static recompilation of the Steam version of the game.",
+      "requirements": "- libshacccg.suprx\n- CapUnlocker.skprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/41f84c089ba5b498dcd789ab2d3d7a29afc26d30ea9a3b02c457a02a412d281f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Rinnegatamante/yugioh-legacy-of-the-duelist-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "yugioh_link_evolution.vpk",
+          "url": "https://github.com/Rinnegatamante/yugioh-legacy-of-the-duelist-vita/releases/download/v.1.0/yugioh_link_evolution.vpk",
+          "size": 36699593,
+          "md5": "e38edbebfbe218daf8cb2dd560d6777f"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-16"
     },
     {
       "id": "vitadbtoo-psp:4307",
