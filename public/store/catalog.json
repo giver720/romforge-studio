@@ -2685,7 +2685,7 @@
       "name": "3dsDL",
       "summary": "Download files straight onto your Nintendo 3DS from a URL or QR code",
       "author": "Ankush Singh",
-      "version": "v0.10.0",
+      "version": "v0.10.1",
       "license": "GNU General Public License v3.0",
       "icon_url": "https://raw.githubusercontent.com/ankushKun/3dsDL/main/resources/icon-3dsdl.png",
       "release_url": "https://github.com/ankushKun/3dsDL/releases",
@@ -2693,20 +2693,20 @@
         {
           "format": "3dsx",
           "filename": "3dsDL.3dsx",
-          "url": "https://github.com/ankushKun/3dsDL/releases/download/v0.10.0/3dsDL.3dsx",
-          "size": 4154388
+          "url": "https://github.com/ankushKun/3dsDL/releases/download/v0.10.1/3dsDL.3dsx",
+          "size": 4208880
         },
         {
           "format": "cia",
           "filename": "3dsDL.cia",
-          "url": "https://github.com/ankushKun/3dsDL/releases/download/v0.10.0/3dsDL.cia",
-          "size": 3097536
+          "url": "https://github.com/ankushKun/3dsDL/releases/download/v0.10.1/3dsDL.cia",
+          "size": 3130304
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-29T17:50:43Z"
+      "updated_at": "2026-12-16T09:38:18Z"
     },
     {
       "id": "universal-db:joel16/3DShell",
@@ -2778,7 +2778,7 @@
       "name": "3dslibris",
       "summary": "An ebook and manga reader for Nintendo 3DS",
       "author": "Rigle",
-      "version": "v4.1.1",
+      "version": "v4.1.2",
       "license": "Other",
       "icon_url": "https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/icon-32x32.png",
       "release_url": "https://github.com/RigleGit/3dslibris/releases",
@@ -2786,38 +2786,38 @@
         {
           "format": "3dsx",
           "filename": "3dslibris-debug.3dsx",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.1/3dslibris-debug.3dsx",
-          "size": 16275116
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris-debug.3dsx",
+          "size": 16275920
         },
         {
           "format": "cia",
           "filename": "3dslibris-debug.cia",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.1/3dslibris-debug.cia",
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris-debug.cia",
           "size": 14672832
         },
         {
           "format": "zip",
           "filename": "3dslibris-sdmc.zip",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.1/3dslibris-sdmc.zip",
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris-sdmc.zip",
           "size": 5298918
         },
         {
           "format": "3dsx",
           "filename": "3dslibris.3dsx",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.1/3dslibris.3dsx",
-          "size": 16528560
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris.3dsx",
+          "size": 16530320
         },
         {
           "format": "cia",
           "filename": "3dslibris.cia",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.1/3dslibris.cia",
-          "size": 14910400
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris.cia",
+          "size": 14914496
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-14T15:21:07Z"
+      "updated_at": "2026-12-16T17:20:02Z"
     },
     {
       "id": "universal-db:s4ammy/3DSLink",
@@ -52469,7 +52469,7 @@
       "name": "ftpsrv",
       "summary": "An FTP server for jailbroken PS4s and PS5s",
       "author": "",
-      "version": "v0.22",
+      "version": "v0.23",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/ps5-payload-dev/ftpsrv",
@@ -52477,15 +52477,15 @@
         {
           "format": "elf",
           "filename": "ftpsrv.elf",
-          "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
-          "sha256": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757"
+          "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
+          "sha256": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-09T05:40:53+08:00"
+      "updated_at": "2026-12-17T04:57:02+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ftpsrv-se-ps5.elf",
@@ -60963,7 +60963,7 @@
       "name": "Haul",
       "summary": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
       "author": "",
-      "version": "v1.2.0",
+      "version": "v2.0.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/dang3rzone/haul",
@@ -60971,15 +60971,15 @@
         {
           "format": "elf",
           "filename": "haul.elf",
-          "url": "https://github.com/Dang3rZone/Haul/releases/download/v1.2.0/haul.elf",
-          "sha256": "e28d9714edcf8c05fd822d043f2c26d9f251784547256ec4c65c49e1c9834299"
+          "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.0.0/haul.elf",
+          "sha256": "267a0c7a05d2f7ceb59ba20c4604e3cbe18250b430dfce3d0bbf9b69e480260d"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-15T23:48:44+08:00"
+      "updated_at": "2026-12-16T23:22:36+08:00"
     },
     {
       "id": "vitadbtoo-vita:682",
@@ -69178,7 +69178,7 @@
       "name": "Jazz² Resurrection",
       "summary": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "author": "deathkiller",
-      "version": "Nightly 2026-12-14 (81f7b06)",
+      "version": "Nightly 2026-12-15 (988d1a1)",
       "title_id": "JAZZ20000",
       "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -69191,8 +69191,8 @@
           "format": "vpk",
           "filename": "jazz2-resurrection.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
-          "size": 9755117,
-          "md5": "60d9fd64c55132f3feaa591e410db641"
+          "size": 9758978,
+          "md5": "8afa457eff9c82f871f89725659b93f6"
         }
       ],
       "popularity": 0,
@@ -72758,6 +72758,37 @@
       "updated_at": "2026-12-16"
     },
     {
+      "id": "vitadbtoo-vita:5293",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Kingdom Rush Origins",
+      "summary": "Port of Kingdom Rush Origins for PSVita.",
+      "author": "Przemek031",
+      "version": "v.1.1",
+      "title_id": "KROR00001",
+      "description": "Kingdom Rush Origins is a tower defense game by Ironhide Game Studio and the prequel to Kingdom Rush. Set in the elven lands, it has the player build and upgrade elven archer, barracks, mage and druid towers, and use spells, reinforcements and heroes against waves of enemies across forests, meadows, mountains and enchanted realms.\nThis is an unofficial native port of the Android version (6.5.04). The original game runs on the LÃ–VE 0.10.2 engine with LuaJIT; the port builds LÃ–VE 0.10.2 natively for the PS Vita on top of SDL2 and vitaGL and runs the original, unmodified game scripts and assets. Campaign stages, the world map, heroes, the gem shop and the encyclopedia are supported with touch controls, shader effects (text outline, glow, enemy tint) work, and the game follows the Vita system language. Google services (sign-in, cloud saves, purchases, ads) are not available.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/7e6300ec582a994e4cfdd6681969979a0bcc4b01479362b62cbe82e3794864e9.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Przemek031/kingdomrush-origins-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "KingdomRushOrigins.vpk",
+          "url": "https://github.com/Przemek031/kingdomrush-origins-vita/releases/download/v1.1/KingdomRushOrigins.vpk",
+          "size": 4180842,
+          "md5": "f0f7a363d3a3ee798db066761eecd4e6"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-16"
+    },
+    {
       "id": "vitadbtoo-vita:5237",
       "platforms": [
         "psvita"
@@ -75718,8 +75749,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7206117,
-          "md5": "dc9083b31e089d60a04a631ebdbd8c9e"
+          "size": 7208691,
+          "md5": "0099c4c638e958d03630897f3289ba84"
         }
       ],
       "popularity": 0,
@@ -89503,6 +89534,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-12-15"
+    },
+    {
+      "id": "vitadbtoo-vita:5294",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Mount & Blade: Warband",
+      "summary": "Port of Mount & Blade: Warband for PSVita.",
+      "author": "ShadowKingPSV",
+      "version": "v.1.0",
+      "title_id": "MBWB00001",
+      "description": "An unofficial native port of Mount & Blade: Warband for the PlayStation Vita, based on the original Android / NVIDIA SHIELD version (1.071, package com.taleworlds.mbwarband).\nThe port runs the original ARMv7 game engine (libMBExpMobile.so) natively on the PS Vita through a shared library loader (so-loader), with platform-specific adaptations and optimisations for the Vita's hardware. Android system calls are replaced with Vita ones and the game draws through vitaGL. It does not emulate an Android device and is not a streaming solution.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/67e15a1294fba4b64e9e2ef384f32744e1203a71a0be3566e267338b8dbe5464.png",
+      "screenshots": [],
+      "release_url": "https://github.com/ShadowKingPSV/warband-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "warband.vpk",
+          "url": "https://github.com/ShadowKingPSV/warband-vita/releases/download/v1.0/warband.vpk",
+          "size": 3397673,
+          "md5": "1608eb3f9484bb6024307baf709ccbff"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-16"
     },
     {
       "id": "vitadbtoo-psp:2308",
@@ -113306,30 +113368,30 @@
       "updated_at": "2026-11-11"
     },
     {
-      "id": "ps5-payloads-atlas:prefbar_v0.3.1.elf",
+      "id": "ps5-payloads-atlas:prefbar_v0.4.0.elf",
       "platforms": [
         "ps5"
       ],
       "name": "PrefBar",
       "summary": "Standalone PS5 Performance Overlay",
       "author": "",
-      "version": "v0.3.1",
+      "version": "v0.4.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/x1nons/prefbar",
       "downloads": [
         {
           "format": "elf",
-          "filename": "prefbar_v0.3.1.elf",
-          "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
-          "sha256": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134"
+          "filename": "prefbar_v0.4.0.elf",
+          "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
+          "sha256": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-24T23:02:32+08:00"
+      "updated_at": "2026-12-16T17:29:40+08:00"
     },
     {
       "id": "vitadbtoo-vita:777",
@@ -114895,7 +114957,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 4715,
+      "popularity": 4824,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -114922,7 +114984,7 @@
           "sha256": "2de1daf69b84906ce0ef18a1d5a37c96b5ee37bd9d8d28027512e4789948a134"
         }
       ],
-      "popularity": 442,
+      "popularity": 458,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -115435,7 +115497,7 @@
       "name": "PS5-LZ4-Compression",
       "summary": "Shrink PS5 games on the console itself with LZ4 asset packs and .ffpfsc compression.",
       "author": "",
-      "version": "v1.6.4",
+      "version": "v1.6.5",
       "license": null,
       "icon_url": null,
       "release_url": "https://theghostonline.dev/theghostonline/ps5-lz4-compression",
@@ -115443,15 +115505,15 @@
         {
           "format": "elf",
           "filename": "lz4-compression.elf",
-          "url": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.4/lz4-compression.elf",
-          "sha256": "a7c1a956ebddfc92851822b7d0e71e22fa98fd69758bc17b77043b338bd495a4"
+          "url": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.5/lz4-compression.elf",
+          "sha256": "cf7966e243469ab345bf883802f3774ddbfd343ddf652e92c142f47a0e324b0a"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-10-26T10:34:12+08:00"
+      "updated_at": "2026-12-17T04:19:38+08:00"
     },
     {
       "id": "ps5-payloads-atlas:auto-mvfg120.elf",
@@ -115714,30 +115776,30 @@
       "updated_at": "2026-10-10T01:12:13+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5-fg-f7c.elf",
+      "id": "ps5-payloads-atlas:ps5-fg-f8.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-vicefx",
       "summary": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
       "author": "",
-      "version": "fsr4-f7c-20261213",
+      "version": "fsr4-f8-20261217",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/windystrife/ps5-vicefx",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5-fg-f7c.elf",
-          "url": "https://github.com/windystrife/ps5-vicefx/releases/download/fsr4-f7c-20261213/ps5-fg-f7c.elf",
-          "sha256": "91feaf6f6b4e79e63dd6322d3dc819aa92a6db5be421717fce4f7e0b7de26d14"
+          "filename": "ps5-fg-f8.elf",
+          "url": "https://github.com/windystrife/ps5-vicefx/releases/download/fsr4-f8-20261217/ps5-fg-f8.elf",
+          "sha256": "3c50786993299be1409e5507c9954109f98de59befc7f0ba9227be2c792af385"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-13T03:53:11+08:00"
+      "updated_at": "2026-12-17T02:24:55+08:00"
     },
     {
       "id": "ps5-payloads-atlas:web-browser-fullscreen-v0.1b.elf",
@@ -115766,30 +115828,30 @@
       "updated_at": "2026-11-10T15:54:49+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:web-file-mgr-v1.16.elf",
+      "id": "ps5-payloads-atlas:web-file-mgr-v1.17.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-web-file-manager",
       "summary": "A file manager for PS5 with a web UI.",
       "author": "",
-      "version": "v1.16",
+      "version": "v1.17",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/owendswang/ps5-web-file-manager",
       "downloads": [
         {
           "format": "elf",
-          "filename": "web-file-mgr-v1.16.elf",
-          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf",
-          "sha256": "ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471"
+          "filename": "web-file-mgr-v1.17.elf",
+          "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
+          "sha256": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-10T00:32:21+08:00"
+      "updated_at": "2026-12-17T02:42:26+08:00"
     },
     {
       "id": "ps5-payloads-atlas:webkit-autoloader-installer_v0.9.0.elf",
@@ -142969,6 +143031,37 @@
       "updated_at": "2020-01-25"
     },
     {
+      "id": "vitadbtoo-vita:5296",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Sea Salt",
+      "summary": "Port of Sea Salt for PSVita.",
+      "author": "Botarguirix",
+      "version": "v.0.4.4",
+      "title_id": "SEAS00001",
+      "description": "Port of Sea Salt for PSVita.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/79f590e1524206dbf2d6fc73fce17a0db91d803f48919f65fdeb5da39e4014c8.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Botarguirix/SeaSaltVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "SeaSalt_motor_v0.4.4.vpk",
+          "url": "https://github.com/Botarguirix/SeaSaltVita/releases/download/v0.4.4/SeaSalt_motor_v0.4.4.vpk",
+          "size": 2964450,
+          "md5": "34f88389f7c145bf71a6d6d4e90d4176"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-16"
+    },
+    {
       "id": "hbas-switch:SealedBite",
       "platforms": [
         "switch"
@@ -161865,6 +161958,37 @@
       "updated_at": "2006-01-01"
     },
     {
+      "id": "vitadbtoo-vita:5297",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Tekken Tag Native",
+      "summary": "Port of Tekken Tag Tournament (PS2) for PSVita.",
+      "author": "robin994",
+      "version": "v.0.1.0-rc.1",
+      "title_id": "TTTNATV01",
+      "description": "Tekken Tag Tournament is a fighting game in which two-character teams face off in tag battles. Players can switch fighters during a round, combine attacks across both team members and let the inactive fighter recover health.\nTekken Tag Native is an unofficial native PS Vita port of the US PlayStation 2 version. It uses a multicore CPU implementation and a vitaGL renderer running at 960 x 544 with 2x MSAA. The port targets 60 FPS with frame skipping disabled by default. It supports Arcade and Team Battle, local saves and movie playback from converted disc data.\nThis first release candidate has known graphical glitches on some stages, occasional audio interruptions and pauses while loading replays on the results screen.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PS2",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/0d0e8df6f1bf8b4b2753fd3191f094fa884e582336d1634033ae886f28651320.png",
+      "screenshots": [],
+      "release_url": "https://github.com/robin994/PSVita-Releases/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "tekken-tag-native-v0.1.0-rc.1.vpk",
+          "url": "https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-tag-native-v0.1.0-rc.1.vpk",
+          "size": 1939607,
+          "md5": "ffe7d8cf262aca22a5c97eb423f8864c"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-16"
+    },
+    {
       "id": "vitadbtoo-vita:73",
       "platforms": [
         "psvita"
@@ -164457,6 +164581,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": ""
+    },
+    {
+      "id": "vitadbtoo-vita:5295",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "The Elder Scrolls III: Morrowind",
+      "summary": "Port of Morrowind (OpenMW) for PSVita.",
+      "author": "proper-ports",
+      "version": "v.1.0",
+      "title_id": "PPMW00001",
+      "description": "The Elder Scrolls III: Morrowind - Vita is an unofficial port of OpenMW 0.51, the open-source reimplementation of the Morrowind engine, to the PS Vita through vitaGL. It builds on TheLostPantheon's OpenMW Vita port and installs as a separate application (PPMW00001).\nThe port is designed around the Vita rather than as a direct conversion of the PC version: controls, menus, text and rendering are adapted to the handheld, while the original world, PC-compatible saves and mod support are kept.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/f81d81e37f4cb4d236add56ddeb6ea8b2d50bf033c24667eb3427e09c2f02422.png",
+      "screenshots": [],
+      "release_url": "https://github.com/proper-ports/morrowind-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "morrowind-vita.vpk",
+          "url": "https://github.com/proper-ports/morrowind-vita/releases/download/v1.0/morrowind-vita.vpk",
+          "size": 97159002,
+          "md5": "adf4c1435bddb67289e729d66da3f041"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-16"
     },
     {
       "id": "vitadbtoo-vita:429",
@@ -176824,30 +176979,30 @@
       "updated_at": "2023-02-11T20:33:51Z"
     },
     {
-      "id": "ps5-payloads-atlas:vicetuner_v2.3.2.elf",
+      "id": "ps5-payloads-atlas:vicetuner_v2.4.0.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ViceTuner",
       "summary": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "author": "",
-      "version": "v2.3.2",
+      "version": "v2.4.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/hsgod/vicetuner",
       "downloads": [
         {
           "format": "elf",
-          "filename": "vicetuner_v2.3.2.elf",
-          "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.2/ViceTuner_v2.3.2.elf",
-          "sha256": "530488763e8f0dcc3c4013d84cacf8d1ddac845cfe45d3b687cf53b81fb53fb4"
+          "filename": "vicetuner_v2.4.0.elf",
+          "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
+          "sha256": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-14T17:02:05+08:00"
+      "updated_at": "2026-12-16T18:12:09+08:00"
     },
     {
       "id": "vitadbtoo-vita:541",
@@ -183329,6 +183484,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2009-01-28"
+    },
+    {
+      "id": "universal-db:Pedro8b/VN3DS",
+      "platforms": [
+        "3ds"
+      ],
+      "name": "VN3DS",
+      "summary": "Visual novel player for Nintendo 3DS: plays VNDS novels from DS, PS Vita (incl. Higurashi) and Android ports, with stereoscopic 3D.",
+      "author": "Pedro8b",
+      "version": "v1.0.0",
+      "license": "GNU General Public License v3.0",
+      "icon_url": "https://raw.githubusercontent.com/Pedro8b/VN3DS/main/icon.png",
+      "release_url": "https://github.com/Pedro8b/VN3DS/releases",
+      "downloads": [
+        {
+          "format": "3dsx",
+          "filename": "VN3DS.3dsx",
+          "url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.3dsx",
+          "size": 2090168
+        },
+        {
+          "format": "cia",
+          "filename": "VN3DS.cia",
+          "url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.cia",
+          "size": 2253760
+        }
+      ],
+      "source": "Universal-DB",
+      "source_url": "https://db.universal-team.net/",
+      "license_url": null,
+      "updated_at": "2026-10-07T18:49:42Z"
     },
     {
       "id": "vitadbtoo-psp:3456",
@@ -190579,7 +190765,7 @@
       "name": "Xash3D-FWGS",
       "summary": "Port of Xash3D-FWGS for PSVITA.",
       "author": "Xash3D-FWGS Team & fgsfdsfgs",
-      "version": "Nightly 2026-12-10",
+      "version": "Nightly 2026-12-16",
       "title_id": "XASH10000",
       "description": "Port of Xash3D-FWGS for PSVITA.\nXash3D-FWGS is an open source re-creation of the GoldSrc engine, a modified Quake Engine running Half-Life, Counter Strike and Team Fortress.\n\nNOTE: Data files are slightly different from vitaXash3D. This means both versions can't be installed at the same time.",
       "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -190592,8 +190778,8 @@
           "format": "zip",
           "filename": "xash3d-fwgs-psvita.7z",
           "url": "https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-psvita.7z",
-          "size": 27962839,
-          "md5": "1cad878c88b5baa9f49e3676837da94b"
+          "size": 27969123,
+          "md5": "97bb490c8d6a23f77244f766e3bc37ef"
         },
         {
           "format": "data",
