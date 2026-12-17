@@ -2907,6 +2907,37 @@
       "updated_at": "2026-10-24T16:51:24Z"
     },
     {
+      "id": "universal-db:davidabejon/3DSpotify",
+      "platforms": [
+        "3ds"
+      ],
+      "name": "3DSpotify",
+      "summary": "Native Spotify client for Nintendo 3DS",
+      "author": "David Abejón",
+      "version": "v1.3",
+      "license": "Apache License 2.0",
+      "icon_url": "https://raw.githubusercontent.com/davidabejon/3DSpotify/refs/heads/main/assets/icon.png",
+      "release_url": "https://github.com/davidabejon/3DSpotify/releases",
+      "downloads": [
+        {
+          "format": "3dsx",
+          "filename": "3DSpotify.3dsx",
+          "url": "https://github.com/davidabejon/3DSpotify/releases/download/v1.3/3DSpotify.3dsx",
+          "size": 941972
+        },
+        {
+          "format": "cia",
+          "filename": "3DSpotify.cia",
+          "url": "https://github.com/davidabejon/3DSpotify/releases/download/v1.3/3DSpotify.cia",
+          "size": 984000
+        }
+      ],
+      "source": "Universal-DB",
+      "source_url": "https://db.universal-team.net/",
+      "license_url": null,
+      "updated_at": "2026-12-05T16:16:05Z"
+    },
+    {
       "id": "universal-db:fthomys/3ds-playcoin-tool",
       "platforms": [
         "3ds"
@@ -9997,7 +10028,7 @@
       "name": "ARK-5",
       "summary": "Custom firmware for PSP and the PSVita ePSP.",
       "author": "PSP-Arkfive",
-      "version": "Nightly 2026-12-15",
+      "version": "Nightly 2026-12-17",
       "title_id": null,
       "description": "Custom firmware for PSP and the PSVita ePSP.",
       "requirements": "",
@@ -10010,8 +10041,8 @@
           "format": "zip",
           "filename": "ARK-5.zip",
           "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
-          "size": 354887,
-          "md5": "1a66195eb27031f359a462b6113cee9d"
+          "size": 355223,
+          "md5": "029b2cd55195b4d973f6891b918911e6"
         }
       ],
       "popularity": 0,
@@ -61020,7 +61051,7 @@
       "name": "Haul",
       "summary": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
       "author": "",
-      "version": "v2.0.0",
+      "version": "v2.1.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/dang3rzone/haul",
@@ -61028,15 +61059,15 @@
         {
           "format": "elf",
           "filename": "haul.elf",
-          "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.0.0/haul.elf",
-          "sha256": "267a0c7a05d2f7ceb59ba20c4604e3cbe18250b430dfce3d0bbf9b69e480260d"
+          "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.1.0/haul.elf",
+          "sha256": "ff4b93f62d4c9110a1ee638eae973f05a7ecf6cdc3a97a78809573577c815ad1"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-16T23:22:36+08:00"
+      "updated_at": "2026-12-17T16:40:24+08:00"
     },
     {
       "id": "vitadbtoo-vita:682",
@@ -75771,7 +75802,7 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3074592
+          "size": 3074768
         },
         {
           "format": "cia",
@@ -75783,7 +75814,7 @@
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-17T03:46:33Z"
+      "updated_at": "2026-12-17T05:42:13Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -75806,8 +75837,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7211172,
-          "md5": "0c1f3d1a5f55f0bbf259b8382aab1048"
+          "size": 7211801,
+          "md5": "e8d1853162991f93980658d927f28fb6"
         }
       ],
       "popularity": 0,
@@ -96338,7 +96369,7 @@
           "format": "zip",
           "filename": "NitroHax.zip",
           "url": "https://www.chishm.com/NitroHax/NitroHax.zip",
-          "size": 188591
+          "size": null
         }
       ],
       "source": "Universal-DB",
@@ -115076,7 +115107,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 4880,
+      "popularity": 4916,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -115103,7 +115134,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 5,
+      "popularity": 47,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -130179,7 +130210,7 @@
       "name": "psstats",
       "summary": "PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation App themed PWA.",
       "author": "",
-      "version": "v0.2.0",
+      "version": "v0.3.1-rc8",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/chongchonghaoman/psstats",
@@ -130187,15 +130218,15 @@
         {
           "format": "elf",
           "filename": "psstats-connect.elf",
-          "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.2.0/psstats-connect.elf",
-          "sha256": "59082331214a482dd672dda2b56e2036378732d5856465176aafdeadda314276"
+          "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.1-rc8/psstats-connect.elf",
+          "sha256": "f0c523f0dc19882fa5b3d730dd3daeb51d823401621fb9569ccfcfd3b60b70c8"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-05T00:02:30+08:00"
+      "updated_at": "2026-12-17T02:45:49+08:00"
     },
     {
       "id": "vitadbtoo-psp:4796",
