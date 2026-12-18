@@ -52349,7 +52349,7 @@
       ],
       "name": "ftpd",
       "summary": "FTP Server for 3DS/Switch",
-      "author": "mtheall",
+      "author": "Michael Theall",
       "version": "v3.2.1",
       "license": "GNU General Public License v3.0",
       "icon_url": "https://raw.githubusercontent.com/mtheall/ftpd/master/meta/icon.png",
@@ -52659,6 +52659,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2005-07-07"
+    },
+    {
+      "id": "vitadbtoo-vita:5310",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Full Spectrum Warrior",
+      "summary": "Port of Full Spectrum Warrior for PSVita.",
+      "author": "FridiNaTor1",
+      "version": "v.0.1.1",
+      "title_id": "FSWPORT01",
+      "description": "A native port of Full Spectrum Warrior for PC (Linux and Windows), Android and the PlayStation Vita, with a launcher that installs the game from your own copy.\nThe game code is ported by hand to C++ and draws through its own Vulkan renderer (GXM on the Vita); it is not an emulator. The repository contains no game content: you need your own copy of Full Spectrum Warrior. The launcher reads it, checks every file against known checksums and installs the data into a private folder.",
+      "requirements": "- Game Data Files: PC/Xbox/PS2",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/04ea52fc0d7efa9cd068a8d2199e944608fa0292a55e6896d1518d4386ee9d13.png",
+      "screenshots": [],
+      "release_url": "https://github.com/FridiNaTor1/FSWLauncher/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "FSWPORT01.vpk",
+          "url": "https://github.com/FridiNaTor1/FSWLauncher/releases/download/v0.1.1/FSWPORT01.vpk",
+          "size": 7524565,
+          "md5": "f0e744f2b5ad578b55a505fff53e297e"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-18"
     },
     {
       "id": "vitadbtoo-psp:2998",
@@ -57420,6 +57451,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2008-03-02"
+    },
+    {
+      "id": "vitadbtoo-vita:5311",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "GoldenEye: Rogue Agent",
+      "summary": "Engine rewrite of GoldenEye: Rogue Agent for PSVita.",
+      "author": "n0man1s",
+      "version": "v.1.0",
+      "title_id": "GERA00001",
+      "description": "An unofficial port of GoldenEye: Rogue Agent to the PS Vita, built from the Xbox (NTSC-U) release.\nGERA is a fan project. It is not affiliated with, endorsed by or connected to Electronic Arts, Amazon, MGM, EON, Danjaq, or Sony. GoldenEye and James Bond are trademarks of their respective owners.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Xbox",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/ba452ef17ab5a69c26ba1fb545992ba21f460e647918496c96479b2bb37a89e2.png",
+      "screenshots": [],
+      "release_url": "https://github.com/n0man1s/GERA-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "GERA.vpk",
+          "url": "https://github.com/n0man1s/GERA-Vita/releases/download/main/GERA.vpk",
+          "size": 1982399,
+          "md5": "8138cbe4007c603245c9cc1a12cc1252"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-18"
     },
     {
       "id": "vitadbtoo-vita:1403",
@@ -69231,7 +69293,7 @@
       "name": "Jazz² Resurrection",
       "summary": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "author": "deathkiller",
-      "version": "Nightly 2026-12-15 (988d1a1)",
+      "version": "Nightly 2026-12-18 (a5d3633)",
       "title_id": "JAZZ20000",
       "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -69244,8 +69306,8 @@
           "format": "vpk",
           "filename": "jazz2-resurrection.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
-          "size": 9758978,
-          "md5": "8afa457eff9c82f871f89725659b93f6"
+          "size": 9774077,
+          "md5": "61bda038f54482aa0e3f2ca6a63beb5c"
         }
       ],
       "popularity": 0,
@@ -104728,6 +104790,37 @@
       "updated_at": "2026-11-11"
     },
     {
+      "id": "vitadbtoo-vita:5312",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Paper Mario: The Thousand-Year Door",
+      "summary": "Port of Paper Mario: The Thousand-Year Door for PSVita.",
+      "author": "Rinnegatamante",
+      "version": "v.0.9",
+      "title_id": "TTYD00001",
+      "description": "A native PSvita port of Paper Mario: The Thousand-Year Door, based on the TTYD decompilation.",
+      "requirements": "- libshacccg.suprx\n- CapUnlocker.skprx\n- Game Data Files: Gamecube",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/53d33292e1099c025b6217a6a06a2a78d534230e1fad18a0f22c76a902962dde.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Rinnegatamante/paper-mario-ttyd/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "PaperMarioTTYD.vpk",
+          "url": "https://github.com/Rinnegatamante/paper-mario-ttyd/releases/download/v.0.9/PaperMarioTTYD.vpk",
+          "size": 12884601,
+          "md5": "84d8a7fda70ff72f772e373b379ff78d"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-18"
+    },
+    {
       "id": "vitadbtoo-vita:1304",
       "platforms": [
         "psvita"
@@ -114828,60 +114921,6 @@
       "updated_at": "2011-02-06"
     },
     {
-      "id": "ps4-store:806548872",
-      "platforms": [
-        "ps4"
-      ],
-      "name": "PS4 Homebrew Store — homebrew.elf",
-      "summary": "* Overhaul Modern Approach\r\n\r\n* Fixed Crashes, Bypass CDN update, Stable 60 fps base PS4\r\n\r\n* Re-enable the CDN self-update, add release signing script\r\n\r\nStore-Loader again always runs the CDN's /update/homebrew.elf after the\r\nrevocation and RSA checks; the pkg's own elf no longer bypasses them.\r\nOffline start reuses only the last Store.self that passed those checks.\r\n\r\ntools/sign-elf.py signs homebrew.elf with the mbedtls key in keys/ and\r\nwrites homebrew.elf.sig and remote.md5, checking against the shipped\r\nrsa.pub. keys/, release/ and the signing outputs are git-ignored.\r\n\r\n* Grid view, music, settings, extra sources and offline loader\r\n\r\nStore UI\r\n- Grid view next to the carousel (touchpad switches, choice is kept)\r\n- Generative lo-fi background music (R3 toggles); libSceAudioOut is\r\n  loaded at runtime so a missing library can't stop the Store starting\r\n- Settings screen on Options: music, layout, sources, version, exit\r\n- Extra store sources: PKG-Zone style hosts (store.db) and FPKGi lists\r\n  (GAMES.json etc.), merged into one catalog, added with the system\r\n  keyboard; the catalog reloads when the source list changes\r\n- Primary fonts linked into homebrew.elf, since the CDN update replaces\r\n  only the elf and older pkgs lack them\r\n- Cover budget raised to 32 for the grid\r\n\r\nLoader\r\n- Offline mode at every CDN step: last verified Store.self, or the\r\n  pkg's own build on a first launch without a connection\r\n- make SKIP_UPDATE=1 builds a test loader that runs the pkg's elf",
-      "author": "LightningMods",
-      "version": "4.7",
-      "license": null,
-      "icon_url": null,
-      "release_url": "https://github.com/LightningMods/PS4-Store/releases/tag/4.7",
-      "downloads": [
-        {
-          "format": "elf",
-          "filename": "homebrew.elf",
-          "url": "https://github.com/LightningMods/PS4-Store/releases/download/4.7/homebrew.elf",
-          "size": 4312016,
-          "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
-        }
-      ],
-      "popularity": 5071,
-      "source": "PS4 Homebrew Store",
-      "source_url": "https://github.com/LightningMods/PS4-Store",
-      "license_url": null,
-      "updated_at": "2026-11-29T00:46:15Z"
-    },
-    {
-      "id": "ps4-hen:893637776",
-      "platforms": [
-        "ps4"
-      ],
-      "name": "PS4HEN — hen.bin",
-      "summary": "**Full Changelog**: https://github.com/Scene-Collective/ps4-hen/compare/pre-release-main-189...pre-release-main-190",
-      "author": "Scene-Collective",
-      "version": "pre-release-main-190",
-      "license": null,
-      "icon_url": null,
-      "release_url": "https://github.com/Scene-Collective/ps4-hen/releases/tag/pre-release-main-190",
-      "downloads": [
-        {
-          "format": "bin",
-          "filename": "hen.bin",
-          "url": "https://github.com/Scene-Collective/ps4-hen/releases/download/pre-release-main-190/hen.bin",
-          "size": 502656,
-          "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
-        }
-      ],
-      "popularity": 115,
-      "source": "PS4HEN",
-      "source_url": "https://github.com/Scene-Collective/ps4-hen",
-      "license_url": null,
-      "updated_at": "2026-12-17T02:43:44Z"
-    },
-    {
       "id": "vitadbtoo-vita:560",
       "platforms": [
         "psvita"
@@ -115932,30 +115971,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.41.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.43.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.41",
+      "version": "v13.1.43",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.41.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.41/ps5upload-13.1.41.elf",
-          "sha256": "e668e3c27509ed3d42d0434c9d88089ece54c20a22ebc6e70079f79ae0d68c4c"
+          "filename": "ps5upload-13.1.43.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/ps5upload-13.1.43.elf",
+          "sha256": "dfd8ddbdd8424e48acbf47c9f0463bdd09f8b8a050ab2c3622b2de72813e0251"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-18T17:29:01+08:00"
+      "updated_at": "2026-12-19T05:40:02+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -179741,6 +179780,37 @@
       "updated_at": "2023-01-02"
     },
     {
+      "id": "vitadbtoo-vita:5313",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Vita-Wind",
+      "summary": "Engine rewrite of Morrowind for PSVita.",
+      "author": "TheLostPantheon",
+      "version": "v.1.0.0",
+      "title_id": "VWND00001",
+      "description": "Vita-Wind is an engine for The Elder Scrolls III: Morrowind on the PS Vita, including the Tribunal and Bloodmoon expansions. It grew out of MW3DS, a from-scratch Morrowind\nengine for the Nintendo 3DS, with the graphics, sound, controls and menus rebuilt for the Vita's single screen.\nIt renders with the Vita's native GXM graphics library at 960x544 and targets 60 fps. The game's movies are played back with the Vita's hardware video decoder.\nThe game data is generated from a PC copy of Morrowind by a converter for Windows, Mac and Linux that comes with each release. No game files are included.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/7019f6d9fb12a2e53ebbc24f0fd3bb6cf2807dabfdd4c94330b7c5f9378124f2.png",
+      "screenshots": [],
+      "release_url": "https://github.com/TheLostPantheon/vita-wind/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitawind.vpk",
+          "url": "https://github.com/TheLostPantheon/vita-wind/releases/download/v1.0.0/vitawind.vpk",
+          "size": 2647705,
+          "md5": "4331a887153fac6b7faf5c75461127cb"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-18"
+    },
+    {
       "id": "vitadbtoo-vita:30",
       "platforms": [
         "psvita"
@@ -195691,5 +195761,18 @@
       "homepage": "https://github.com/Scene-Collective/ps4-hen"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "ps4-goldhen",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "source": "ps4-store",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "source": "ps4-hen",
+      "error": "HTTP Error 403: rate limit exceeded"
+    }
+  ]
 }
