@@ -7307,7 +7307,7 @@
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · SDHC",
       "author": "cmyksoda",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "title_id": "000100014E7B61B2",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/am2r/icon.png",
@@ -7317,14 +7317,14 @@
           "format": "zip",
           "filename": "am2r.zip",
           "url": "https://hbb1.oscwii.org/api/contents/am2r/am2r.zip",
-          "size": 54211436
+          "size": 54220237
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-08T00:00:00+00:00"
+      "updated_at": "2026-12-18T02:01:35+00:00"
     },
     {
       "id": "hbas-wiiu:AM64DSPatcher",
@@ -12446,38 +12446,6 @@
       "updated_at": "2007-11-21"
     },
     {
-      "id": "open-shop-channel-wii:babysmash",
-      "platforms": [
-        "wii"
-      ],
-      "name": "BabySmash",
-      "summary": "Let your baby smash buttons safely",
-      "description": "A Wii port of Scott Hanselman's BabySmash. Mash any button, key or mouse button and colourful shapes, letters and numbers pop up with giggles and spoken names. Type a word and the letters line up and say it.\n\nWorks with Wiimote (IR pointer), Nunchuk, Classic Controller, GameCube pad, Wii U Pro Controller, Wii U GamePad, DualShock 3, USB mouse and USB keyboard.\n\nHold Ctrl-Shift-Alt-O (or + and - together, or all three mouse buttons) for 3 seconds for options, including Save screenshot (also F12 / Print Screen, or hold 1 and 2 for 2 seconds). Quit with Alt-F4, or hold HOME for 2 seconds.\n\nOriginal BabySmash by Scott Hanselman (MIT). Spoken clips by espeak-ng.",
-      "categories": [
-        "games"
-      ],
-      "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
-      "author": "quatric",
-      "version": "0.4.2",
-      "title_id": "000100014E719CF4",
-      "license": null,
-      "icon_url": "https://hbb1.oscwii.org/api/contents/babysmash/icon.png",
-      "release_url": null,
-      "downloads": [
-        {
-          "format": "zip",
-          "filename": "babysmash.zip",
-          "url": "https://hbb1.oscwii.org/api/contents/babysmash/babysmash.zip",
-          "size": 38829255
-        }
-      ],
-      "source": "Open Shop Channel",
-      "source_url": "https://oscwii.org/",
-      "license_url": null,
-      "popularity": null,
-      "updated_at": "2026-10-13T00:00:00+00:00"
-    },
-    {
       "id": "vitadbtoo-psp:3542",
       "platforms": [
         "psp"
@@ -12746,6 +12714,36 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-11"
+    },
+    {
+      "id": "open-shop-channel-wii:bagel",
+      "platforms": [
+        "wii"
+      ],
+      "name": "bagel",
+      "summary": "Displays a bagel",
+      "description": "",
+      "categories": [],
+      "requirements": "wii · vwii · wii_mini · Wii Remote",
+      "author": "Bagel Studios",
+      "version": "1.2.0",
+      "title_id": "000100014E39E920",
+      "license": null,
+      "icon_url": "https://hbb1.oscwii.org/api/contents/bagel/icon.png",
+      "release_url": null,
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "bagel.zip",
+          "url": "https://hbb1.oscwii.org/api/contents/bagel/bagel.zip",
+          "size": 4184943
+        }
+      ],
+      "source": "Open Shop Channel",
+      "source_url": "https://oscwii.org/",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-18T02:07:58+00:00"
     },
     {
       "id": "open-shop-channel-wii:BBPRO",
@@ -40068,38 +40066,6 @@
       "updated_at": "2025-08-02T04:49:14Z"
     },
     {
-      "id": "open-shop-channel-wii:DS-WiFi-Assistant",
-      "platforms": [
-        "wii"
-      ],
-      "name": "DS-WiFi-Assistant",
-      "summary": "Get your Nintendo DS online through your Wii",
-      "description": "Turns the Wii into a Wi-Fi network your Nintendo DS can join, sharing the Wii's wired Internet connection (Wii LAN Adapter needed) so DS games reach Nintendo WFC replacement servers such as YAWFC. On the DS, set up a connection by hand: SSID DS-Online, no WEP key. Leave the app running while you play; press HOME to turn the network off.",
-      "categories": [
-        "utilities"
-      ],
-      "requirements": "wii · vwii · wii_mini · Wii Remote · Classic Controller · GameCube Controller · SDHC",
-      "author": "quatric",
-      "version": "1.1.1",
-      "title_id": "000100014E95A773",
-      "license": null,
-      "icon_url": "https://hbb1.oscwii.org/api/contents/DS-WiFi-Assistant/icon.png",
-      "release_url": null,
-      "downloads": [
-        {
-          "format": "zip",
-          "filename": "DS-WiFi-Assistant.zip",
-          "url": "https://hbb1.oscwii.org/api/contents/DS-WiFi-Assistant/DS-WiFi-Assistant.zip",
-          "size": 405593
-        }
-      ],
-      "source": "Open Shop Channel",
-      "source_url": "https://oscwii.org/",
-      "license_url": null,
-      "popularity": null,
-      "updated_at": "2026-12-15T00:10:03+00:00"
-    },
-    {
       "id": "vitadbtoo-vita:1407",
       "platforms": [
         "psvita"
@@ -47154,7 +47120,7 @@
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote · Wii Remote · Wii Remote · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · SDHC",
       "author": "Tantric",
-      "version": "4.0.5",
+      "version": "4.0.6",
       "title_id": "000100014E3DC7D1",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/fceugx/icon.png",
@@ -47164,14 +47130,14 @@
           "format": "zip",
           "filename": "fceugx.zip",
           "url": "https://hbb1.oscwii.org/api/contents/fceugx/fceugx.zip",
-          "size": 2889070
+          "size": 2966553
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-18T00:00:00+00:00"
+      "updated_at": "2026-12-18T02:08:44+00:00"
     },
     {
       "id": "open-shop-channel-wii:fceugx-channel-installer",
@@ -57113,38 +57079,6 @@
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
       "updated_at": "2026-10-10T00:36:13Z"
-    },
-    {
-      "id": "open-shop-channel-wii:GodModeWii",
-      "platforms": [
-        "wii"
-      ],
-      "name": "GodModeWii",
-      "summary": "GodMode9-style file manager",
-      "description": "A text-mode, GodMode9-style file manager for the Wii and the Wii U's vWii.\n\nBrowse the SD card, SD Gecko, every USB drive, the NAND, the SEEPROM, the disc drive and your console's keys. Copy, cut, paste and delete between devices, see free space, and edit the NAND only after the Konami code and a brick-risk disclaimer.\n\nWARNING: modifying the NAND can permanently brick your console.",
-      "categories": [
-        "utilities"
-      ],
-      "requirements": "wii · vwii · wii_mini · Wii Remote · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
-      "author": "quatric",
-      "version": "0.23.0",
-      "title_id": "000100014E3174CF",
-      "license": null,
-      "icon_url": "https://hbb1.oscwii.org/api/contents/GodModeWii/icon.png",
-      "release_url": null,
-      "downloads": [
-        {
-          "format": "zip",
-          "filename": "GodModeWii.zip",
-          "url": "https://hbb1.oscwii.org/api/contents/GodModeWii/GodModeWii.zip",
-          "size": 9650249
-        }
-      ],
-      "source": "Open Shop Channel",
-      "source_url": "https://oscwii.org/",
-      "license_url": null,
-      "popularity": null,
-      "updated_at": "2026-12-13T00:00:00+00:00"
     },
     {
       "id": "vitadbtoo-psp:2882",
@@ -72410,38 +72344,6 @@
       "updated_at": "2026-12-11"
     },
     {
-      "id": "open-shop-channel-wii:kidpix",
-      "platforms": [
-        "wii"
-      ],
-      "name": "Kid Pix",
-      "summary": "Kid Pix for Wii",
-      "description": "A C / GRRLIB port of the jskidpix Kid Pix recreation. Wiimote, Nunchuk, Classic Controller, GameCube pad, Wii U Pro / GamePad, DualShock 3, USB mouse and keyboard supported. Drawings are saved as PNG to /apps/kidpix/saves.",
-      "categories": [
-        "games"
-      ],
-      "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
-      "author": "quatric",
-      "version": "0.3.2",
-      "title_id": "000100014E571EAE",
-      "license": null,
-      "icon_url": "https://hbb1.oscwii.org/api/contents/kidpix/icon.png",
-      "release_url": null,
-      "downloads": [
-        {
-          "format": "zip",
-          "filename": "kidpix.zip",
-          "url": "https://hbb1.oscwii.org/api/contents/kidpix/kidpix.zip",
-          "size": 2601245
-        }
-      ],
-      "source": "Open Shop Channel",
-      "source_url": "https://oscwii.org/",
-      "license_url": null,
-      "popularity": null,
-      "updated_at": "2026-10-20T00:00:00+00:00"
-    },
-    {
       "id": "open-shop-channel-wii:kidspaint",
       "platforms": [
         "wii"
@@ -75833,19 +75735,19 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3074844
+          "size": 3076256
         },
         {
           "format": "cia",
           "filename": "isle.cia",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-          "size": 2209216
+          "size": 2210240
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-17T16:48:18Z"
+      "updated_at": "2026-12-17T23:29:31Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -75868,8 +75770,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7211871,
-          "md5": "f1cdac08b0260714ed031e71c7bf5fc9"
+          "size": 7212432,
+          "md5": "49f66fac3c9fe6525fbceb8b8895ff68"
         }
       ],
       "popularity": 0,
@@ -86191,38 +86093,6 @@
       "updated_at": "2026-10-05"
     },
     {
-      "id": "open-shop-channel-wii:mightymike",
-      "platforms": [
-        "wii"
-      ],
-      "name": "Mighty Mike",
-      "summary": "Wii port of Mighty Mike (Pangea Software / jorio)",
-      "description": "\nUnofficial Wii homebrew port of Mighty Mike, Iliyas Jorio's modern\nreimplementation of the 1995 Pangea Software game \"Mutant Mike.\"\nRendering runs through opengx (GX-backed fixed-function OpenGL); no\ngame logic was changed to make this run.\n\nCONTROLS\n\nGameCube controller:\n  Control Stick - Move\n  A - Confirm / pause menu select\n  X - Shoot\n  Y - Radar\n  B - Next weapon / back out of menus\n  L / R - Cycle weapons\n  Start - Pause\n\nWiimote + Nunchuk:\n  Nunchuk stick - Move\n  A - Confirm\n  B - Radar\n  Z - Shoot\n  C - Next weapon\n  Minus - Previous weapon\n  Plus - Pause\n  Home - Exit to the Homebrew Channel\n\nWiimote only (held sideways, d-pad on the left):\n  D-pad - Move\n  A - Confirm\n  B - Radar\n  2 - Shoot\n  1 - Next weapon\n  Minus - Previous weapon\n  Plus - Pause\n  Home - Exit to the Homebrew Channel\n\nUSB keyboard (if plugged in): arrow keys, WASD, and the game's other\ndefault PC keybindings all work as-is.\n\t",
-      "categories": [
-        "games"
-      ],
-      "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · GameCube Controller · USB Keyboard · SDHC",
-      "author": "quatric",
-      "version": "1.1",
-      "title_id": "000100014E496215",
-      "license": null,
-      "icon_url": "https://hbb1.oscwii.org/api/contents/mightymike/icon.png",
-      "release_url": null,
-      "downloads": [
-        {
-          "format": "zip",
-          "filename": "mightymike.zip",
-          "url": "https://hbb1.oscwii.org/api/contents/mightymike/mightymike.zip",
-          "size": 8276289
-        }
-      ],
-      "source": "Open Shop Channel",
-      "source_url": "https://oscwii.org/",
-      "license_url": null,
-      "popularity": null,
-      "updated_at": "2026-08-28T00:00:00+00:00"
-    },
-    {
       "id": "vitadbtoo-vita:1254",
       "platforms": [
         "psvita"
@@ -87261,38 +87131,6 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2006-04-21"
-    },
-    {
-      "id": "open-shop-channel-wii:MinivMacWii",
-      "platforms": [
-        "wii"
-      ],
-      "name": "Mini vMac Wii",
-      "summary": "Classic Macintosh emulator",
-      "description": "Mini vMac emulating a Macintosh 128K, 512Ke, Plus, SE, Classic, II or IIx, filling the whole TV screen. Pick the Mac when the app starts; HOME > Switch Mac model changes it later.\n\nPut the ROMs in sd:/apps/MinivMacWii/ (Mac128K.ROM, vMac.ROM, MacSE.ROM, Classic.ROM, MacII.ROM, MacIIx.ROM) along with your disk images (disk1.dsk, disk2.dsk, ... are inserted at start; a model's own folder, such as II/, is looked in first; HOME opens a menu to insert others).\n\nWii Remote: point and press A or B to use the mouse, D-Pad for arrow keys, 1 = command, 2 = option, + = on-screen keyboard, - = display mode, HOME = menu. Nunchuk, Classic Controller, GameCube pads and USB keyboards and mice work too.",
-      "categories": [
-        "emulators"
-      ],
-      "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
-      "author": "quatric",
-      "version": "1.1.0",
-      "title_id": "000100014E78710A",
-      "license": null,
-      "icon_url": "https://hbb1.oscwii.org/api/contents/MinivMacWii/icon.png",
-      "release_url": null,
-      "downloads": [
-        {
-          "format": "zip",
-          "filename": "MinivMacWii.zip",
-          "url": "https://hbb1.oscwii.org/api/contents/MinivMacWii/MinivMacWii.zip",
-          "size": 1724260
-        }
-      ],
-      "source": "Open Shop Channel",
-      "source_url": "https://oscwii.org/",
-      "license_url": null,
-      "popularity": null,
-      "updated_at": "2026-12-03T23:21:52+00:00"
     },
     {
       "id": "vitadbtoo-psp:1930",
@@ -94162,38 +94000,6 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-24"
-    },
-    {
-      "id": "open-shop-channel-wii:netsurf",
-      "platforms": [
-        "wii"
-      ],
-      "name": "NetSurf Wii",
-      "summary": "NetSurf 3.12 Dev — Experimental",
-      "description": "Experimental Wii port of the NetSurf web browser using libnsfb, SDL, curl, mbedTLS, and libwupc.",
-      "categories": [
-        "utilities"
-      ],
-      "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
-      "author": "quatric",
-      "version": "1.2.0",
-      "title_id": "000100014ED5D2A6",
-      "license": null,
-      "icon_url": "https://hbb1.oscwii.org/api/contents/netsurf/icon.png",
-      "release_url": null,
-      "downloads": [
-        {
-          "format": "zip",
-          "filename": "netsurf.zip",
-          "url": "https://hbb1.oscwii.org/api/contents/netsurf/netsurf.zip",
-          "size": 7621511
-        }
-      ],
-      "source": "Open Shop Channel",
-      "source_url": "https://oscwii.org/",
-      "license_url": null,
-      "popularity": null,
-      "updated_at": "2026-10-08T00:00:00+00:00"
     },
     {
       "id": "hbas-switch:Neumann",
@@ -103864,38 +103670,6 @@
       "updated_at": ""
     },
     {
-      "id": "open-shop-channel-wii:pacx",
-      "platforms": [
-        "wii"
-      ],
-      "name": "Pac the Man X",
-      "summary": "Maze game with a level editor",
-      "description": "A port of the freeware Mac game Pac the Man X 1.5.1a by McSebi Software, with its level editor.\n\nClear each maze of dots while the ghosts hunt you. Play alone or with a friend, on four difficulty levels, on the 25 standard levels or your own.\n\nControls: Wii Remote held sideways, Nunchuk, Classic Controller, GameCube controller or USB keyboard. Player 1 uses port 1 and the arrow keys, player 2 port 2 and W A S D. + pauses, HOME on the title opens the preferences and the level editor.",
-      "categories": [
-        "games"
-      ],
-      "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
-      "author": "quatric",
-      "version": "1.5.1a-wii1",
-      "title_id": "000100014EA3CE96",
-      "license": null,
-      "icon_url": "https://hbb1.oscwii.org/api/contents/pacx/icon.png",
-      "release_url": null,
-      "downloads": [
-        {
-          "format": "zip",
-          "filename": "pacx.zip",
-          "url": "https://hbb1.oscwii.org/api/contents/pacx/pacx.zip",
-          "size": 20204736
-        }
-      ],
-      "source": "Open Shop Channel",
-      "source_url": "https://oscwii.org/",
-      "license_url": null,
-      "popularity": null,
-      "updated_at": "2026-10-20T00:00:00+00:00"
-    },
-    {
       "id": "vitadbtoo-vita:4848",
       "platforms": [
         "psvita"
@@ -107791,70 +107565,6 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2022-03-08"
-    },
-    {
-      "id": "open-shop-channel-wii:PictoCard",
-      "platforms": [
-        "wii"
-      ],
-      "name": "PictoCard",
-      "summary": "Send PictoCards by email or to a Wii.",
-      "description": "Create a picture greeting card on your Wii and send it by email, or send a letter to a Wii Message Board with WiiLink - just like on pictocard.net.\n\nPick any photo from your SD card or USB drive, add a Mii from your Wii, choose a font and color, and preview the card before it's sent.\n\nWorks with the Wii Remote (pointer and buttons), Nunchuk, Classic Controller, GameCube controller, Wii U GamePad and Pro Controller, DualShock 3, and a USB keyboard.\n\nNeeds an Internet connection. https://pictocard.net",
-      "categories": [
-        "utilities"
-      ],
-      "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
-      "author": "Larsenv",
-      "version": "1.3.9",
-      "title_id": "000100014EB48850",
-      "license": null,
-      "icon_url": "https://hbb1.oscwii.org/api/contents/PictoCard/icon.png",
-      "release_url": null,
-      "downloads": [
-        {
-          "format": "zip",
-          "filename": "PictoCard.zip",
-          "url": "https://hbb1.oscwii.org/api/contents/PictoCard/PictoCard.zip",
-          "size": 1594602
-        }
-      ],
-      "source": "Open Shop Channel",
-      "source_url": "https://oscwii.org/",
-      "license_url": null,
-      "popularity": null,
-      "updated_at": "2026-11-15T17:38:48+00:00"
-    },
-    {
-      "id": "open-shop-channel-wii:PictoChat",
-      "platforms": [
-        "wii"
-      ],
-      "name": "PictoChat",
-      "summary": "Chat on PictoChat Online from your Wii.",
-      "description": "A Wii client for PictoChat Online (https://pict.chat) by ayunami2000: join the chat rooms, write with the DS keyboards and draw with the Wii Remote pointer, just like PictoChat on the Nintendo DS.\n\nPictoChat Online asks for a captcha before you join. The app shows a code: solve the captcha on your phone or computer at pictocard.net/pictochat and your Wii joins the chat.\n\nWorks with the Wii Remote (pointer and buttons), Classic Controller, GameCube controller, Wii U GamePad and Pro Controller, DualShock 3, a USB mouse and a USB keyboard.\n\nPublic rooms are public and logged. Needs an Internet connection.",
-      "categories": [
-        "utilities"
-      ],
-      "requirements": "wii · vwii · wii_mini · Wii Remote · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
-      "author": "quatric",
-      "version": "1.4.5",
-      "title_id": "000100014EA34142",
-      "license": null,
-      "icon_url": "https://hbb1.oscwii.org/api/contents/PictoChat/icon.png",
-      "release_url": null,
-      "downloads": [
-        {
-          "format": "zip",
-          "filename": "PictoChat.zip",
-          "url": "https://hbb1.oscwii.org/api/contents/PictoChat/PictoChat.zip",
-          "size": 1777100
-        }
-      ],
-      "source": "Open Shop Channel",
-      "source_url": "https://oscwii.org/",
-      "license_url": null,
-      "popularity": null,
-      "updated_at": "2026-11-17T01:09:20+00:00"
     },
     {
       "id": "vitadbtoo-psp:4039",
@@ -115138,7 +114848,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 4993,
+      "popularity": 5020,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -115165,7 +114875,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 85,
+      "popularity": 105,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -149420,7 +149130,7 @@
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote · Wii Remote · Wii Remote · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · SDHC",
       "author": "Tantric",
-      "version": "5.0.6",
+      "version": "5.0.7",
       "title_id": "000100014E18E199",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/snes9xgx/icon.png",
@@ -149430,14 +149140,14 @@
           "format": "zip",
           "filename": "snes9xgx.zip",
           "url": "https://hbb1.oscwii.org/api/contents/snes9xgx/snes9xgx.zip",
-          "size": 3082260
+          "size": 3167511
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-18T00:00:00+00:00"
+      "updated_at": "2026-12-18T02:04:45+00:00"
     },
     {
       "id": "open-shop-channel-wii:snes9xgx-channel-installer",
@@ -177964,7 +177674,7 @@
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote · Wii Remote · Wii Remote · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · SDHC",
       "author": "Tantric",
-      "version": "3.0.6",
+      "version": "3.0.7",
       "title_id": "000100014E113DA1",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/vbagx/icon.png",
@@ -177974,14 +177684,14 @@
           "format": "zip",
           "filename": "vbagx.zip",
           "url": "https://hbb1.oscwii.org/api/contents/vbagx/vbagx.zip",
-          "size": 3730453
+          "size": 3802751
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-18T00:00:00+00:00"
+      "updated_at": "2026-12-18T02:05:47+00:00"
     },
     {
       "id": "open-shop-channel-wii:VC_Test",
@@ -186615,38 +186325,6 @@
       "updated_at": "2019-09-28T00:00:00+00:00"
     },
     {
-      "id": "open-shop-channel-wii:wii-mobiclip-player",
-      "platforms": [
-        "wii"
-      ],
-      "name": "Wii Mobiclip Player",
-      "summary": "Play Mobiclip, THP, and Flipnote videos",
-      "description": "A Wii homebrew app that\nplays Wii Mobiclip files directly on hardware. No transcoding is used, every video is\ndecoded on the Wii. It supports ADPCM, FastAudio, PCM, and Vorbis audio, plus\nTHP video and PPM/KWZ Flipnote animations.\n\nSupported controllers include Wii Remote, Classic Controller, GameCube\nController, Wii U GamePad, Wii U Pro Controller, and wired DualShock 3.\n\nControls:\n\nBrowser:\n- +Control Pad Up/Down - move selection\n- A - open folder / play file\n- B - parent folder\n- HOME - exit\n\nDuring playback:\n- A / + - pause / resume\n- B / HOME - stop, back to browser",
-      "categories": [
-        "multimedia"
-      ],
-      "requirements": "wii · vwii · wii_mini · Wii Remote · Classic Controller · GameCube Controller · SDHC",
-      "author": "quatric",
-      "version": "1.3",
-      "title_id": "000100014EAC41B3",
-      "license": null,
-      "icon_url": "https://hbb1.oscwii.org/api/contents/wii-mobiclip-player/icon.png",
-      "release_url": null,
-      "downloads": [
-        {
-          "format": "zip",
-          "filename": "wii-mobiclip-player.zip",
-          "url": "https://hbb1.oscwii.org/api/contents/wii-mobiclip-player/wii-mobiclip-player.zip",
-          "size": 426533
-        }
-      ],
-      "source": "Open Shop Channel",
-      "source_url": "https://oscwii.org/",
-      "license_url": null,
-      "popularity": null,
-      "updated_at": "2026-11-19T00:00:00+00:00"
-    },
-    {
       "id": "open-shop-channel-wii:WiiModLite",
       "platforms": [
         "wii"
@@ -187867,14 +187545,14 @@
         "wii"
       ],
       "name": "WiiLink WFC Patcher",
-      "summary": "Patches games to work with WiiLink WFC.",
-      "description": "This small home-brew application is designed to patch Disc games to work with WiiLink WFC.\n\nSimply insert the game you want to patch into the drive and you're good to go!\n",
+      "summary": "Revive WFC for disc-based games",
+      "description": "WiiLink Wi-Fi Connection (WWFC) revives online services for Nintendo DS and Wii games, allowing you to compete in online leaderboards and play multiplayer with people around the world!\n\n© 2024 WiiLink - wfc.wiilink24.com",
       "categories": [
         "utilities"
       ],
       "requirements": "wii · Wii Remote · Wii Remote · Wii Remote · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · SDHC",
       "author": "Palapeli",
-      "version": "0.7",
+      "version": "1.0",
       "title_id": "000100014EDA5358",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/WiiLink-WFC-Patcher/icon.png",
@@ -187884,14 +187562,14 @@
           "format": "zip",
           "filename": "WiiLink-WFC-Patcher.zip",
           "url": "https://hbb1.oscwii.org/api/contents/WiiLink-WFC-Patcher/WiiLink-WFC-Patcher.zip",
-          "size": 226239
+          "size": 219317
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2024-02-17T00:00:00+00:00"
+      "updated_at": "2026-12-18T02:08:29+00:00"
     },
     {
       "id": "open-shop-channel-wii:wiimc",
@@ -191114,8 +190792,8 @@
           "format": "zip",
           "filename": "xash3d-fwgs-psvita.7z",
           "url": "https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-psvita.7z",
-          "size": 27970715,
-          "md5": "ec2c49defd447029217c6dc670a95934"
+          "size": 27979710,
+          "md5": "2abe1aeca0a05a9113df6eb79bc9f21d"
         },
         {
           "format": "data",
@@ -195529,38 +195207,6 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2026-11-07T12:01:00+08:00"
-    },
-    {
-      "id": "open-shop-channel-wii:typeshot",
-      "platforms": [
-        "wii"
-      ],
-      "name": "ZType",
-      "summary": "ZType typing shooter for Wii",
-      "description": "A Wii port of ZType with USB keyboard support. Type falling words to shoot them down with plasma cannons and EMP shockwaves.",
-      "categories": [
-        "games"
-      ],
-      "requirements": "wii · vwii · wii_mini · Wii Remote · USB Keyboard · SDHC",
-      "author": "quatric",
-      "version": "1.3.0",
-      "title_id": "000100014E561413",
-      "license": null,
-      "icon_url": "https://hbb1.oscwii.org/api/contents/typeshot/icon.png",
-      "release_url": null,
-      "downloads": [
-        {
-          "format": "zip",
-          "filename": "typeshot.zip",
-          "url": "https://hbb1.oscwii.org/api/contents/typeshot/typeshot.zip",
-          "size": 6527587
-        }
-      ],
-      "source": "Open Shop Channel",
-      "source_url": "https://oscwii.org/",
-      "license_url": null,
-      "popularity": null,
-      "updated_at": "2026-10-13T00:00:00+00:00"
     },
     {
       "id": "vitadbtoo-vita:478",
