@@ -2914,7 +2914,7 @@
       "name": "3DSpotify",
       "summary": "Native Spotify client for Nintendo 3DS",
       "author": "David Abejón",
-      "version": "v1.3",
+      "version": "v1.3.1",
       "license": "Apache License 2.0",
       "icon_url": "https://raw.githubusercontent.com/davidabejon/3DSpotify/refs/heads/main/assets/icon.png",
       "release_url": "https://github.com/davidabejon/3DSpotify/releases",
@@ -2922,20 +2922,20 @@
         {
           "format": "3dsx",
           "filename": "3DSpotify.3dsx",
-          "url": "https://github.com/davidabejon/3DSpotify/releases/download/v1.3/3DSpotify.3dsx",
-          "size": 941972
+          "url": "https://github.com/davidabejon/3DSpotify/releases/download/v1.3.1/3DSpotify.3dsx",
+          "size": 943244
         },
         {
           "format": "cia",
           "filename": "3DSpotify.cia",
-          "url": "https://github.com/davidabejon/3DSpotify/releases/download/v1.3/3DSpotify.cia",
+          "url": "https://github.com/davidabejon/3DSpotify/releases/download/v1.3.1/3DSpotify.cia",
           "size": 984000
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-05T16:16:05Z"
+      "updated_at": "2026-12-18T10:59:26Z"
     },
     {
       "id": "universal-db:fthomys/3ds-playcoin-tool",
@@ -4824,11 +4824,11 @@
       "categories": [
         "utilities"
       ],
-      "description": "Edits the pocket slots (20, 30 or 40, as many as you have unlocked), Bells, Nook Miles and the house loan of the primary resident, directly on the console. Fork of ACNH Save Editor by cbreezy210: the save engine is his, the interface is new.\n\n- Pick an item once, then each press of Y drops it in the next empty slot. Occupied slots are never overwritten.\n- Every change is staged and shown in a Review screen (before > after); nothing is written until you press Apply.\n- Quantities stop at each item's real stack limit; about 10,500 items that never stack are marked 1/slot.\n- 69 built-in favorites, plus your own, managed in the app.\n- Turnips panel: this week's Stalk Market prices, read from the save (read-only).\n- Integrity hashes recomputed and checked before every write; SD backups before every write and a pre-edit backup.\n\nWARNING: this app writes to your save. Back up your save with JKSV or Checkpoint first, and use it offline. Launch it by holding R while starting Animal Crossing (title override), not from the Album.\n\nItem data from NHSE (GPL-3.0), font Varela Round (OFL 1.1).",
-      "added_at": "2026-11-27",
+      "description": "Edits the pocket slots (20, 30 or 40, as many as you have unlocked), Bells, Nook Miles and the house loan of the primary resident, directly on the console. Fork of ACNH Save Editor by cbreezy210: the save engine is his, the interface is new.\n\n- New in 1.4.0, lists from catalogue.ac: send your lists from your phone over your own Wi-Fi (the console serves a small page and shows a 4-digit code), then fill your pockets with what a list still needs.\n- Pick an item once, then each press of Y drops it in the next empty slot. Occupied slots are never overwritten.\n- Every change is staged and shown in a Review screen (before > after); nothing is written until you press Apply.\n- Quantities stop at each item's real stack limit; about 10,500 items that never stack are marked 1/slot.\n- 69 built-in favorites, plus your own, managed in the app.\n- Catalog: search by name or hex ID, browse 113 collections (styles such as Japanese, furniture series, HHA themes, clothing styles and themes) and filter by type with ZL / ZR.\n- Turnips panel: this week's Stalk Market prices, read from the save (read-only).\n- Integrity hashes recomputed and checked before every write; SD backups before every write and a pre-edit backup.\n- About screen. Installed from this store, the app leaves updates to the store.\n\nWARNING: this app writes to your save. Back up your save with JKSV or Checkpoint first, and use it offline. Launch it by holding R while starting Animal Crossing (title override), not from the Album.\n\nItem data from NHSE (GPL-3.0). Collections from the community ACNH data spreadsheet, via Norviah/animal-crossing (MIT). Clothing colors of catalogue.ac lists from catalogue.ac's data (not affiliated). libcurl (curl license). Font Varela Round (OFL 1.1).",
+      "added_at": "2026-12-17",
       "summary": "On-console pocket and Bells editor for Animal Crossing: New Horizons 3.0.x",
       "author": "chatelp",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "license": "MIT",
       "icon_url": null,
       "release_url": "https://github.com/chatelp/ACNH-Power-Pockets",
@@ -4838,7 +4838,7 @@
           "filename": "ACNH-Power-Pockets.hbas",
           "url": "https://switch.cdn.fortheusers.org/packages/ACNH-Power-Pockets/manifest.install",
           "size": 9772,
-          "sha256": "c11b68722174108be04bd3f1a69724f595dc580946feceae7d56e60bfece2d6e"
+          "sha256": "d7e65b536c825a4d3840a56c67105a2795884c39a3006e8c2d33fe1f6db9b2ba"
         }
       ],
       "popularity": 79,
@@ -4846,7 +4846,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-18"
     },
     {
       "id": "hbas-switch:acnh-manager",
@@ -7324,7 +7324,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-18T02:01:35+00:00"
+      "updated_at": "2026-12-17T00:00:00+00:00"
     },
     {
       "id": "hbas-wiiu:AM64DSPatcher",
@@ -47137,7 +47137,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-18T02:08:44+00:00"
+      "updated_at": "2026-12-15T00:00:00+00:00"
     },
     {
       "id": "open-shop-channel-wii:fceugx-channel-installer",
@@ -61016,7 +61016,7 @@
       "name": "Haul",
       "summary": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
       "author": "",
-      "version": "v2.1.0",
+      "version": "v2.2.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/dang3rzone/haul",
@@ -61024,15 +61024,15 @@
         {
           "format": "elf",
           "filename": "haul.elf",
-          "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.1.0/haul.elf",
-          "sha256": "ff4b93f62d4c9110a1ee638eae973f05a7ecf6cdc3a97a78809573577c815ad1"
+          "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.2.0/haul.elf",
+          "sha256": "aa837ed8d858195e9b332586112d519e167bea6f9d93d467ab6f9e96556dfe09"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-17T16:40:24+08:00"
+      "updated_at": "2026-12-18T18:33:12+08:00"
     },
     {
       "id": "vitadbtoo-vita:682",
@@ -75770,8 +75770,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7212432,
-          "md5": "49f66fac3c9fe6525fbceb8b8895ff68"
+          "size": 7212712,
+          "md5": "4a040eed3c3c7534b59041213e2ef922"
         }
       ],
       "popularity": 0,
@@ -114848,7 +114848,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 5020,
+      "popularity": 5071,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -114875,7 +114875,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 105,
+      "popularity": 115,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -115932,30 +115932,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.40.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.41.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.40",
+      "version": "v13.1.41",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.40.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.40/ps5upload-13.1.40.elf",
-          "sha256": "58f0f9e0da149c8b5da06101ad02e4eb885811a1ce27f6f5d87b85bd303118a6"
+          "filename": "ps5upload-13.1.41.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.41/ps5upload-13.1.41.elf",
+          "sha256": "e668e3c27509ed3d42d0434c9d88089ece54c20a22ebc6e70079f79ae0d68c4c"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-18T04:17:45+08:00"
+      "updated_at": "2026-12-18T17:29:01+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -149147,7 +149147,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-18T02:04:45+00:00"
+      "updated_at": "2026-12-15T00:00:00+00:00"
     },
     {
       "id": "open-shop-channel-wii:snes9xgx-channel-installer",
@@ -177691,7 +177691,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-18T02:05:47+00:00"
+      "updated_at": "2026-12-15T00:00:00+00:00"
     },
     {
       "id": "open-shop-channel-wii:VC_Test",
@@ -187569,7 +187569,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-18T02:08:29+00:00"
+      "updated_at": "2024-04-25T06:11:26+00:00"
     },
     {
       "id": "open-shop-channel-wii:wiimc",
@@ -190779,7 +190779,7 @@
       "name": "Xash3D-FWGS",
       "summary": "Port of Xash3D-FWGS for PSVITA.",
       "author": "Xash3D-FWGS Team & fgsfdsfgs",
-      "version": "Nightly 2026-12-17",
+      "version": "Nightly 2026-12-18",
       "title_id": "XASH10000",
       "description": "Port of Xash3D-FWGS for PSVITA.\nXash3D-FWGS is an open source re-creation of the GoldSrc engine, a modified Quake Engine running Half-Life, Counter Strike and Team Fortress.\n\nNOTE: Data files are slightly different from vitaXash3D. This means both versions can't be installed at the same time.",
       "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -190792,8 +190792,8 @@
           "format": "zip",
           "filename": "xash3d-fwgs-psvita.7z",
           "url": "https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-psvita.7z",
-          "size": 27979710,
-          "md5": "2abe1aeca0a05a9113df6eb79bc9f21d"
+          "size": 27980991,
+          "md5": "24585bcc42ab90e2190e6348c6feed55"
         },
         {
           "format": "data",
