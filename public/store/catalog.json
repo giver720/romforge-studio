@@ -10028,7 +10028,7 @@
       "name": "ARK-5",
       "summary": "Custom firmware for PSP and the PSVita ePSP.",
       "author": "PSP-Arkfive",
-      "version": "Nightly 2026-12-17",
+      "version": "Nightly 2026-12-19",
       "title_id": null,
       "description": "Custom firmware for PSP and the PSVita ePSP.",
       "requirements": "",
@@ -10041,8 +10041,8 @@
           "format": "zip",
           "filename": "ARK-5.zip",
           "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
-          "size": 355223,
-          "md5": "029b2cd55195b4d973f6891b918911e6"
+          "size": 355078,
+          "md5": "6ff9b4546481889a457191a07259ea2c"
         }
       ],
       "popularity": 0,
@@ -54339,7 +54339,7 @@
       "name": "garlic-worker",
       "summary": "Help decrypt, encrypt, and resign PS4/PS5 saves",
       "author": "",
-      "version": "v1.7.9",
+      "version": "v1.7.10",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/earthonion/garlic-worker",
@@ -54347,15 +54347,15 @@
         {
           "format": "elf",
           "filename": "garlic-worker-ps5.elf",
-          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.9/garlic-worker-ps5.elf",
-          "sha256": "d538deae83e8c56e388446a90273e460b0125042cdab46d2e778a97ffae9ed83"
+          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.10/garlic-worker-ps5.elf",
+          "sha256": "53fcd1aa5ae7bb259ef6966fed5a33a9ededed0545471451c772d61ecb387b19"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-09T13:04:41+08:00"
+      "updated_at": "2026-12-19T06:51:38+08:00"
     },
     {
       "id": "vitadbtoo-psp:2741",
@@ -69293,7 +69293,7 @@
       "name": "Jazz² Resurrection",
       "summary": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "author": "deathkiller",
-      "version": "Nightly 2026-12-18 (a5d3633)",
+      "version": "Nightly 2026-12-19 (bc78274)",
       "title_id": "JAZZ20000",
       "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -69306,8 +69306,8 @@
           "format": "vpk",
           "filename": "jazz2-resurrection.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
-          "size": 9774077,
-          "md5": "61bda038f54482aa0e3f2ca6a63beb5c"
+          "size": 9866926,
+          "md5": "3211d809f343e2327e813e0fb931eb87"
         }
       ],
       "popularity": 0,
@@ -75797,19 +75797,19 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3076256
+          "size": 3075852
         },
         {
           "format": "cia",
           "filename": "isle.cia",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-          "size": 2210240
+          "size": 2209728
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-17T23:29:31Z"
+      "updated_at": "2026-12-19T07:13:21Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -75832,8 +75832,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7212712,
-          "md5": "4a040eed3c3c7534b59041213e2ef922"
+          "size": 7212938,
+          "md5": "55d1ab8608e99e4b0b682252c72b2ab2"
         }
       ],
       "popularity": 0,
@@ -107698,7 +107698,7 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.7.1",
+      "version": "v1.7.4",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
@@ -107706,14 +107706,14 @@
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.1/PictoRelay.cia",
-          "size": 7510976
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.4/PictoRelay.cia",
+          "size": 7608256
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-14T03:13:18Z"
+      "updated_at": "2026-12-19T07:53:52Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -115186,30 +115186,30 @@
       "updated_at": "2026-12-04T09:44:33+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5-dump-forge-0.6.4-ps5.elf",
+      "id": "ps5-payloads-atlas:ps5-dump-forge-0.7.0-ps5.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-dump-forge",
-      "summary": "A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.",
+      "summary": "A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself.",
       "author": "",
-      "version": "v0.6.4",
+      "version": "v0.7.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/quer3q/ps5-dump-forge",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5-dump-forge-0.6.4-ps5.elf",
-          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.4/ps5-dump-forge-0.6.4-ps5.elf",
-          "sha256": "033ae5e174f536ca416ab74c3bd0142d80bcc275fe9f128eaaf5c0a166795883"
+          "filename": "ps5-dump-forge-0.7.0-ps5.elf",
+          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
+          "sha256": "f7d33b34ae368b5b9b5d4ab778d300d9230d6e62fcf9ae53e2c76bac6f547824"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-12T20:48:06+08:00"
+      "updated_at": "2026-12-19T16:14:02+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-exporter.elf",
@@ -115971,30 +115971,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.43.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.45.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.43",
+      "version": "v13.1.45",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.43.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/ps5upload-13.1.43.elf",
-          "sha256": "dfd8ddbdd8424e48acbf47c9f0463bdd09f8b8a050ab2c3622b2de72813e0251"
+          "filename": "ps5upload-13.1.45.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/ps5upload-13.1.45.elf",
+          "sha256": "4d97df6fd17574ffb8fc233d68a2e8d05b510b2cf4a2664be535dba6b6c80a0d"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-19T05:40:02+08:00"
+      "updated_at": "2026-12-19T16:23:50+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
