@@ -61202,7 +61202,7 @@
       "name": "Haul",
       "summary": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
       "author": "",
-      "version": "v2.2.0",
+      "version": "v2.3.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/dang3rzone/haul",
@@ -61210,15 +61210,15 @@
         {
           "format": "elf",
           "filename": "haul.elf",
-          "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.2.0/haul.elf",
-          "sha256": "aa837ed8d858195e9b332586112d519e167bea6f9d93d467ab6f9e96556dfe09"
+          "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.3.0/haul.elf",
+          "sha256": "d674a0ce6b1eb0694447a8f089398c598e0f0c7a28c7e862d4c41cc70528a612"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-18T18:33:12+08:00"
+      "updated_at": "2026-12-20T18:11:55+08:00"
     },
     {
       "id": "vitadbtoo-vita:682",
@@ -69417,7 +69417,7 @@
       "name": "Jazz² Resurrection",
       "summary": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "author": "deathkiller",
-      "version": "Nightly 2026-12-19 (5077eea)",
+      "version": "Nightly 2026-12-20 (fe5dc4e)",
       "title_id": "JAZZ20000",
       "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -69430,8 +69430,8 @@
           "format": "vpk",
           "filename": "jazz2-resurrection.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
-          "size": 9780971,
-          "md5": "b36b0f823193c319cb75235b1ae914ac"
+          "size": 9781006,
+          "md5": "9817190cf162f51fe7d38a5eadd00991"
         }
       ],
       "popularity": 0,
@@ -75921,7 +75921,7 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3075988
+          "size": 3075996
         },
         {
           "format": "cia",
@@ -75933,7 +75933,7 @@
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-19T17:22:25Z"
+      "updated_at": "2026-12-20T05:10:49Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -75956,8 +75956,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7213218,
-          "md5": "aa68a39dd7e8216b5fe27f55215835d1"
+          "size": 7213196,
+          "md5": "f5dc0c09670ccd7f646052d691cc5e18"
         }
       ],
       "popularity": 0,
@@ -96423,7 +96423,7 @@
           "format": "zip",
           "filename": "NitroHax.zip",
           "url": "https://www.chishm.com/NitroHax/NitroHax.zip",
-          "size": 188591
+          "size": null
         }
       ],
       "source": "Universal-DB",
@@ -107853,7 +107853,7 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.7.5",
+      "version": "v1.7.6",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
@@ -107861,14 +107861,14 @@
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.5/PictoRelay.cia",
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.6/PictoRelay.cia",
           "size": 7617984
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-20T02:37:52Z"
+      "updated_at": "2026-12-20T06:00:22Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -115127,7 +115127,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 5413,
+      "popularity": 5465,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -115154,7 +115154,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 186,
+      "popularity": 215,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -116237,30 +116237,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.47.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.49.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.47",
+      "version": "v13.1.49",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.47.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.47/ps5upload-13.1.47.elf",
-          "sha256": "4fbe7a1003aa3ab14192e77e98a607c8eb273365be7b12283be9dc4d59c85b31"
+          "filename": "ps5upload-13.1.49.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.49/ps5upload-13.1.49.elf",
+          "sha256": "5fc9427d114fa318340ea83312eb869b2c0f0e332d5234cc40afde9e62526c5f"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-20T11:18:26+08:00"
+      "updated_at": "2026-12-20T18:21:30+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -133774,6 +133774,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2006-09-21"
+    },
+    {
+      "id": "universal-db:RetroGamer02/raptor-consoles",
+      "platforms": [
+        "3ds"
+      ],
+      "name": "Raptor DS/3DS",
+      "summary": "Raptor Call Of The Shadows Console Ports from Reversed-engineered source code",
+      "author": "RetroGamer02/Ryan",
+      "version": "MultiSys-V1.0.4",
+      "license": "GNU General Public License v2.0",
+      "icon_url": "https://raw.githubusercontent.com/RetroGamer02/raptor-consoles/multi-sys/rsrc/raptor3ds.png",
+      "release_url": "https://github.com/RetroGamer02/raptor-consoles/releases",
+      "downloads": [
+        {
+          "format": "zip",
+          "filename": "RAPTOR-3DS-SDL2-V0.9.2.zip",
+          "url": "https://github.com/RetroGamer02/raptor-consoles/releases/download/MultiSys-V1.0.4/RAPTOR-3DS-SDL2-V0.9.2.zip",
+          "size": 4559819
+        },
+        {
+          "format": "zip",
+          "filename": "RAPTOR-NDS-V1.1.0.zip",
+          "url": "https://github.com/RetroGamer02/raptor-consoles/releases/download/MultiSys-V1.0.4/RAPTOR-NDS-V1.1.0.zip",
+          "size": 1866951
+        }
+      ],
+      "source": "Universal-DB",
+      "source_url": "https://db.universal-team.net/",
+      "license_url": null,
+      "updated_at": "2025-09-16T22:51:25Z"
     },
     {
       "id": "vitadbtoo-vita:5121",
@@ -191146,7 +191177,7 @@
       "name": "Xash3D-FWGS",
       "summary": "Port of Xash3D-FWGS for PSVITA.",
       "author": "Xash3D-FWGS Team & fgsfdsfgs",
-      "version": "Nightly 2026-12-19",
+      "version": "Nightly 2026-12-20",
       "title_id": "XASH10000",
       "description": "Port of Xash3D-FWGS for PSVITA.\nXash3D-FWGS is an open source re-creation of the GoldSrc engine, a modified Quake Engine running Half-Life, Counter Strike and Team Fortress.\n\nNOTE: Data files are slightly different from vitaXash3D. This means both versions can't be installed at the same time.",
       "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -191159,8 +191190,8 @@
           "format": "zip",
           "filename": "xash3d-fwgs-psvita.7z",
           "url": "https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-psvita.7z",
-          "size": 27974750,
-          "md5": "e8ecfcc256d5fb58133949d6f5a438b3"
+          "size": 27988144,
+          "md5": "15ec1b385dbf2570c43460030acb6af1"
         },
         {
           "format": "data",
