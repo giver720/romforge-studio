@@ -3211,6 +3211,37 @@
       "updated_at": "2006-10-30"
     },
     {
+      "id": "vitadbtoo-vita:5323",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "4chan",
+      "summary": "4chan read-only client for PSVita.",
+      "author": "LuckyI13I",
+      "version": "v.1.00_b4",
+      "title_id": "CHAN00004",
+      "description": "Read-only 4chan client for PlayStation Vita (vita2d, VitaSDK, C++17)",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/3530b066efd03b3f9efde067a191443420a2407f981771c312c4b0837a6c7cf2.png",
+      "screenshots": [],
+      "release_url": "https://github.com/LuckyI13I/4chan-psvita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "chan4vita_v1.00_b4.vpk",
+          "url": "https://github.com/LuckyI13I/4chan-psvita/releases/download/v1.00_b4/chan4vita_v1.00_b4.vpk",
+          "size": 3095413,
+          "md5": "2e5a78f449e958bf100f6866b93c7555"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-20"
+    },
+    {
       "id": "vitadbtoo-psp:2519",
       "platforms": [
         "psp"
@@ -5727,6 +5758,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2007-09-24"
+    },
+    {
+      "id": "vitadbtoo-vita:5327",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Age of Empires - Gold Edition",
+      "summary": "Port of Age of Empires for PSVita.",
+      "author": "RasterKid",
+      "version": "v.1.0.0",
+      "title_id": "RISE00001",
+      "description": "Age of Empires - Gold Edition (Rise of Rome) ported to the PlayStation Vita. The port runs the original EMPIRESX.EXE executable through a Win32/x86 compatibility runtime built for the console: a PE32 loader, an import bridge and an x86 to ARMv7 dynamic recompiler derived from Box86. Only the OS layer is shimmed (kernel, GDI fonts, audio, input, filesystem), so the game itself runs unmodified. The port is built on D2Vita, a runtime first written for Diablo II: Lord of Destruction.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/f3ba8b2f1a6c81f05f54d358e6f71c69744df070742b48e4e109908c94367c6d.png",
+      "screenshots": [],
+      "release_url": "https://github.com/RasterKid/aoe-gold-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "aoe.ror.vpk",
+          "url": "https://github.com/RasterKid/aoe-gold-vita/releases/download/v1.0.0/aoe.ror.vpk",
+          "size": 8722569,
+          "md5": "e38bd087008368e5cb978819c287e849"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-20"
     },
     {
       "id": "vitadbtoo-psp:4731",
@@ -23876,6 +23938,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2008-01-01"
+    },
+    {
+      "id": "vitadbtoo-vita:5322",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Castlevania 64",
+      "summary": "Port of Castlevania 64 for PSVita.",
+      "author": "DankZoneStudios",
+      "version": "v.0.1.0",
+      "title_id": "C64VT0001",
+      "description": "A native PS Vita port of Castlevania 64: Recompiled with widescreen output, selectable 30 or 60 FPS, and optional Faithful HD textures.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: N64",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/93261179dff7eb4400995e7a70c67012f63572f542e7e01bfe19706580ae5cd9.png",
+      "screenshots": [],
+      "release_url": "https://github.com/DankZoneStudios/CV64Recomp-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Castlevania64-Recompiled-Vita-v0.1.0.vpk",
+          "url": "https://github.com/DankZoneStudios/CV64Recomp-Vita/releases/download/v0.1.0/Castlevania64-Recompiled-Vita-v0.1.0.vpk",
+          "size": 32032753,
+          "md5": "fb9baaf6d8273acb7b6df6c73efd8086"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-20"
     },
     {
       "id": "vitadbtoo-vita:1528",
@@ -44372,6 +44465,37 @@
       "updated_at": "2023-07-08"
     },
     {
+      "id": "vitadbtoo-vita:5324",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Environmental Station Alpha",
+      "summary": "Port of Environmental Station Alpha for PSVita.",
+      "author": "Botarguirix",
+      "version": "v.0.1.0",
+      "title_id": "ESAV00001",
+      "description": "Port of Environmental Station Alpha for PSVita.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/d21f9995a651e60a94323a2a72c003d52fc86cd556da6a9ab5160001f289e034.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Botarguirix/EnviromentalStationAlphaVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "ESA_v0.1.vpk",
+          "url": "https://github.com/Botarguirix/EnviromentalStationAlphaVita/releases/download/v0.1.0/ESA_v0.1.vpk",
+          "size": 6707388,
+          "md5": "0cded5b04f55e1ad0bc890e85dddab9d"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-20"
+    },
+    {
       "id": "hbas-wiiu:EnvSwap",
       "platforms": [
         "wiiu"
@@ -44873,30 +44997,30 @@
       "updated_at": "2005-12-22"
     },
     {
-      "id": "ps5-payloads-atlas:etahen-11.00-13.60.elf",
+      "id": "ps5-payloads-atlas:etahen-14.00-14.10-experimental.elf",
       "platforms": [
         "ps5"
       ],
       "name": "etahen-11.00-13.60",
       "summary": "Unofficial etaHEN 2.5B unified PS5 11.00-13.60 port: Toolbox, plugins and PS4/PS5 FPS. Original etaHEN by LightningMods and contributors.",
       "author": "",
-      "version": "v2.5B-unified.1",
+      "version": "v2.5B-14x-experimental.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/gronedwaffel/etahen-11.00-13.60",
       "downloads": [
         {
           "format": "elf",
-          "filename": "etahen-11.00-13.60.elf",
-          "url": "https://github.com/GronedWaffel/etahen-11.00-13.60/releases/download/v2.5B-unified.1/etaHEN-11.00-13.60.elf",
-          "sha256": "46c161473b27d12f1fa5e2d1d10466ce587db841ed9e8d71a219424d8fcf637f"
+          "filename": "etahen-14.00-14.10-experimental.elf",
+          "url": "https://github.com/GronedWaffel/etahen-11.00-13.60/releases/download/v2.5B-14x-experimental.1/etaHEN-14.00-14.10-experimental.elf",
+          "sha256": "dabe95f9c0fa91871bfbbafadc018eb7ce9ec049d612f4e9cb697c4fd2d122bb"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-10-06T00:00:19+08:00"
+      "updated_at": "2026-12-21T05:09:20+08:00"
     },
     {
       "id": "vitadbtoo-psp:2422",
@@ -69417,7 +69541,7 @@
       "name": "Jazz² Resurrection",
       "summary": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "author": "deathkiller",
-      "version": "Nightly 2026-12-20 (fe5dc4e)",
+      "version": "Nightly 2026-12-20 (f0a36aa)",
       "title_id": "JAZZ20000",
       "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -69430,8 +69554,8 @@
           "format": "vpk",
           "filename": "jazz2-resurrection.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
-          "size": 9781006,
-          "md5": "9817190cf162f51fe7d38a5eadd00991"
+          "size": 9774382,
+          "md5": "75be1e7c2ee4c6507aff2a25347c618b"
         }
       ],
       "popularity": 0,
@@ -75921,19 +76045,19 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3075996
+          "size": 3128728
         },
         {
           "format": "cia",
           "filename": "isle.cia",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-          "size": 2209728
+          "size": 2240448
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-20T05:10:49Z"
+      "updated_at": "2026-12-20T19:42:17Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -75956,8 +76080,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7213196,
-          "md5": "f5dc0c09670ccd7f646052d691cc5e18"
+          "size": 7213788,
+          "md5": "4cbb49fca97fd3dd4b9770d9d692c8ce"
         }
       ],
       "popularity": 0,
@@ -96423,7 +96547,7 @@
           "format": "zip",
           "filename": "NitroHax.zip",
           "url": "https://www.chishm.com/NitroHax/NitroHax.zip",
-          "size": null
+          "size": 188591
         }
       ],
       "source": "Universal-DB",
@@ -111355,6 +111479,37 @@
       "updated_at": "2026-12-11"
     },
     {
+      "id": "vitadbtoo-vita:5325",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Pokemon Stadium 2",
+      "summary": "Port of Pokemon Stadium 2 for PSVita.",
+      "author": "AkikoKumagara",
+      "version": "v.0.1.0",
+      "title_id": "PS2P00001",
+      "description": "An unofficial port of PokÃ©mon Stadium 2 (Nintendo 64, US version) to Windows and the PlayStation Vita / PlayStation TV.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: N64",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/5dd07d99d2a2bc29e3a04cba36be6a624be555f6aec7c7a0195f8f6d8da08b95.png",
+      "screenshots": [],
+      "release_url": "https://github.com/AkikoKumagara/GSBall/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "GSBall-Vita.vpk",
+          "url": "https://github.com/AkikoKumagara/GSBall/releases/download/0.1.0/GSBall-Vita.vpk",
+          "size": 9043064,
+          "md5": "d289678dab831acc687418579766980e"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-20"
+    },
+    {
       "id": "vitadbtoo-psp:1926",
       "platforms": [
         "psp"
@@ -115127,7 +115282,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 5465,
+      "popularity": 5563,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -115154,7 +115309,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 215,
+      "popularity": 236,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -115972,30 +116127,30 @@
       "updated_at": "2026-10-10T01:12:13+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5-fg-f8.elf",
+      "id": "ps5-payloads-atlas:ps5-vicefx-1.0.0.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-vicefx",
       "summary": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
       "author": "",
-      "version": "fsr4-f8-20261217",
+      "version": "v1.0.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/windystrife/ps5-vicefx",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5-fg-f8.elf",
-          "url": "https://github.com/windystrife/ps5-vicefx/releases/download/fsr4-f8-20261217/ps5-fg-f8.elf",
-          "sha256": "3e247b93269c85fe9347b82049575d93b82fa4799f617c3f3b57b10cb0dc5a76"
+          "filename": "ps5-vicefx-1.0.0.elf",
+          "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.0.0/ps5-vicefx-1.0.0.elf",
+          "sha256": "9f2f118c01ebe27ff1a759c3122684d59df95ff0707fae3f041250a9cb457fe3"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-17T02:24:55+08:00"
+      "updated_at": "2026-12-20T23:35:39+08:00"
     },
     {
       "id": "ps5-payloads-atlas:web-browser-fullscreen-v0.1b.elf",
@@ -150896,6 +151051,37 @@
       "updated_at": "2007-05-30"
     },
     {
+      "id": "vitadbtoo-vita:5328",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Sonic Adventure",
+      "summary": "Port of Sonic Adventure for PSVita.",
+      "author": "SaNch0sE",
+      "version": "v.0.1.0",
+      "title_id": "SADV00002",
+      "description": "A native PlayStation Vita port of Sonic Adventure, built from reshaped's matching decompilation.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Dreamcast",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/79b05a418b63e0bd23c784d88ab0fd7bdf6a77e9510b6fd0d734cf119a43a582.png",
+      "screenshots": [],
+      "release_url": "https://github.com/SaNch0sE/sonic-adventure/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "SonicAdventure.vpk",
+          "url": "https://github.com/SaNch0sE/sonic-adventure/releases/download/v0.1.0/SonicAdventure.vpk",
+          "size": 40055729,
+          "md5": "867ae371c56e908681c24c26e6a8233e"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-20"
+    },
+    {
       "id": "vitadbtoo-vita:5173",
       "platforms": [
         "psvita"
@@ -153133,6 +153319,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2019-04-23"
+    },
+    {
+      "id": "vitadbtoo-vita:5329",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Spell Sword",
+      "summary": "Unofficial PS Vita port of Spell Sword by Boggy.",
+      "author": "EnzoBognar",
+      "version": "v.1.0.0",
+      "title_id": "SPELL0110",
+      "description": "Unofficial PS Vita port of Spell Sword by Boggy.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/d685bf79c200c3fe85841a34dfb98ea8675769e9cdb7739a33e2290b642b2c7d.png",
+      "screenshots": [],
+      "release_url": "https://github.com/EnzoBognar/SpellSword-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Spell-Sword-1.0.0.vpk",
+          "url": "https://github.com/EnzoBognar/SpellSword-Vita/releases/download/v1.0.0/Spell-Sword-1.0.0.vpk",
+          "size": 833253,
+          "md5": "66580dfcbff1c40f7b1cc2a4d38b1517"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-20"
     },
     {
       "id": "vitadbtoo-psp:3016",
@@ -177299,6 +177516,37 @@
       "updated_at": "2026-11-20"
     },
     {
+      "id": "universal-db:noble1911/vibe-machine",
+      "platforms": [
+        "3ds"
+      ],
+      "name": "vibe-machine",
+      "summary": "Vibe Machine: a loud 90s pocket synth & groovebox for the Nintendo 3DS (homebrew), powered by AMY",
+      "author": "Ronald Noble",
+      "version": "v0.5.3",
+      "license": "MIT License",
+      "icon_url": "https://raw.githubusercontent.com/noble1911/vibe-machine/main/cia/icon.png",
+      "release_url": "https://github.com/noble1911/vibe-machine/releases",
+      "downloads": [
+        {
+          "format": "3dsx",
+          "filename": "vibe-machine.3dsx",
+          "url": "https://github.com/noble1911/vibe-machine/releases/download/v0.5.3/vibe-machine.3dsx",
+          "size": 5341100
+        },
+        {
+          "format": "cia",
+          "filename": "vibe-machine.cia",
+          "url": "https://github.com/noble1911/vibe-machine/releases/download/v0.5.3/vibe-machine.cia",
+          "size": 5391296
+        }
+      ],
+      "source": "Universal-DB",
+      "source_url": "https://db.universal-team.net/",
+      "license_url": null,
+      "updated_at": "2026-12-20T19:22:13Z"
+    },
+    {
       "id": "vitadbtoo-psp:3996",
       "platforms": [
         "psp"
@@ -183184,6 +183432,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-11"
+    },
+    {
+      "id": "vitadbtoo-vita:5326",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "VitDirStat",
+      "summary": "Treemap-based disk usage analyzer and file manager.",
+      "author": "liambsulliva",
+      "version": "v.1.0.0",
+      "title_id": "VDST00001",
+      "description": "VitDirStat is a disk usage analyzer and file manager for the PS Vita. It scans the console's storage and draws it as a treemap, where each block is a file or folder and bigger blocks take up more space. It's written in Rust and follows the tradition of WinDirStat and GrandPerspective. It holds nearly complete feature parity with VitaShell, making it the most feature-dense visual file manager that exists right now for the PS Vita!",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/7f9f1097e9f159ad2f60fe65d635eec0b6b50e0a5eb0fde5bdfe6b905cd19d89.png",
+      "screenshots": [],
+      "release_url": "https://github.com/liambsulliva/vitdirstat/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitdirstat-v1.0.0.vpk",
+          "url": "https://github.com/liambsulliva/vitdirstat/releases/download/v1.0.0/vitdirstat-v1.0.0.vpk",
+          "size": 3786180,
+          "md5": "9b9120d9386edb63407df5be43770a16"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-20"
     },
     {
       "id": "vitadbtoo-vita:4955",
