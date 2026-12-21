@@ -7551,7 +7551,7 @@
       "name": "American McGee's Alice Vita",
       "summary": "Port of American McGee's Alice for PSVita.",
       "author": "Anezium",
-      "version": "v.2.0.3",
+      "version": "v.2.0.5",
       "title_id": "ALICELG01",
       "description": "An unofficial native port of American McGee's Alice (2000), built on the open-source Looking Glass engine. v1.0 is the first public release.",
       "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
@@ -7563,9 +7563,9 @@
         {
           "format": "vpk",
           "filename": "AmericanMcGeesAlice.vpk",
-          "url": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.3/AmericanMcGeesAlice.vpk",
-          "size": 4722581,
-          "md5": "c41a32c48aaf9763e0705c2bc913e9a6"
+          "url": "https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.5/AmericanMcGeesAlice.vpk",
+          "size": 4779634,
+          "md5": "4e785e98e57284fd0065465ff36a6754"
         }
       ],
       "popularity": 0,
@@ -16887,6 +16887,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2007-11-28"
+    },
+    {
+      "id": "vitadbtoo-vita:5330",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Block Puzzle Torture",
+      "summary": "Native port of Hyeomgyu's browser puzzle game. Fit blocks into the board without gaps, cut pieces to fit, and unlock Bin puzzles at level 20. Touch and physical controls.",
+      "author": "PacmanicS",
+      "version": "v.1.0.0",
+      "title_id": "BLKPUZPAC",
+      "description": "Native port of Hyeomgyu's browser puzzle game. Fit blocks into the board without gaps, cut pieces to fit, and unlock Bin puzzles at level 20. Touch and physical controls.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/122fa85ca68f99aee785c2f23b49a2f1665fbed866648e57c0b6619ad3eddad2.png",
+      "screenshots": [],
+      "release_url": "https://github.com/pacmanics/Block-Puzzle-Torture-PSVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "block-puzzle-torture-vita-v1.0.0.vpk",
+          "url": "https://github.com/pacmanics/Block-Puzzle-Torture-PSVita/releases/download/v1.0.0/block-puzzle-torture-vita-v1.0.0.vpk",
+          "size": 23865037,
+          "md5": "d142d5af33a192e4ff2b8ee6a5bae3f4"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
     },
     {
       "id": "universal-db:Mode8fx/blockamok",
@@ -44279,7 +44310,7 @@
       "name": "Engstrom (Juiced)",
       "summary": "Reimplementation of Juiced (2005).",
       "author": "fthdgn-gh",
-      "version": "v.0.2.0",
+      "version": "v.0.2.2",
       "title_id": "ENGS00001",
       "description": "Reimplementation of Juiced (2005).",
       "requirements": "Own PC copy of Juiced",
@@ -44290,10 +44321,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "engstrom-0.2.0-vita.vpk",
-          "url": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.0/engstrom-0.2.0-vita.vpk",
-          "size": 7436356,
-          "md5": "cc9735f7d07d428630c74aed4e475528"
+          "filename": "engstrom-0.2.2-vita.vpk",
+          "url": "https://github.com/fthdgn-gh/Engstrom/releases/download/v0.2.2/engstrom-0.2.2-vita.vpk",
+          "size": 8726703,
+          "md5": "5d23658df995c55c9fba9863c4f4bdbf"
         }
       ],
       "popularity": 0,
@@ -54282,7 +54313,7 @@
       "name": "GameOS",
       "summary": "Minimalist gaming OS for higher memory usage.",
       "author": "shoui520",
-      "version": "v.1.1.3_1",
+      "version": "v.1.1.4",
       "title_id": "GMOS00000",
       "description": "A minimal, shell-less gaming OS environment for PSP2 (3.60/3.65 Enso) that warm-resets the kernel into a stripped configuration to reclaim more memory (max main: 482 MiB, max CDRAM: 128 MiB) for applications.",
       "requirements": "",
@@ -54294,9 +54325,9 @@
         {
           "format": "vpk",
           "filename": "GameOS.vpk",
-          "url": "https://github.com/shoui520/PSP2-GameOS/releases/download/v1.1.3_1/GameOS.vpk",
-          "size": 13072116,
-          "md5": "0bcf7ce76dae6cb30324a16993e4b719"
+          "url": "https://github.com/shoui520/PSP2-GameOS/releases/download/v1.1.4/GameOS.vpk",
+          "size": 13074979,
+          "md5": "34456f52f0799209524512ccd78d8a44"
         }
       ],
       "popularity": 0,
@@ -70282,7 +70313,7 @@
       "name": "Jill-EX",
       "summary": "Jill of the Jungle engine reimplementation.",
       "author": "JJXB",
-      "version": "v.1.03",
+      "version": "v.1.04",
       "title_id": "JILLEX001",
       "description": "Jill of the Jungle engine reimplementation.",
       "requirements": "Own Jill of the Jungle game files",
@@ -70294,14 +70325,14 @@
         {
           "format": "vpk",
           "filename": "jill.vpk",
-          "url": "https://github.com/JJXB/Jill-EX/releases/download/1.03/jill.vpk",
-          "size": 1576872,
-          "md5": "2ca26a9103a727acebec612210a5f15e"
+          "url": "https://github.com/JJXB/Jill-EX/releases/download/1.04/jill.vpk",
+          "size": 1589333,
+          "md5": "94bf2d9ebffa0d6e869fdb80b496e522"
         },
         {
           "format": "data",
           "filename": "JillEX-Vita-data.zip",
-          "url": "https://github.com/JJXB/Jill-EX/releases/download/1.03/JillEX-Vita-data.zip"
+          "url": "https://github.com/JJXB/Jill-EX/releases/download/1.04/JillEX-Vita-data.zip"
         }
       ],
       "popularity": 0,
@@ -73841,7 +73872,7 @@
       "name": "KOTOR",
       "summary": "Port of Star Wars: Knights of the Old Republic for PSVITA.",
       "author": "ScoobyDouche",
-      "version": "v.0.5.3",
+      "version": "v.0.5.4",
       "title_id": "KOTR00001",
       "description": "Port of Star Wars: Knights of the Old Republic for PSVITA.",
       "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: Android APK and game files in ux0:data/kotor",
@@ -73853,9 +73884,9 @@
         {
           "format": "vpk",
           "filename": "KOTOR-nolog.vpk",
-          "url": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.3/KOTOR-nolog.vpk",
-          "size": 2782288,
-          "md5": "8e99ebd5afd1b19567edf30994e51370"
+          "url": "https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.4/KOTOR-nolog.vpk",
+          "size": 2791830,
+          "md5": "9e3deacca3cd87bc4d1e05de5910b40d"
         }
       ],
       "popularity": 0,
@@ -76045,7 +76076,7 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3128728
+          "size": 3129088
         },
         {
           "format": "cia",
@@ -76057,7 +76088,7 @@
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-20T19:42:17Z"
+      "updated_at": "2026-12-21T00:17:12Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -76080,8 +76111,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7213788,
-          "md5": "4cbb49fca97fd3dd4b9770d9d692c8ce"
+          "size": 7262650,
+          "md5": "387dfe7535403e483a1fb0eded121ec3"
         }
       ],
       "popularity": 0,
@@ -88566,7 +88597,7 @@
       "name": "MODERNFLOW",
       "summary": "Native PS Vita game launcher with four view styles.",
       "author": "Eurycake",
-      "version": "v.0.5.5",
+      "version": "v.0.5.7",
       "title_id": "MODFLWC01",
       "description": "ModernFlow is a native PS Vita game launcher written in C and inspired by RetroFlow and HexFlow. It launches PS Vita, PSP/PS1, and emulator games across four view styles with themes, artwork downloads, categories, and backup/restore.",
       "requirements": "",
@@ -88577,10 +88608,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "modernflow_v0.5.5.vpk",
-          "url": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.5/modernflow_v0.5.5.vpk",
-          "size": 15296294,
-          "md5": "fa096693fc1af256e49901d2285b06a5"
+          "filename": "modernflow_v0.5.7.vpk",
+          "url": "https://github.com/Eurycake/Modernflow/releases/download/v0.5.7/modernflow_v0.5.7.vpk",
+          "size": 14254639,
+          "md5": "6634fd2310095fc33a65cd801a150726"
         }
       ],
       "popularity": 0,
@@ -95451,7 +95482,7 @@
       "name": "NFS Carbon",
       "summary": "Port of Need for Speed Carbon for PSVita.",
       "author": "Swisha33",
-      "version": "v.0.8.4",
+      "version": "v.0.8.6",
       "title_id": "NFSCVITA0",
       "description": "Port of Need for Speed Carbon for PSVita.",
       "requirements": "- Game Data Files: PC",
@@ -95463,9 +95494,9 @@
         {
           "format": "vpk",
           "filename": "NFSCVita.vpk",
-          "url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.4/NFSCVita.vpk",
-          "size": 16187572,
-          "md5": "42aea3a69b796037611668bba1330a78"
+          "url": "https://github.com/Swisha33/NFSCVita/releases/download/v0.8.6/NFSCVita.vpk",
+          "size": 16191586,
+          "md5": "5b669c028b1c8175d84b44ccbc4782a3"
         }
       ],
       "popularity": 0,
@@ -103548,7 +103579,7 @@
       "name": "Otakio",
       "summary": "Manga reader for PSVita.",
       "author": "Garryth69 & Creckeryop",
-      "version": "v.1.1.6",
+      "version": "v.1.1.7",
       "title_id": "OTAK00001",
       "description": "Manga reader for the PS Vita: library, reader, offline downloads, .cbz/.zip import and backups. A fork of NOBORU, with features inspired by Mihon.\nInterface in English, Portuguese (Brazil), Spanish, French, German, Italian, Russian, Japanese and Chinese (Simplified and Traditional).",
       "requirements": "",
@@ -103559,10 +103590,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "Otakio-1.1.6.vpk",
-          "url": "https://github.com/Garryth69/otakio/releases/download/v1.1.6/Otakio-1.1.6.vpk",
-          "size": 12467147,
-          "md5": "023999f79c91482bfb55dc3fdab06edc"
+          "filename": "Otakio-1.1.7.vpk",
+          "url": "https://github.com/Garryth69/otakio/releases/download/v1.1.7/Otakio-1.1.7.vpk",
+          "size": 12522755,
+          "md5": "7dd059fd2c66f16ac9cb92f0ef6b0f56"
         }
       ],
       "popularity": 0,
@@ -115282,7 +115313,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 5563,
+      "popularity": 5625,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -115309,7 +115340,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 236,
+      "popularity": 249,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -116392,30 +116423,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.49.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.51.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.49",
+      "version": "v13.1.51",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.49.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.49/ps5upload-13.1.49.elf",
-          "sha256": "5fc9427d114fa318340ea83312eb869b2c0f0e332d5234cc40afde9e62526c5f"
+          "filename": "ps5upload-13.1.51.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/ps5upload-13.1.51.elf",
+          "sha256": "b4ee479aac07c7e63f2f93eaf9fe6609d17cefbedcf6ef86db7e66eca46c5da6"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-20T18:21:30+08:00"
+      "updated_at": "2026-12-21T10:01:07+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -137225,7 +137256,7 @@
       "name": "Return to Launcher",
       "summary": "Plugin and setup app that reopen your launcher after a game closes.",
       "author": "jimbob4000",
-      "version": "v.1.2.0",
+      "version": "v.1.2.1",
       "title_id": "RTLCONFIG",
       "description": "Plugin and setup app that reopen your launcher after a game closes.",
       "requirements": "",
@@ -137236,10 +137267,10 @@
       "downloads": [
         {
           "format": "vpk",
-          "filename": "ReturnToLauncher-1.2.0.vpk",
-          "url": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.2.0/ReturnToLauncher-1.2.0.vpk",
-          "size": 404744,
-          "md5": "93179835f5152512184eab1724613f5e"
+          "filename": "ReturnToLauncher-1.2.1.vpk",
+          "url": "https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.2.1/ReturnToLauncher-1.2.1.vpk",
+          "size": 404680,
+          "md5": "2d95f7b0f2ae2cecfd3a2c4ba6923ad3"
         }
       ],
       "popularity": 0,
@@ -157610,7 +157641,7 @@
       "name": "Super Mario Galaxy",
       "summary": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
       "author": "CBOC-Vita-Lab",
-      "version": "v.3.2.1",
+      "version": "v.3.2.2",
       "title_id": "SMGV00001",
       "description": "Super Mario Galaxy, running natively on PS Vita. Rear touch Star Bit aiming, touch and tilt controls.",
       "requirements": "- ur0:data/libshacccg.suprx\n- You'll need your own copy of the game (Wii, USA, RMGE01).",
@@ -157622,9 +157653,9 @@
         {
           "format": "vpk",
           "filename": "Galaxy-Vita.vpk",
-          "url": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.1/Galaxy-Vita.vpk",
-          "size": 13908613,
-          "md5": "513623ed722fca98ec97531d678ed7ca"
+          "url": "https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.2/Galaxy-Vita.vpk",
+          "size": 13917692,
+          "md5": "ca06ff7f23a97a65b19b6a54a2f9eb1d"
         }
       ],
       "popularity": 0,
