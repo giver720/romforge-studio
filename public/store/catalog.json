@@ -10121,7 +10121,7 @@
       "name": "ARK-5",
       "summary": "Custom firmware for PSP and the PSVita ePSP.",
       "author": "PSP-Arkfive",
-      "version": "Nightly 2026-12-19",
+      "version": "Nightly 2026-12-21",
       "title_id": null,
       "description": "Custom firmware for PSP and the PSVita ePSP.",
       "requirements": "",
@@ -10134,8 +10134,8 @@
           "format": "zip",
           "filename": "ARK-5.zip",
           "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
-          "size": 355078,
-          "md5": "6ff9b4546481889a457191a07259ea2c"
+          "size": 355300,
+          "md5": "047ebb1bd66a8fb35090423ffedc9d81"
         }
       ],
       "popularity": 0,
@@ -22050,10 +22050,10 @@
         "utilities"
       ],
       "description": "A multi-purpose file manager for the Nintendo Wii U.\n\nFeatures\n\nBrowse full Wii U filesystem\nNavigate with D-Pad\nView file information (name, size, type)\nCreate new files and folders\nCopy and paste files/folders\nMove files/folders\nRename files and folders\nDelete files and folders\nSide panel menu for quick access to operations\n\nText Editor\n\nView and edit text files (.txt, .json, .log, .ini, .cfg, .xml, .md)\nLine-by-line editing with native Wii U keyboard\nInsert and delete lines\nView and edit modes\nSave dialog on close when modified (Save, Save As, or Discard)\n\nImage Viewer\n\nView PNG/JPG images\nZoom in/out controls\nPan when zoomed\nReset zoom and position\n\nVideo Player\n\nPlay MP4, AVI, MKV, and MOV video files (WIP)\nPlayback controls (Play/Pause)\nSeek forward/backward (10 seconds)\nProgress bar with time display\n\nAudio Player\n\nPlay MP3 audio files (Other codecs are planned)\nPlayback controls (Play/Pause)\nSeek forward/backward (10 seconds)\nProgress bar with time display",
-      "added_at": "2026-12-11",
+      "added_at": "2026-12-21",
       "summary": "A multi-purpose file manager",
       "author": "SudoTronics",
-      "version": "3.0",
+      "version": "3.1.0",
       "license": "GPLv3",
       "icon_url": null,
       "release_url": "https://github.com/Sudachi-E/Cafe-Xplorer",
@@ -22062,8 +22062,8 @@
           "format": "hbas",
           "filename": "CafXplorer.hbas",
           "url": "https://wiiu.cdn.fortheusers.org/packages/CafXplorer/manifest.install",
-          "size": 78376,
-          "sha256": "cd06f7e4358af2d8c48c119bd49209d6203338bb1c081834e5ed2c28c00e73e6"
+          "size": 83833,
+          "sha256": "c5635345d7a772484bff3460cc70da7b0292e723b1d42c90ef1986db05dee5c4"
         }
       ],
       "popularity": 10610,
@@ -22071,7 +22071,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
       "license_url": null,
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-21"
     },
     {
       "id": "hbas-wiiu:cafmediaplayer",
@@ -61782,30 +61782,30 @@
       "updated_at": "2008-05-10"
     },
     {
-      "id": "ps5-payloads-atlas:hearbridge-1.5.0.elf",
+      "id": "ps5-payloads-atlas:hearbridge-1.5.1.elf",
       "platforms": [
         "ps5"
       ],
       "name": "HearBridge-PS5",
       "summary": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
       "author": "",
-      "version": "v1.5.0",
+      "version": "v1.5.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/x-f1reball-x/hearbridge-ps5",
       "downloads": [
         {
           "format": "elf",
-          "filename": "hearbridge-1.5.0.elf",
-          "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.0/HearBridge-1.5.0.elf",
-          "sha256": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf"
+          "filename": "hearbridge-1.5.1.elf",
+          "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
+          "sha256": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-12T13:05:25+08:00"
+      "updated_at": "2026-12-21T22:48:11+08:00"
     },
     {
       "id": "vitadbtoo-psp:2135",
@@ -108008,7 +108008,7 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.7.6",
+      "version": "v1.7.7",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
@@ -108016,14 +108016,14 @@
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.6/PictoRelay.cia",
-          "size": 7617984
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.7/PictoRelay.cia",
+          "size": 7641536
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-20T06:00:22Z"
+      "updated_at": "2026-12-21T07:45:14Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -115313,7 +115313,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 5625,
+      "popularity": 5692,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -115340,7 +115340,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 249,
+      "popularity": 262,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -115924,30 +115924,30 @@
       "updated_at": "2026-12-17T04:19:38+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:patchdl_0.3.17.elf",
+      "id": "ps5-payloads-atlas:patchdl_0.3.18.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-patchdl",
       "summary": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
       "author": "",
-      "version": "v0.3.17",
+      "version": "v0.3.18",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/knutwurst/ps5-patchdl",
       "downloads": [
         {
           "format": "elf",
-          "filename": "patchdl_0.3.17.elf",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/patchdl_0.3.17.elf",
-          "sha256": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106"
+          "filename": "patchdl_0.3.18.elf",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
+          "sha256": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-16T02:48:24+08:00"
+      "updated_at": "2026-12-21T16:52:09+08:00"
     },
     {
       "id": "ps5-payloads-atlas:pldmgr_v0.6.6.elf",
@@ -116174,7 +116174,7 @@
           "format": "elf",
           "filename": "ps5-vicefx-1.0.0.elf",
           "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.0.0/ps5-vicefx-1.0.0.elf",
-          "sha256": "9f2f118c01ebe27ff1a759c3122684d59df95ff0707fae3f041250a9cb457fe3"
+          "sha256": "a1f9216ba68a06be6af0c0767852184b9716e31ec3f2fef65e054606dc7a879f"
         }
       ],
       "source": "PS5 Payloads Atlas",
@@ -116423,30 +116423,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.51.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.52.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.51",
+      "version": "v13.1.52",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.51.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/ps5upload-13.1.51.elf",
-          "sha256": "b4ee479aac07c7e63f2f93eaf9fe6609d17cefbedcf6ef86db7e66eca46c5da6"
+          "filename": "ps5upload-13.1.52.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/ps5upload-13.1.52.elf",
+          "sha256": "b74b1db8ea0a1e552be121f445d06a8a377c1fd7f2afd6572154e17b28893d0f"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-21T10:01:07+08:00"
+      "updated_at": "2026-12-21T15:40:50+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
