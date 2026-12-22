@@ -10134,8 +10134,8 @@
           "format": "zip",
           "filename": "ARK-5.zip",
           "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
-          "size": 355300,
-          "md5": "047ebb1bd66a8fb35090423ffedc9d81"
+          "size": 355277,
+          "md5": "cd3a8caaba39998c8dbf10a6e5893e93"
         }
       ],
       "popularity": 0,
@@ -15004,6 +15004,37 @@
       "updated_at": "2021-03-16"
     },
     {
+      "id": "vitadbtoo-vita:5332",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Bejeweled 3",
+      "summary": "Port of Bejeweled 3 (Xbox 360) for PSVita.",
+      "author": "creeperhat4-del",
+      "version": "v.1.1.0",
+      "title_id": "BJWL00003",
+      "description": "An unofficial port of the Xbox 360 (XBLA) version of Bejeweled 3, PopCap's match-three puzzle game from 2010. It is based on bejeweled3-nx, the Nintendo Switch port by ChanseyIsTheBest and contributors (https://github.com/ChanseyIsTheBest/bejeweled3-nx). The renderer comes from reNut by masterspike52 (https://github.com/masterspike52/reNut).\nThe game's program is translated to C++ and compiled for the Vita (static recompilation). The port adds a GXM back end for the renderer, a sound engine for the Vita and native replacements for the functions that cost the most time.\nAll eight modes are included: Classic, Lightning, Zen, Quest, Poker, Ice Storm, Diamond Mine and Butterflies. It supports the touch screen, local leaderboards, trophies (through NoTrpDrm) and a frame rate setting of 30 or 60 fps. With the 60 fps setting most modes run between 40 and 60 fps; the frame rate drops during long cascades.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/03d06957fa76a67485336d8f607dc88d83f41105550ff6bae0211f52ab518f94.png",
+      "screenshots": [],
+      "release_url": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "bejeweled3.vpk",
+          "url": "https://github.com/creeperhat4-del/bejeweled3-xbox360ver-vita-port/releases/download/v1.1.0/bejeweled3.vpk",
+          "size": 37450007,
+          "md5": "f13c89b11d71c2510490fd0f5a92cff9"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
+    },
+    {
       "id": "hbas-switch:Bejeweled-NX",
       "platforms": [
         "switch"
@@ -15637,7 +15668,7 @@
       "name": "BFpilot",
       "summary": "Lightweight PS5 file manager | browser based",
       "author": "",
-      "version": "v0.5.0",
+      "version": "v0.5.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/itsblurf/bfpilot",
@@ -15645,15 +15676,15 @@
         {
           "format": "elf",
           "filename": "bfpilot.elf",
-          "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/bfpilot.elf",
-          "sha256": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd"
+          "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf",
+          "sha256": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-20T06:53:39+08:00"
+      "updated_at": "2026-12-22T04:58:41+08:00"
     },
     {
       "id": "ps5-payloads-atlas:bfplayer-standalone.elf",
@@ -35230,6 +35261,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2023-01-13"
+    },
+    {
+      "id": "vitadbtoo-vita:5334",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Dead Trigger",
+      "summary": "Port of Dead Trigger for PSVita.",
+      "author": "AJ170 & Mr. Kane",
+      "version": "v.1.0",
+      "title_id": "DDTR42069",
+      "description": "This is a port of Dead Trigger v1.9.5 based on Virjoinga's decompile, with lots of QOL features (even a cheat menu!) and optimizations for the PSVita.",
+      "requirements": "- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/cae8728d66331f1c18f5d3a504c8529ee39c0a7a0e76377bd3af730579fd07f6.png",
+      "screenshots": [],
+      "release_url": "https://github.com/AJ170/DeadTrigger-PSVita_Port/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "DeadTrigger-v1.0-stub.vpk",
+          "url": "https://github.com/AJ170/DeadTrigger-PSVita_Port/releases/download/v1.0/DeadTrigger-v1.0-stub.vpk",
+          "size": 15185772,
+          "md5": "0567b4353b44beaca16d8351a62db307"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
     },
     {
       "id": "vitadbtoo-psp:2913",
@@ -56400,6 +56462,37 @@
       "updated_at": "2026-06-02"
     },
     {
+      "id": "vitadbtoo-vita:5336",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Ghouls'n Ghosts",
+      "summary": "Port of Ghouls'n Ghosts for PSVita.",
+      "author": "Snook-sudo",
+      "version": "v.1.03",
+      "title_id": "GHLS00001",
+      "description": "An unofficial, free, and non-commercial port: uses the FB Alpha 2012 CPS-1 (libretro) core with a native PS Vita frontend.",
+      "requirements": "- Game Data Files: MAME",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/35253cb7d36c01900d468a855d605434ba3ecfa3082b9c78affc48b2a17fc9ce.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Snook-sudo/Ghouls-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "ghoulsV1.03.vpk",
+          "url": "https://github.com/Snook-sudo/Ghouls-vita/releases/download/v1.03/ghoulsV1.03.vpk",
+          "size": 943297,
+          "md5": "dd144250a4d79957fe639679e3be38ce"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
+    },
+    {
       "id": "vitadbtoo-psp:3803",
       "platforms": [
         "psp"
@@ -58508,6 +58601,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-12-11"
+    },
+    {
+      "id": "vitadbtoo-vita:5346",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Gran Turismo 4",
+      "summary": "Port of Gran Turismo 4 for PSVita.",
+      "author": "Rinnegatamante",
+      "version": "v.0.9",
+      "title_id": "GTURISMO4",
+      "description": "Native PS Vita port of Gran Turismo 4 based on GT4 Revisited, an open-source reimplementation of the PS2 game built on the GT3 Revisited engine.",
+      "requirements": "- libshacccg.suprx\n- CapUnlocker.skprx\n- Game Data Files: PS2",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/c3dac63b42cf15238c507a918ff443f829f3e11f204b44712d4e665e74a59e13.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Rinnegatamante/Gran-Turismo-4-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "GT4-Vita.vpk",
+          "url": "https://github.com/Rinnegatamante/Gran-Turismo-4-Vita/releases/download/v.0.9/GT4-Vita.vpk",
+          "size": 11972227,
+          "md5": "39346a36392d9b664e5362c25f415c85"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
     },
     {
       "id": "vitadbtoo-psp:2110",
@@ -61374,6 +61498,37 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2026-12-20T18:11:55+08:00"
+    },
+    {
+      "id": "vitadbtoo-vita:5331",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Haunting Ground",
+      "summary": "Port of Haunting Ground for PSVita.",
+      "author": "fenixfelix",
+      "version": "v.0.2.0-beta",
+      "title_id": "HGRD00001",
+      "description": "Experimental (beta) native port of Haunting Ground (PS2) to the PS Vita, built on OpenHuey (GPL-3).",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PS2",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/acabf1c3428298468347eabf547899d5e3c986b1c2d3f667d963554ebf4a7ac8.png",
+      "screenshots": [],
+      "release_url": "https://github.com/fenixfelix/DEMENTOforVITA/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "HauntingGround_Vita_v0.2.0-beta.vpk",
+          "url": "https://github.com/fenixfelix/DEMENTOforVITA/releases/download/v0.2.0-beta/HauntingGround_Vita_v0.2.0-beta.vpk",
+          "size": 3155571,
+          "md5": "3ba9a893a9db2ded03fe756054da29c7"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
     },
     {
       "id": "vitadbtoo-vita:682",
@@ -69572,7 +69727,7 @@
       "name": "Jazz² Resurrection",
       "summary": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "author": "deathkiller",
-      "version": "Nightly 2026-12-20 (f0a36aa)",
+      "version": "Nightly 2026-12-21 (38149ab)",
       "title_id": "JAZZ20000",
       "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -69585,8 +69740,8 @@
           "format": "vpk",
           "filename": "jazz2-resurrection.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
-          "size": 9774382,
-          "md5": "75be1e7c2ee4c6507aff2a25347c618b"
+          "size": 9774398,
+          "md5": "f36f951dfdc91a6d4bc61d3cf4e050f4"
         }
       ],
       "popularity": 0,
@@ -76594,7 +76749,7 @@
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote",
       "author": "LibreShop Contributors",
-      "version": "0.2",
+      "version": "0.3",
       "title_id": "000100014E2C1EB4",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/libreshop/icon.png",
@@ -76604,14 +76759,14 @@
           "format": "zip",
           "filename": "libreshop.zip",
           "url": "https://hbb1.oscwii.org/api/contents/libreshop/libreshop.zip",
-          "size": 370279
+          "size": 1117878
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2024-04-27T00:00:00+00:00"
+      "updated_at": "2026-12-21T22:26:36+00:00"
     },
     {
       "id": "hbas-switch:libtransistor-examples",
@@ -85589,6 +85744,37 @@
       "updated_at": "2026-11-09"
     },
     {
+      "id": "vitadbtoo-vita:5337",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Metal Cleats",
+      "summary": "Stealth game for PSVita.",
+      "author": "Freshfrenz",
+      "version": "v.0.91",
+      "title_id": "MCLT00001",
+      "description": "A humorous stealth game without violence: Milan sneaks through four levels on match day to get his hero's signature on a pair of boots.\nThe game uses its own small engine in C++. On the Vita it draws with vitaGL; on macOS and Linux it runs with SDL2 and desktop OpenGL, which is handy for testing.",
+      "requirements": "- libshacccg.suprx",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/42374a445fb05f74a7c8374c85b1abd54ddc2fbd304c69ad01225a5b6c402374.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Freshfrenz/metal-cleats-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "metalcleats.vpk",
+          "url": "https://github.com/Freshfrenz/metal-cleats-vita/releases/download/v0.91/metalcleats.vpk",
+          "size": 17094088,
+          "md5": "2bb36a3084b4aed279b3597ae9109143"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
+    },
+    {
       "id": "vitadbtoo-psp:4788",
       "platforms": [
         "psp"
@@ -92943,6 +93129,37 @@
       "updated_at": "2026-11-19"
     },
     {
+      "id": "vitadbtoo-vita:5338",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "NBA2K16 Vita",
+      "summary": "Port of NBA2K16 (iOS) for PSVita.",
+      "author": "devnoname120",
+      "version": "v.1.0",
+      "title_id": "NBA2K1601",
+      "description": "Port of NBA2K16 (iOS) for PSVita.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- ttbr_remap.skprx\n- Game Data Files: iOS",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/32822b0e925368f5d40e46d37acdfd52b6e99b45736533191091b4726f5722f6.png",
+      "screenshots": [],
+      "release_url": "https://ko-fi.com/post/Release-NBA-2K16-iOS-port-for-PS-Vita-K5W72CSQP7",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2116-nba2k16.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2116-nba2k16.vpk",
+          "size": 6937678,
+          "md5": "111808c030a1cc4c5e8f94dd88dd4405"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
+    },
+    {
       "id": "vitadbtoo-psp:3515",
       "platforms": [
         "psp"
@@ -93258,6 +93475,99 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-18"
+    },
+    {
+      "id": "vitadbtoo-vita:5340",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Need for Speed: High Stakes",
+      "summary": "Port of Need for Speed: High Stakes for PSVita.",
+      "author": "Buyukcaglar",
+      "version": "v.1.0",
+      "title_id": "NFS400001",
+      "description": "A native PSVita version of Need for Speed: High Stakes (Electronic Arts, 1999; Road Challenge in Europe) with the community Modern Patch v0.1.0, made by static recompilation of the patched Windows program (nfs4.exe) to C, with native GXM rendering, sound and controls. It is not an emulator and not a Windows compatibility layer.\nThe race is drawn at 960x544 with 4x anti-aliasing, the view widened to the screen and the HUD kept at its 4:3 shape, with every graphics option at its highest. The whole game is there: its tracks, cars and modes, among them Career, Hot Pursuit and High Stakes. Settings, records, saved games and replays are kept apart from the game files. Player names are typed with the system keyboard. LAN races work over Wi-Fi with PCs, PS3s and other Vitas running the same port.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/922018577f8cb582fe52d7354c69a0a031802663d6742b8bc119baa5774a9e97.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Buyukcaglar/nfs4/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "NFS4-v1.0-PSVita-nodata.vpk",
+          "url": "https://github.com/Buyukcaglar/nfs4/releases/download/v1.0/NFS4-v1.0-PSVita-nodata.vpk",
+          "size": 4580761,
+          "md5": "dc669e42939c1b30c2b7a9e1d4b5bd02"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "vitadbtoo-vita:5339",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Need for Speed: Hot Pursuit 2",
+      "summary": "Port of Need for Speed: Hot Pursuit 2 for PSVita.",
+      "author": "Buyukcaglar",
+      "version": "v.1.0.1",
+      "title_id": "NFHP20001",
+      "description": "A native PSVita version of Need for Speed: Hot Pursuit 2 (Electronic Arts, 2002; the PS2 version), built from the decompiled PS2 engine with a native GXM renderer, a software sound mixer with the PS2 sound chip's Gaussian interpolation, and native controls. It is not an emulator.\nAll cars, tracks and modes of the PS2 game are included, with its movies and music. Movies and menus run at full speed (60 fps); races average roughly 25-30 fps, depending on the scene, with the same draw distance, effects, rearview mirror and environment map as the PS2. The rear touch pad stands in for L2, R2, L3 and R3 (upper quarters L2/R2, lower quarters L3/R3). The compiled shaders are built in: no libshacccg.suprx is needed.",
+      "requirements": "- Game Data Files: PS2",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/69cd38451daa1c2432769f13378e165ad582aa58452655a5793772bd39a38b40.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Buyukcaglar/nfshp/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "NFSHP2-v1.0.1-Vita.vpk",
+          "url": "https://github.com/Buyukcaglar/nfshp/releases/download/v1.0.1/NFSHP2-v1.0.1-Vita.vpk",
+          "size": 2926886,
+          "md5": "f1cbd87242258168e0bd4a2c056a8c16"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "vitadbtoo-vita:5341",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Need for Speed: Porsche Unleashed",
+      "summary": "Port of Need for Speed: Porsche Unleashed for PSVita.",
+      "author": "Buyukcaglar",
+      "version": "v.1.0",
+      "title_id": "NFSPU0001",
+      "description": "A native PSVita version of Need for Speed: Porsche Unleashed (Porsche 2000 in Europe; Electronic Arts, 2000) with Verok's unofficial patch v1.0.6, made by static recompilation of the patched Windows program (nfs5.exe with nfs5.dll's changes) to C, with native GXM rendering, sound and controls. It is not an emulator and not a Windows compatibility layer.\nThe race is drawn at 960x544 with 4x anti-aliasing and Verok's widescreen view, the race display is scaled to the screen, and the game's graphics settings start at their highest. Evolution, Factory Driver, Quick Race and the other modes are included. Saves are kept apart from the game files. Player names are typed with the system keyboard. The rear touch pad's halves are hand brake and horn. On a PlayStation TV a DUALSHOCK 3 or 4 vibrates with the race. Network play uses the game's LAN mode over Wi-Fi with PCs, PS3s and other Vitas running the same port; a race with a console always runs in the game's positional mode, so consoles and PCs race each other. The compiled shaders are built in: no libshacccg.suprx is needed.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/84e2cf5c5e0c2bec2e1340662f7577e26b27902520a58bbee49008e92b07521b.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Buyukcaglar/nfspu/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "NFSPU-v1.0-PSVita-nodata.vpk",
+          "url": "https://github.com/Buyukcaglar/nfspu/releases/download/v1.0/NFSPU-v1.0-PSVita-nodata.vpk",
+          "size": 5139484,
+          "md5": "184590a0287f9c55a3ad2e4be2244bd4"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
     },
     {
       "id": "vitadbtoo-vita:1228",
@@ -95174,14 +95484,14 @@
         "wii"
       ],
       "name": "Newo Zero",
-      "summary": "high speed racing",
-      "description": "3d retro-chill-synthwave driving game.  \nNote to youtubers; Background Music credit \"Karl Casey @ White Bat Audio\" when using gameplay with audio on YouTube, the credit must be placed in the description.\n",
+      "summary": "synthwave chill racing",
+      "description": "3d retro-chill-synthwave driving game.  \nNote to youtubers; Turn off music audio in options or Background Music credit \"Karl Casey @ White Bat Audio\" when using gameplay with audio on YouTube, the credit must be placed in the description.\n",
       "categories": [
         "games"
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · SDHC",
       "author": "Owen",
-      "version": "4.46",
+      "version": "4.8",
       "title_id": "000100014E01265D",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/NewoZero/icon.png",
@@ -95191,14 +95501,14 @@
           "format": "zip",
           "filename": "NewoZero.zip",
           "url": "https://hbb1.oscwii.org/api/contents/NewoZero/NewoZero.zip",
-          "size": 24905724
+          "size": 24893961
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2025-11-25T00:00:00+00:00"
+      "updated_at": "2026-12-21T22:32:20+00:00"
     },
     {
       "id": "vitadbtoo-psp:2080",
@@ -99901,6 +100211,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2008-03-09"
+    },
+    {
+      "id": "vitadbtoo-vita:5342",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Oblivion – Ultimate Vita Edition",
+      "summary": "Port of TES IV: Oblivion for PSVita.",
+      "author": "patrickrasmussen1996",
+      "version": "v.0.0.3",
+      "title_id": "OBLP00001",
+      "description": "The original The Elder Scrolls IV: Oblivion runs natively on PlayStation Vita through an ARMv7 adaptation of its reconstructed engine. No streaming, remote play, cloud gaming or Windows executable emulation. The cancelled PSP prototype and Oblivion Remastered are unrelated and unsupported.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/6302b36323cc9bd5cbafc4a615f1b0ded51996b2272bc1a2bc7dea3381b15f06.png",
+      "screenshots": [],
+      "release_url": "https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Oblivion-Ultimate-Vita-Edition-v0.0.3.vpk",
+          "url": "https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.3/Oblivion-Ultimate-Vita-Edition-v0.0.3.vpk",
+          "size": 12044803,
+          "md5": "82dd51febb9cad005dd2c0298f73eee6"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
     },
     {
       "id": "vitadbtoo-psp:2396",
@@ -115293,33 +115634,6 @@
       "updated_at": "2011-02-06"
     },
     {
-      "id": "ps4-store:806548872",
-      "platforms": [
-        "ps4"
-      ],
-      "name": "PS4 Homebrew Store — homebrew.elf",
-      "summary": "* Overhaul Modern Approach\r\n\r\n* Fixed Crashes, Bypass CDN update, Stable 60 fps base PS4\r\n\r\n* Re-enable the CDN self-update, add release signing script\r\n\r\nStore-Loader again always runs the CDN's /update/homebrew.elf after the\r\nrevocation and RSA checks; the pkg's own elf no longer bypasses them.\r\nOffline start reuses only the last Store.self that passed those checks.\r\n\r\ntools/sign-elf.py signs homebrew.elf with the mbedtls key in keys/ and\r\nwrites homebrew.elf.sig and remote.md5, checking against the shipped\r\nrsa.pub. keys/, release/ and the signing outputs are git-ignored.\r\n\r\n* Grid view, music, settings, extra sources and offline loader\r\n\r\nStore UI\r\n- Grid view next to the carousel (touchpad switches, choice is kept)\r\n- Generative lo-fi background music (R3 toggles); libSceAudioOut is\r\n  loaded at runtime so a missing library can't stop the Store starting\r\n- Settings screen on Options: music, layout, sources, version, exit\r\n- Extra store sources: PKG-Zone style hosts (store.db) and FPKGi lists\r\n  (GAMES.json etc.), merged into one catalog, added with the system\r\n  keyboard; the catalog reloads when the source list changes\r\n- Primary fonts linked into homebrew.elf, since the CDN update replaces\r\n  only the elf and older pkgs lack them\r\n- Cover budget raised to 32 for the grid\r\n\r\nLoader\r\n- Offline mode at every CDN step: last verified Store.self, or the\r\n  pkg's own build on a first launch without a connection\r\n- make SKIP_UPDATE=1 builds a test loader that runs the pkg's elf",
-      "author": "LightningMods",
-      "version": "4.7",
-      "license": null,
-      "icon_url": null,
-      "release_url": "https://github.com/LightningMods/PS4-Store/releases/tag/4.7",
-      "downloads": [
-        {
-          "format": "elf",
-          "filename": "homebrew.elf",
-          "url": "https://github.com/LightningMods/PS4-Store/releases/download/4.7/homebrew.elf",
-          "size": 4312016,
-          "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
-        }
-      ],
-      "popularity": 5692,
-      "source": "PS4 Homebrew Store",
-      "source_url": "https://github.com/LightningMods/PS4-Store",
-      "license_url": null,
-      "updated_at": "2026-11-29T00:46:15Z"
-    },
-    {
       "id": "ps4-hen:893637776",
       "platforms": [
         "ps4"
@@ -115340,7 +115654,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 262,
+      "popularity": 270,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -139596,6 +139910,37 @@
       "updated_at": "2007-09-24"
     },
     {
+      "id": "vitadbtoo-vita:5343",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "RR3 v14.0.1",
+      "summary": "Port of Real Racing 3 for PSVita.",
+      "author": "CHUTA7X",
+      "version": "v.14.0.1",
+      "title_id": "RR3VITA14",
+      "description": "This a port of the game Real Racing 3 released by EA back in 2013 for Android and iOS devices, it is based on the android version, using the content from version 3.6.0 launched back in 2015 with the first Nascar cars and races.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/34626ff70bec533c3b9056d1b06252f87d5f52048daff8a14bec455a3312de4c.png",
+      "screenshots": [],
+      "release_url": "https://github.com/CHUTA7X/RR3-14.0.1-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "RR3_14.0.1.vpk",
+          "url": "https://github.com/CHUTA7X/RR3-14.0.1-Vita/releases/download/v14.0.1/RR3_14.0.1.vpk",
+          "size": 7777157,
+          "md5": "b39b34d83c47ca7669ec74a602eeffe1"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
+    },
+    {
       "id": "vitadbtoo-psp:946",
       "platforms": [
         "psp"
@@ -159518,6 +159863,37 @@
       "updated_at": "2022-04-03"
     },
     {
+      "id": "vitadbtoo-vita:5333",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Survival on  Island",
+      "summary": "Survival game for PSVita.",
+      "author": "creeper14off",
+      "version": "v.17.0",
+      "title_id": "SROI00001",
+      "description": "In this game, you must survive on a deserted island by building and feeding yourself.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/889ea7014984e3cbee11e6913bfc0bc3c39673d2334bc346d621c94d174736e1.png",
+      "screenshots": [],
+      "release_url": "https://github.com/creeper14off/Survival-on-Island/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "SurvivalOnIslandVita_17.0.vpk",
+          "url": "https://github.com/creeper14off/Survival-on-Island/releases/download/17.0/SurvivalOnIslandVita_17.0.vpk",
+          "size": 25430894,
+          "md5": "e07743785ee243b7305f3859a18990e0"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
+    },
+    {
       "id": "vitadbtoo-psp:2853",
       "platforms": [
         "psp"
@@ -159547,6 +159923,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2011-01-14"
+    },
+    {
+      "id": "vitadbtoo-vita:5335",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Survivalcraft 2",
+      "summary": "Port of SurvivalCraft 2 for PSVita.",
+      "author": "fenixfelix",
+      "version": "v.1.0",
+      "title_id": "FNXF00001",
+      "description": "Unofficial port of SurvivalCraft 2 (Android, version 2.2.10.4) to the PlayStation Vita.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/0796625d1e7d1229c4ca40a1c56215efc455d90d87123cf752da9fd3d183219f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/fenixfelix/SurvivalCraft2-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "SurvivalCraft2_Vita_v1.0.vpk",
+          "url": "https://github.com/fenixfelix/SurvivalCraft2-Vita/releases/download/v1.0/SurvivalCraft2_Vita_v1.0.vpk",
+          "size": 8760325,
+          "md5": "ae589d62bb0cecd1e0ce47d35b3135d4"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
     },
     {
       "id": "vitadbtoo-vita:5195",
@@ -161681,6 +162088,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-24"
+    },
+    {
+      "id": "vitadbtoo-vita:5347",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Tailvita MCP",
+      "summary": "Tailscale client for PSVita.",
+      "author": "liambsulliva",
+      "version": "v.1.0.1",
+      "title_id": "TVIT00013",
+      "description": "Tailvita MCP connects a PS Vita to a Tailscale network (a \"tailnet\"), so other devices on that network can reach it from anywhere.A background service keeps the connection up after the app closes and while a game runs. It includes an installer for a VitaCompanion build derived from devnoname120's version 1.08. The build is modified to use less memory at boot. Its tailscale connection is based on koalabuttz's tailscale-vita.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/47f1d7c6adc41d09124591a3509a6909c42070bddb1c7202405910f5357ce5e1.png",
+      "screenshots": [],
+      "release_url": "https://github.com/liambsulliva/tailvita-mcp/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "tailvita-mcp.vpk",
+          "url": "https://github.com/liambsulliva/tailvita-mcp/releases/download/v1.0.1/tailvita-mcp.vpk",
+          "size": 2441618,
+          "md5": "9c3310bb87620af22778fa428b5122be"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
     },
     {
       "id": "hbas-switch:Taisei",
@@ -168205,6 +168643,37 @@
       "updated_at": "2024-11-01"
     },
     {
+      "id": "vitadbtoo-vita:5344",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Tiny Wings Vita",
+      "summary": "Port of Tiny Wings for PSVita.",
+      "author": "devnoname120",
+      "version": "v.1.0",
+      "title_id": "TINYWINGS",
+      "description": "Dive down the hills, turn your momentum into huge jumps and glide across colorful islands before sunset catches you. The classic game is now playable on your Vita, with its original music and sound effects!",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- ttbr_remap.skprx\n- Game Data Files: iOS",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/381978ac86b6fd9b1a4f222a7d308b0ef74ea4aef1f769401dcc5c224db5824b.png",
+      "screenshots": [],
+      "release_url": "https://ko-fi.com/post/Release-Tiny-Wings-port-for-PS-Vita-I6R52CSO1N",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2111-tinywings.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2111-tinywings.vpk",
+          "size": 6835996,
+          "md5": "d1e8be252a9b2b99675abf2379f6d7d4"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
+    },
+    {
       "id": "vitadbtoo-vita:1146",
       "platforms": [
         "psvita"
@@ -171601,6 +172070,18 @@
       "release_url": "https://github.com/aidp2/tssm-ports/releases",
       "downloads": [
         {
+          "format": "3dsx",
+          "filename": "TSSM-Dehydrated-0.9.10-3DS.3dsx",
+          "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-3DS.3dsx",
+          "size": 8700760
+        },
+        {
+          "format": "cia",
+          "filename": "TSSM-Dehydrated-0.9.10-3DS.cia",
+          "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-3DS.cia",
+          "size": 5555136
+        },
+        {
           "format": "zip",
           "filename": "TSSM-Dehydrated-0.9.10-Windows-x64.zip",
           "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-Windows-x64.zip",
@@ -172532,7 +173013,7 @@
       ],
       "requirements": "wii · Wii Remote · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
       "author": "tobais200",
-      "version": "1.8.2",
+      "version": "1.8.3",
       "title_id": "000100014E371748",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/TwitchWii/icon.png",
@@ -172542,14 +173023,14 @@
           "format": "zip",
           "filename": "TwitchWii.zip",
           "url": "https://hbb1.oscwii.org/api/contents/TwitchWii/TwitchWii.zip",
-          "size": 3680842
+          "size": 3723437
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-13T00:00:00+00:00"
+      "updated_at": "2026-12-21T22:31:45+00:00"
     },
     {
       "id": "universal-db:MechanicalDragon0687/TWLFix-CFW",
@@ -176951,6 +177432,37 @@
       "updated_at": "2007-12-13"
     },
     {
+      "id": "vitadbtoo-vita:5345",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Vector",
+      "summary": "Port of Vector for PSVita.",
+      "author": "franciscoclou",
+      "version": "v.1.0",
+      "title_id": "VECT00001",
+      "description": "An unofficial port of Vector 1.2.0 (Nekki) to the PlayStation Vita.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/144bc7b12046743fb50177eaac935f6ded00b75ae72a141a88c09bcc4cd27725.png",
+      "screenshots": [],
+      "release_url": "https://github.com/franciscoclou/vector-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Vector.vpk",
+          "url": "https://github.com/franciscoclou/vector-vita/releases/download/v1.0/Vector.vpk",
+          "size": 1138641,
+          "md5": "cc4e1de1e8e7eea7ecf0a668056fcef5"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
+    },
+    {
       "id": "vitadbtoo-vita:1729",
       "platforms": [
         "psvita"
@@ -177640,30 +178152,30 @@
       "updated_at": "2023-02-11T20:33:51Z"
     },
     {
-      "id": "ps5-payloads-atlas:vicetuner_v2.4.0.elf",
+      "id": "ps5-payloads-atlas:vicetuner_v2.4.1.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ViceTuner",
       "summary": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "author": "",
-      "version": "v2.4.0",
+      "version": "v2.4.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/hsgod/vicetuner",
       "downloads": [
         {
           "format": "elf",
-          "filename": "vicetuner_v2.4.0.elf",
-          "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
-          "sha256": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98"
+          "filename": "vicetuner_v2.4.1.elf",
+          "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
+          "sha256": "18abbee9eb4b72bae6858fa64c327fb18b18f4cfc11ab6a722990c23c3c506f6"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-16T18:12:09+08:00"
+      "updated_at": "2026-12-22T08:04:41+08:00"
     },
     {
       "id": "vitadbtoo-vita:541",
@@ -182007,6 +182519,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2024-12-15"
+    },
+    {
+      "id": "vitadbtoo-vita:5348",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Vitap3",
+      "summary": "MP3 player for PSVita.",
+      "author": "moelions",
+      "version": "v.1.0",
+      "title_id": "VTP300001",
+      "description": "A dark mp3 player with folder playlists, synced .lrc lyrics, and PSP style visualizers.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/18746b487153dc1ca3d728ce57b841b6e8faeca65a0900aa46864f73d07642c8.png",
+      "screenshots": [],
+      "release_url": "https://github.com/moelions/Vitap3/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2117-Vitap3.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2117-Vitap3.vpk",
+          "size": 3833219,
+          "md5": "f96187492f1e2308d2b5c59a68b96715"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-21"
     },
     {
       "id": "vitadbtoo-vita:50",
@@ -196399,5 +196942,10 @@
       "homepage": "https://github.com/Scene-Collective/ps4-hen"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "ps4-store",
+      "error": "HTTP Error 403: rate limit exceeded"
+    }
+  ]
 }
