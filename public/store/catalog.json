@@ -10121,7 +10121,7 @@
       "name": "ARK-5",
       "summary": "Custom firmware for PSP and the PSVita ePSP.",
       "author": "PSP-Arkfive",
-      "version": "Nightly 2026-12-21",
+      "version": "Nightly 2026-12-22",
       "title_id": null,
       "description": "Custom firmware for PSP and the PSVita ePSP.",
       "requirements": "",
@@ -10134,8 +10134,8 @@
           "format": "zip",
           "filename": "ARK-5.zip",
           "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
-          "size": 355277,
-          "md5": "cd3a8caaba39998c8dbf10a6e5893e93"
+          "size": 355266,
+          "md5": "7972c01a3bbf7e295cae8b6e18017b3e"
         }
       ],
       "popularity": 0,
@@ -22084,7 +22084,7 @@
       "added_at": "2026-12-21",
       "summary": "A multi-purpose file manager",
       "author": "SudoTronics",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "license": "GPLv3",
       "icon_url": null,
       "release_url": "https://github.com/Sudachi-E/Cafe-Xplorer",
@@ -22093,8 +22093,8 @@
           "format": "hbas",
           "filename": "CafXplorer.hbas",
           "url": "https://wiiu.cdn.fortheusers.org/packages/CafXplorer/manifest.install",
-          "size": 83833,
-          "sha256": "c5635345d7a772484bff3460cc70da7b0292e723b1d42c90ef1986db05dee5c4"
+          "size": 83860,
+          "sha256": "ab1be84cc2d410297b63d0f5909a60073bc2ce8277440b4c26a0605012266cf7"
         }
       ],
       "popularity": 10610,
@@ -22102,7 +22102,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
       "license_url": null,
-      "updated_at": "2026-12-21"
+      "updated_at": "2026-12-22"
     },
     {
       "id": "hbas-wiiu:cafmediaplayer",
@@ -27690,13 +27690,13 @@
           "format": "3dsx",
           "filename": "ClassiCube-3ds.3dsx",
           "url": "https://cdn.classicube.net/client/latest/ClassiCube-3ds.3dsx",
-          "size": 783928
+          "size": 784356
         },
         {
           "format": "cia",
           "filename": "ClassiCube-3ds.cia",
           "url": "https://cdn.classicube.net/client/latest/ClassiCube-3ds.cia",
-          "size": 632768
+          "size": 633280
         }
       ],
       "source": "Universal-DB",
@@ -61481,7 +61481,7 @@
       "name": "Haul",
       "summary": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
       "author": "",
-      "version": "v2.3.0",
+      "version": "v2.4.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/dang3rzone/haul",
@@ -61489,15 +61489,15 @@
         {
           "format": "elf",
           "filename": "haul.elf",
-          "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.3.0/haul.elf",
-          "sha256": "d674a0ce6b1eb0694447a8f089398c598e0f0c7a28c7e862d4c41cc70528a612"
+          "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.4.2/haul.elf",
+          "sha256": "8967258fd0b5dccecc8c16126179a649dfe43e7bca6ebc948f5978b6bc7b7b61"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-20T18:11:55+08:00"
+      "updated_at": "2026-12-22T20:45:18+08:00"
     },
     {
       "id": "vitadbtoo-vita:5331",
@@ -69231,28 +69231,28 @@
       "name": "J's Numeric Calculator",
       "summary": "Scientific calculator, interactive Desmos-style grapher, and numerical methods suite for Nintendo 3DS",
       "author": "Jaludex",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "license": "MIT License",
       "icon_url": "https://raw.githubusercontent.com/Jaludex/3ds-Jnumcalc/main/assets/icon.png",
       "release_url": "https://github.com/Jaludex/3ds-Jnumcalc/releases",
       "downloads": [
         {
           "format": "3dsx",
-          "filename": "3ds-Jnumcalc-1.0.0-3ds.3dsx",
-          "url": "https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.0.0/3ds-Jnumcalc-1.0.0-3ds.3dsx",
-          "size": 340224
+          "filename": "3ds-Jnumcalc-1.1.0-3ds.3dsx",
+          "url": "https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.1.0/3ds-Jnumcalc-1.1.0-3ds.3dsx",
+          "size": 419948
         },
         {
           "format": "cia",
-          "filename": "3ds-Jnumcalc-1.0.0-3ds.cia",
-          "url": "https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.0.0/3ds-Jnumcalc-1.0.0-3ds.cia",
-          "size": 432064
+          "filename": "3ds-Jnumcalc-1.1.0-3ds.cia",
+          "url": "https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.1.0/3ds-Jnumcalc-1.1.0-3ds.cia",
+          "size": 456128
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-06T06:39:39Z"
+      "updated_at": "2026-12-22T05:18:05Z"
     },
     {
       "id": "hbas-switch:J2MENXX",
@@ -76231,7 +76231,7 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3129088
+          "size": 3129040
         },
         {
           "format": "cia",
@@ -76243,7 +76243,7 @@
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-21T00:17:12Z"
+      "updated_at": "2026-12-22T06:57:02Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -76266,8 +76266,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7262650,
-          "md5": "387dfe7535403e483a1fb0eded121ec3"
+          "size": 7262693,
+          "md5": "aa2dc86352efddc962f26c177e9cc46c"
         }
       ],
       "popularity": 0,
@@ -76766,7 +76766,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-21T22:26:36+00:00"
+      "updated_at": "2024-04-27T00:00:00+00:00"
     },
     {
       "id": "hbas-switch:libtransistor-examples",
@@ -95508,7 +95508,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-21T22:32:20+00:00"
+      "updated_at": "2026-12-21T00:00:00+00:00"
     },
     {
       "id": "vitadbtoo-psp:2080",
@@ -115634,6 +115634,33 @@
       "updated_at": "2011-02-06"
     },
     {
+      "id": "ps4-store:806548872",
+      "platforms": [
+        "ps4"
+      ],
+      "name": "PS4 Homebrew Store — homebrew.elf",
+      "summary": "* Overhaul Modern Approach\r\n\r\n* Fixed Crashes, Bypass CDN update, Stable 60 fps base PS4\r\n\r\n* Re-enable the CDN self-update, add release signing script\r\n\r\nStore-Loader again always runs the CDN's /update/homebrew.elf after the\r\nrevocation and RSA checks; the pkg's own elf no longer bypasses them.\r\nOffline start reuses only the last Store.self that passed those checks.\r\n\r\ntools/sign-elf.py signs homebrew.elf with the mbedtls key in keys/ and\r\nwrites homebrew.elf.sig and remote.md5, checking against the shipped\r\nrsa.pub. keys/, release/ and the signing outputs are git-ignored.\r\n\r\n* Grid view, music, settings, extra sources and offline loader\r\n\r\nStore UI\r\n- Grid view next to the carousel (touchpad switches, choice is kept)\r\n- Generative lo-fi background music (R3 toggles); libSceAudioOut is\r\n  loaded at runtime so a missing library can't stop the Store starting\r\n- Settings screen on Options: music, layout, sources, version, exit\r\n- Extra store sources: PKG-Zone style hosts (store.db) and FPKGi lists\r\n  (GAMES.json etc.), merged into one catalog, added with the system\r\n  keyboard; the catalog reloads when the source list changes\r\n- Primary fonts linked into homebrew.elf, since the CDN update replaces\r\n  only the elf and older pkgs lack them\r\n- Cover budget raised to 32 for the grid\r\n\r\nLoader\r\n- Offline mode at every CDN step: last verified Store.self, or the\r\n  pkg's own build on a first launch without a connection\r\n- make SKIP_UPDATE=1 builds a test loader that runs the pkg's elf",
+      "author": "LightningMods",
+      "version": "4.7",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/LightningMods/PS4-Store/releases/tag/4.7",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "homebrew.elf",
+          "url": "https://github.com/LightningMods/PS4-Store/releases/download/4.7/homebrew.elf",
+          "size": 4312016,
+          "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
+        }
+      ],
+      "popularity": 5844,
+      "source": "PS4 Homebrew Store",
+      "source_url": "https://github.com/LightningMods/PS4-Store",
+      "license_url": null,
+      "updated_at": "2026-11-29T00:46:15Z"
+    },
+    {
       "id": "ps4-hen:893637776",
       "platforms": [
         "ps4"
@@ -115654,7 +115681,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 270,
+      "popularity": 277,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -116737,30 +116764,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.52.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.55.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.52",
+      "version": "v13.1.55",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.52.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/ps5upload-13.1.52.elf",
-          "sha256": "b74b1db8ea0a1e552be121f445d06a8a377c1fd7f2afd6572154e17b28893d0f"
+          "filename": "ps5upload-13.1.55.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.55/ps5upload-13.1.55.elf",
+          "sha256": "b82f1dd7fdf88e2e8c79b74491d6b28fd95c1a468814cdcf2f31c5aab57f95bc"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-21T15:40:50+08:00"
+      "updated_at": "2026-12-22T19:43:47+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -172073,13 +172100,13 @@
           "format": "3dsx",
           "filename": "TSSM-Dehydrated-0.9.10-3DS.3dsx",
           "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-3DS.3dsx",
-          "size": 8700760
+          "size": 8701488
         },
         {
           "format": "cia",
           "filename": "TSSM-Dehydrated-0.9.10-3DS.cia",
           "url": "https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-3DS.cia",
-          "size": 5555136
+          "size": 5559232
         },
         {
           "format": "zip",
@@ -173030,7 +173057,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-21T22:31:45+00:00"
+      "updated_at": "2026-12-19T00:00:00+00:00"
     },
     {
       "id": "universal-db:MechanicalDragon0687/TWLFix-CFW",
@@ -186781,6 +186808,32 @@
       "updated_at": "2023-08-01"
     },
     {
+      "id": "ps5-payloads-atlas:welcomehub.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "WelcomeHub",
+      "summary": "Enable Welcome Hub [10.00-13.60] on jailbroken PS5 [.elf]",
+      "author": "",
+      "version": "v2.0.3",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/hsgod/welcomehub",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "welcomehub.elf",
+          "url": "https://github.com/HSgod/WelcomeHub/releases/download/v2.0.3/WelcomeHub.elf",
+          "sha256": "97120eb0268d72562a0ee33b3a59cb4d9b92199b77667223d8111f9f83d30ed6"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-16T03:24:40+08:00"
+    },
+    {
       "id": "ps5-payloads-atlas:welcomehubactivator-v1.2.0.elf",
       "platforms": [
         "ps5"
@@ -192030,7 +192083,7 @@
       "name": "Xash3D-FWGS",
       "summary": "Port of Xash3D-FWGS for PSVITA.",
       "author": "Xash3D-FWGS Team & fgsfdsfgs",
-      "version": "Nightly 2026-12-20",
+      "version": "Nightly 2026-12-22",
       "title_id": "XASH10000",
       "description": "Port of Xash3D-FWGS for PSVITA.\nXash3D-FWGS is an open source re-creation of the GoldSrc engine, a modified Quake Engine running Half-Life, Counter Strike and Team Fortress.\n\nNOTE: Data files are slightly different from vitaXash3D. This means both versions can't be installed at the same time.",
       "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -192043,8 +192096,8 @@
           "format": "zip",
           "filename": "xash3d-fwgs-psvita.7z",
           "url": "https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-psvita.7z",
-          "size": 27988144,
-          "md5": "15ec1b385dbf2570c43460030acb6af1"
+          "size": 27995575,
+          "md5": "b129002aaa0e9035c6d110eec4c52654"
         },
         {
           "format": "data",
@@ -196942,10 +196995,5 @@
       "homepage": "https://github.com/Scene-Collective/ps4-hen"
     }
   ],
-  "errors": [
-    {
-      "source": "ps4-store",
-      "error": "HTTP Error 403: rate limit exceeded"
-    }
-  ]
+  "errors": []
 }
