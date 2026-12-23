@@ -5884,6 +5884,37 @@
       "updated_at": "2026-12-20"
     },
     {
+      "id": "vitadbtoo-vita:5630",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Age of Empires II - The Conquerors",
+      "summary": "Port of Age of Empires II - The Conquerors for PSVita.",
+      "author": "RasterKid",
+      "version": "v.1.0.0",
+      "title_id": "AOE200002",
+      "description": "Age of Empires II - The Conquerors running natively on PlayStation Vita.\nThis port runs the genuine Win32 AGE2_X1.EXE (version 1.0c) through an x86-to-ARM runtime based on D2Vita and winx86. Only the Windows layer is replaced: PE loader, import bridge and dynarec. The game itself is not rewritten.\nSolo play is supported, and saves go to ux0:data/AOE2/save/. Game sound and music work: MP3 music plays through a built-in decoder, and MIDI through a built-in synthesizer. Your own MP3 or MIDI tracks in ux0:data/AOE2/music/ can be used as in-game music. Physical controls can be remapped with controls.txt, and an on-screen keyboard opens on text fields. Settings and diagnostics use ux0:data/AOE2/env.txt. The optional kubridge kernel plugin lets the JIT memory pool grow past 16 MiB and gives better crash reports.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/4a288fc548b17f432e01c6bdb10bd46b183fae81e9db6a268bc4eb8cc9fc4c75.png",
+      "screenshots": [],
+      "release_url": "https://github.com/RasterKid/aoe2-conquerors-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "aoe2.conq.vpk",
+          "url": "https://github.com/RasterKid/aoe2-conquerors-vita/releases/download/v1.0.0/aoe2.conq.vpk",
+          "size": 8718172,
+          "md5": "8283d89f0a2df65808ed526ddaf42c29"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
+    },
+    {
       "id": "vitadbtoo-psp:4731",
       "platforms": [
         "psp"
@@ -8348,6 +8379,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-12-22"
+    },
+    {
+      "id": "vitadbtoo-vita:5624",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Angry Birds Epic",
+      "summary": "Port of Angry Birds Epic (All Stars) for PS Vita.",
+      "author": "DDGLyt",
+      "version": "v.1.0",
+      "title_id": "EPIC00001",
+      "description": "This is an unofficial port of the Android version of Angry Birds Epic (All Stars 1.2.8.1), a turn-based RPG set in the Angry Birds universe, for the PS Vita.\nThe port loads the original ARMv7 IL2CPP code of the game and runs it natively, while the Unity engine is replaced by a custom engine written for this port, covering scenes, animation, particles, audio, UI and GXM graphics.\nStartup, world map and battles have been tested on real hardware. Arena, events and the later areas of the map have not been tested yet. Videos are skipped.",
+      "requirements": "- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/d24c06dcdf3bcd907af919de120a25442dec000c3cb2aa3ff10639db52be7e58.png",
+      "screenshots": [],
+      "release_url": "https://github.com/DDGLyt/angry-birds-epic-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "epic.vpk",
+          "url": "https://github.com/DDGLyt/angry-birds-epic-vita/releases/download/v1.0/epic.vpk",
+          "size": 1701095,
+          "md5": "84d7d4d2aac3d85c5a4e45d40b75992f"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
     },
     {
       "id": "vitadbtoo-vita:5415",
@@ -15438,6 +15500,37 @@
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
       "updated_at": "2019-01-09"
+    },
+    {
+      "id": "vitadbtoo-vita:5622",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Ben 10: Wrath of Psychobos",
+      "summary": "Port of Ben 10: Wrath of Psychobos for PSVita.",
+      "author": "parindraaa867",
+      "version": "v.1.0",
+      "title_id": "BTWP00001",
+      "description": "Ben 10: Wrath of Psychobos is a 2013 3D isometric action-adventure game developed by Aquiris Game Studio and published by Cartoon Network for web browsers, iOS, and Android. This game is ported to the Vita through Unity.",
+      "requirements": "- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/96f2fd7a7d5df5fa0953d2f14cfef15ee8f5e68c0dff256c8e656cf74c000d4a.png",
+      "screenshots": [],
+      "release_url": "https://github.com/parindraaa867/Ben10-Wrath-of-Psychobos-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Ben10_Stub.vpk",
+          "url": "https://github.com/parindraaa867/Ben10-Wrath-of-Psychobos-Vita/releases/download/v1.0/Ben10_Stub.vpk",
+          "size": 16874985,
+          "md5": "b058d7e2606d1d3404f16505549cd107"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
     },
     {
       "id": "vitadbtoo-psp:3620",
@@ -33720,6 +33813,37 @@
       "updated_at": "2024-10-10"
     },
     {
+      "id": "vitadbtoo-vita:5623",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Curious: The End of the Cube",
+      "summary": "Destroy a giant cube block by block until you reach the core.",
+      "author": "DrDecki",
+      "version": "v.1.0",
+      "title_id": "CURI00001",
+      "description": "A game inspired by the legendary \"Curiosity: What's Inside the Cube?\". You destroy a giant cube block by block, layer by layer, until you reach the core and break the last one. Every side of every layer is a random picture, so it doesn't get boring. Upgrades let you destroy more blocks with one tap, and sometimes you find a bomb. You can also buy animals that dig with you, each in its own pattern. They even keep working while the game is closed.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/07ef2cc8eecb8a562433e5af80da256fb6464549a564c69eca93672110fde398.png",
+      "screenshots": [],
+      "release_url": "https://drdecki.itch.io/curious-the-end-of-the-cube",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2138-Curious.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2138-Curious.vpk",
+          "size": 21647604,
+          "md5": "177eca4723bc7b3f1741608fa5844c6e"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
+    },
+    {
       "id": "vitadbtoo-psp:2531",
       "platforms": [
         "psp"
@@ -48846,6 +48970,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2023-05-09"
+    },
+    {
+      "id": "vitadbtoo-vita:5631",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Feeding Frenzy",
+      "summary": "Port of Feeding Frenzy for PSVita.",
+      "author": "creeperhat4-del",
+      "version": "v.1.0.0",
+      "title_id": "FFRZ00001",
+      "description": "An unofficial port of the Xbox 360 (XBLA) version of Feeding Frenzy, the fish-eat-fish arcade game by Sprout Games and PopCap Games from 2006. It is based on feedingfrenzy-nx, the Nintendo Switch port by ChanseyIsTheBest and contributors (https://github.com/ChanseyIsTheBest/feedingfrenzy-nx). The renderer comes from reNut by masterspike52 (https://github.com/masterspike52/reNut).",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Xbox 360",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/6c2e17f20dfdff3bd6fcaa9955ee44cf214d6df98746155a00c7e72d63c59edb.png",
+      "screenshots": [],
+      "release_url": "https://github.com/creeperhat4-del/feedingfrenzy1-xbox360ver-vita-port/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "feedingfrenzy.vpk",
+          "url": "https://github.com/creeperhat4-del/feedingfrenzy1-xbox360ver-vita-port/releases/download/v1.0.0/feedingfrenzy.vpk",
+          "size": 15439148,
+          "md5": "104e52ba54a179e7f338d57c71239220"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
     },
     {
       "id": "vitadbtoo-psp:2116",
@@ -96050,6 +96205,37 @@
       "updated_at": "2025-12-27"
     },
     {
+      "id": "vitadbtoo-vita:5625",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Neighbours from Hell 2",
+      "summary": "Port of Neighbours from Hell: Season 2 for PSVita.",
+      "author": "PKpro4",
+      "version": "v.1.0",
+      "title_id": "NFHS00002",
+      "description": "A fan-made PS Vita port of Neighbours from Hell: Season 2 (Android 3.2.5, Unity 5.3 / Mono) built as a so-loader: the loader loads the unmodified libmono.so, libunity.so and libmain.so exports from your own copy of the game and supplies the Android runtime layers (bionic libc, JNI, EGL/GLES via vitaGL, audio, input). Unity's Mono JIT is the hard part of this port; see docs/ANALYSIS.md.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/2541bee3e47c6da56d7e05c2ae3863def060875159cdf4f05037831f93514b8f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/PKpro4/NFH2Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "nfh2.vpk",
+          "url": "https://github.com/PKpro4/NFH2Vita/releases/download/v1.0/nfh2.vpk",
+          "size": 3747311,
+          "md5": "8a42bd9f9ea391d7e0d6a8fc695e0630"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
+    },
+    {
       "id": "vitadbtoo-psp:1193",
       "platforms": [
         "psp"
@@ -98919,6 +99105,37 @@
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
       "updated_at": "2026-09-16T10:22:50Z"
+    },
+    {
+      "id": "vitadbtoo-vita:5626",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "NiGHTS Collection",
+      "summary": "Port of NiGHTS into dreams... and Christmas NiGHTS for PSVita.",
+      "author": "MDashK",
+      "version": "v.1.0",
+      "title_id": "NGHT00001",
+      "description": "NiGHTS Collection is a native port of \"NiGHTS into dreams...\" and \"Christmas NiGHTS\" from the Sega Saturn to the PlayStation Vita.\nNiGHTS into Dreams is a 1996 action game developed by Sonic Team and published by Sega for the Sega Saturn. The story follows the teenagers Elliot Edwards and Claris Sinclair, who enter Nightopia, a dream world where all dreams take place. With the help of NiGHTS, an exiled \"Nightmaren\", they begin a journey to stop the evil ruler Wizeman from destroying Nightopia and consequently the real world.",
+      "requirements": "- libshacccg.suprx\n- CapUnlocker.skprx\n- Game Data Files: Saturn",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/87061378e499ec0db94a8dda8f8746281b0b417077f77de2277b880a601e7649.png",
+      "screenshots": [],
+      "release_url": "https://github.com/MDashK/NiGHTS-Collection/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2136-NightsCollection.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2136-NightsCollection.vpk",
+          "size": 19678572,
+          "md5": "bd7fc77848348ac742247cbf8539bbf8"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
     },
     {
       "id": "open-shop-channel-wii:NiioFetch",
@@ -111170,7 +111387,7 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.7.8",
+      "version": "v1.7.9",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
@@ -111178,14 +111395,14 @@
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.8/PictoRelay.cia",
-          "size": 7649216
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.9/PictoRelay.cia",
+          "size": 7672768
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-23T07:22:28Z"
+      "updated_at": "2026-12-23T22:00:24Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -112280,6 +112497,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": ""
+    },
+    {
+      "id": "vitadbtoo-vita:5632",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Pizza Frenzy",
+      "summary": "Port of Pizza Frenzy for PSVita.",
+      "author": "creeperhat4-del",
+      "version": "v.1.0.0",
+      "title_id": "PCPF00001",
+      "description": "An unofficial port of the Windows version of Pizza Frenzy, the pizza delivery game by Sprout Games published by PopCap Games. The game's x86 program is translated to C and compiled for the Vita (static recompilation, not emulation), with a translator written for this port. The port adds a Vita layer for drawing, sound and input, and replaces with native code the functions that cost the most time.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/5e3c85ad7d51c743288f26ca89a16e8c3d6c6999fd5a8016cd8eec3d68029cbf.png",
+      "screenshots": [],
+      "release_url": "https://github.com/creeperhat4-del/pizzafrenzy-popcaps-vita-port/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "pizzafrenzy.vpk",
+          "url": "https://github.com/creeperhat4-del/pizzafrenzy-popcaps-vita-port/releases/download/v1.0.0/pizzafrenzy.vpk",
+          "size": 8680538,
+          "md5": "cc48ccf040d6fcd67716b01bd3c5d235"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
     },
     {
       "id": "vitadbtoo-vita:5276",
@@ -114118,6 +114366,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-12-22"
+    },
+    {
+      "id": "vitadbtoo-vita:5619",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Pocket Kingdom",
+      "summary": "Port of Pocket Kingdom: Own the World for PSVita.",
+      "author": "Michael Fitzmayer",
+      "version": "v.1.0",
+      "title_id": "PKNG00001",
+      "description": "Play Pocket Kingdom: Own the World on Android, iOS and Nintendo 3DS, online again.\nPocket Kingdom: Own the World (SEGA / Sonic Team, 2004) was one of the N-Gage's online games: you build up a kingdom, form parties of units and fight other players' kingdoms. Its online service, N-Gage Arena, was shut down in 2010.",
+      "requirements": "- Game Data Files: Mobile",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/18746b487153dc1ca3d728ce57b841b6e8faeca65a0900aa46864f73d07642c8.png",
+      "screenshots": [],
+      "release_url": "https://github.com/ngagesdk/PhantomKingdom/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "PhantomKingdom-PSVita.vpk",
+          "url": "https://github.com/ngagesdk/PhantomKingdom/releases/download/continuous-integration/PhantomKingdom-PSVita.vpk",
+          "size": 2947092,
+          "md5": "f456f0bd6fc9f5861dfa86a6f0bbb980"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
     },
     {
       "id": "vitadbtoo-vita:4877",
@@ -118816,7 +119095,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 5989,
+      "popularity": 6067,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -118843,7 +119122,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 299,
+      "popularity": 312,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -119037,30 +119316,30 @@
       "updated_at": "2026-10-05T22:00:24+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5cleanup_v1.8.elf",
+      "id": "ps5-payloads-atlas:ps5cleanup_v1.9.elf",
       "platforms": [
         "ps5"
       ],
       "name": "PS5-Cleanup",
       "summary": "Clean up a jailbroken PS5 like new, no reinstall.",
       "author": "",
-      "version": "v1.8",
+      "version": "v1.9",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/xxbneutzernamexx/ps5-cleanup",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5cleanup_v1.8.elf",
-          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/ps5cleanup_v1.8.elf",
-          "sha256": "38d0424a4ca88fe922e97a3816e2fd07a57afe7e53b996df1fd88c8f484df0ad"
+          "filename": "ps5cleanup_v1.9.elf",
+          "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
+          "sha256": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-13T23:24:13+08:00"
+      "updated_at": "2026-12-24T01:23:52+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-control-hub-v026.elf",
@@ -119661,30 +119940,30 @@
       "updated_at": "2026-10-10T01:12:13+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5-vicefx-1.0.0.elf",
+      "id": "ps5-payloads-atlas:ps5-vicefx-1.1.1.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-vicefx",
       "summary": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
       "author": "",
-      "version": "v1.0.0",
+      "version": "v1.1.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/windystrife/ps5-vicefx",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5-vicefx-1.0.0.elf",
-          "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.0.0/ps5-vicefx-1.0.0.elf",
-          "sha256": "a1f9216ba68a06be6af0c0767852184b9716e31ec3f2fef65e054606dc7a879f"
+          "filename": "ps5-vicefx-1.1.1.elf",
+          "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.1/ps5-vicefx-1.1.1.elf",
+          "sha256": "07734e8a01cb8efa04409abaf1ca3e3e709056989782c87aecd25b3b5dbc5fae"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-20T23:35:39+08:00"
+      "updated_at": "2026-12-24T01:03:02+08:00"
     },
     {
       "id": "ps5-payloads-atlas:web-browser-fullscreen-v0.1b.elf",
@@ -119926,30 +120205,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.56.elf",
+      "id": "ps5-payloads-atlas:ps5upload-13.1.57.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.56",
+      "version": "v13.1.57",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.56.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf",
-          "sha256": "5ae0d798f855227233213d6eade4592f2c466d2173e7b0fcc07e877fd88255e7"
+          "filename": "ps5upload-13.1.57.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf",
+          "sha256": "3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-23T10:21:45+08:00"
+      "updated_at": "2026-12-24T03:25:46+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -134777,7 +135056,7 @@
       "name": "PSWloader",
       "summary": "Native Windows 11 on PS5",
       "author": "",
-      "version": "v1.3.31",
+      "version": "v1.4",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/mr-native/pswloader",
@@ -134785,15 +135064,15 @@
         {
           "format": "elf",
           "filename": "pswloader.elf",
-          "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.3.31/PSWloader.elf",
-          "sha256": "60490f9822c626b1446deb38777fa032e4654d30b7043c27a87bdf2bc5b3636f"
+          "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4/PSWloader.elf",
+          "sha256": "e3e1b4ac7df8cb3f662b3b00bc4c05bd7e56d86e61be6cbaf0ce3514210ebd44"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-07T11:27:30+08:00"
+      "updated_at": "2026-12-24T03:35:01+08:00"
     },
     {
       "id": "vitadbtoo-psp:3671",
@@ -141217,6 +141496,42 @@
       "updated_at": "2025-11-15"
     },
     {
+      "id": "vitadbtoo-vita:5618",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "RetroArch",
+      "summary": "Collection of emulators for various platforms.",
+      "author": "Libretro Team",
+      "version": "Nightly",
+      "title_id": "RETROVITA",
+      "description": "RetroArch is the official reference frontend for the libretro API.\nRetroArch is most popularly known for being a program with which you can play many emulators and games, which have all been customized and tailor-ported to the libretro API.\n\nIt is designed to be fast, lightweight, and portable. It tries to be on the cutting edge in terms of technology supported as well as trying to be as backwards compatible as possible.\n\nThis download is updated every night, at midnight, PDT, to the latest nightly release.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/1e3b50ab54057cb93ee3386cafdd195fecbdf3103b2becab9e194952ca6f6746.png",
+      "screenshots": [],
+      "release_url": "https://buildbot.libretro.com/nightly/playstation/vita/",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb186-retroarch.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb186-retroarch.vpk",
+          "size": 181462722,
+          "md5": "af97e4bc512bf292cf455d797236a3fe"
+        },
+        {
+          "format": "data",
+          "filename": "retroarch-data.zip",
+          "url": "https://files.coolatoms.org/retroarch-data.zip"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
+    },
+    {
       "id": "vitadbtoo-psp:899",
       "platforms": [
         "psp"
@@ -145002,6 +145317,37 @@
       "updated_at": "2026-12-22"
     },
     {
+      "id": "vitadbtoo-vita:5627",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Rusted Moss",
+      "summary": "Port of Rusted Moss for PSVita.",
+      "author": "Botarguirix",
+      "version": "v.0.1",
+      "title_id": "RMSS00001",
+      "description": "Runner for PS Vita running the data.winoriginal by Rusted Moss (Steam, App 1772830). Your own legal copy is needed. It is not official or affiliated with the authors of the game.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/c0c780b495d325a5e79f5c77d7ae5c19385608760a7846febb7560d105e65ff6.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Botarguirix/RustedMossVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "RustedMossVita.vpk",
+          "url": "https://github.com/Botarguirix/RustedMossVita/releases/download/v0.1/RustedMossVita.vpk",
+          "size": 2236711,
+          "md5": "fa10fb776fc039d3685ad3885f1e81a4"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
+    },
+    {
       "id": "vitadbtoo-vita:1217",
       "platforms": [
         "psvita"
@@ -145769,6 +146115,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2009-03-13"
+    },
+    {
+      "id": "vitadbtoo-vita:5628",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Samurai Gunn",
+      "summary": "Port of Samurai Gunn for PSVita.",
+      "author": "Botarguirix",
+      "version": "v.1.0.1",
+      "title_id": "SGNN00001",
+      "description": "Test port to review the ad hoc functionality on PS Vita, with Samurai Gunn (Steam, App ID 239090).",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/5ef5c8bb778cb0501860e7543426ac58b6be89abc678481f39ff0e40f678c388.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Botarguirix/SamuraiGunnVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "samuraigunn.vpk",
+          "url": "https://github.com/Botarguirix/SamuraiGunnVita/releases/download/v1.0.1/samuraigunn.vpk",
+          "size": 2623295,
+          "md5": "5653c418ab48ba5e0ab6354dcf123e38"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
     },
     {
       "id": "hbas-switch:Sandboxels",
@@ -149045,7 +149422,7 @@
       "name": "ShadowMountPlus",
       "summary": "Automated background auto-mounter payload for jailbroken PS5 consoles. Detects, mounts, and installs game backups from internal or external storage, with support for UFS, exFAT, PFS, and nested compressed PFS containers.",
       "author": "",
-      "version": "1.7beta12",
+      "version": "1.17beta13b",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/drakmor/shadowmountplus",
@@ -149053,15 +149430,15 @@
         {
           "format": "elf",
           "filename": "shadowmountplus.elf",
-          "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
-          "sha256": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd"
+          "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
+          "sha256": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-09T04:02:14+08:00"
+      "updated_at": "2026-12-24T01:28:46+08:00"
     },
     {
       "id": "ps5-payloads-atlas:shadowripper-v1.0.3.elf",
@@ -150475,6 +150852,99 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-11"
+    },
+    {
+      "id": "vitadbtoo-vita:5621",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Silent Hill - Orphan",
+      "summary": "Port of Silent Hill Orphan for PSVita.",
+      "author": "LokiDSx",
+      "version": "v.1.1",
+      "title_id": "ORPH00001",
+      "description": "Port of Silent Hill Orphan (J2ME) for PSVita.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Mobile",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/b99c4f22aaa05ca87b3da2e23ce5e8be575015522ee77ee8cb0de9d73f5e3159.png",
+      "screenshots": [],
+      "release_url": "https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "silent_hill_orphan.vpk",
+          "url": "https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases/download/vita-1.1/silent_hill_orphan.vpk",
+          "size": 843919,
+          "md5": "fc913f699bc1b441971abd08730c834f"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "vitadbtoo-vita:5629",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Silent Hill - The Escape",
+      "summary": "Port of Silent Hill: The Escape (3D)",
+      "author": "LokiDSx",
+      "version": "v.1.1",
+      "title_id": "ESCA00001",
+      "description": "Silent Hill: The Escape (3D) is an unofficial PS Vita port of Konami's mobile first-person survival horror shooter",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/0292bf58f342cf620f7e292b69b7ceff00de46c89a567c90252ae8a0e3dae34f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "silent_hill_escape.vpk",
+          "url": "https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases/download/vita-1.1/silent_hill_escape.vpk",
+          "size": 842533,
+          "md5": "8650c07709cc2ece3585013c7a0998b2"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "vitadbtoo-vita:5620",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Silent Hill - The Escape",
+      "summary": "Port of Silent Hill: The Escape for PSVita.",
+      "author": "LokiDSx",
+      "version": "v.1.1",
+      "title_id": "ESCA00001",
+      "description": "Port of Silent Hill: The Escape (J2ME) for PSVita.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Mobile.",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/0292bf58f342cf620f7e292b69b7ceff00de46c89a567c90252ae8a0e3dae34f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "silent_hill_escape.vpk",
+          "url": "https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases/download/vita-1.1/silent_hill_escape.vpk",
+          "size": 842533,
+          "md5": "8650c07709cc2ece3585013c7a0998b2"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
     },
     {
       "id": "vitadbtoo-vita:1770",
@@ -162401,6 +162871,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2020-12-19"
+    },
+    {
+      "id": "vitadbtoo-vita:5634",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Super Mario 63 Vita",
+      "summary": "Native port of the Mario fan game Super Mario 63 with all five languages.",
+      "author": "DrDecki",
+      "version": "v.1.0",
+      "title_id": "SMSX00063",
+      "description": "A native PS Vita port of Super Mario 63, the Flash game by Runouw. It is based on Super Mario 63 3DS by Renalee5 and contains the whole game, including Luigi, the Level Designer and all five languages. The game data is inside the VPK.",
+      "requirements": "- libshacccg.suprx in ur0:data",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/e50b3b9e8ef0da6dc932cc5b039fe9812b989a28a4f04a1832562db1925c1c6f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/DrDecki/sm63-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "sm63.vpk",
+          "url": "https://github.com/DrDecki/sm63-vita/releases/download/1.0/sm63.vpk",
+          "size": 133023360,
+          "md5": "18ebc781c3f2c9d5e917ed939a61246c"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
     },
     {
       "id": "vitadbtoo-vita:1280",
@@ -190013,6 +190514,37 @@
       "updated_at": "2020-11-30"
     },
     {
+      "id": "vitadbtoo-vita:5633",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "VitaWoW",
+      "summary": "World of Warcraft 1.12.1 (Vanilla) on the PS Vita.",
+      "author": "drugpilled",
+      "version": "v.1.0",
+      "title_id": "WOWV00001",
+      "description": "World of Warcraft 1.12.1 (Vanilla) on the PS Vita. A native Vita client that plays online on 1.12.1 private servers and also has a full single-player world.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/daeade7bfb5b7f8a028b47ffc31cf3168e9b59540fd2cad84899e9b5b0017e4c.png",
+      "screenshots": [],
+      "release_url": "https://github.com/drugpilled/VitaWoW/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "VitaWoW.vpk",
+          "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
+          "size": 13736228,
+          "md5": "bec86d063bc8e855e7f2fffda7b45b6d"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-23"
+    },
+    {
       "id": "vitadbtoo-vita:365",
       "platforms": [
         "psvita"
@@ -193126,7 +193658,7 @@
       "name": "Whats3DS",
       "summary": "A native WhatsApp client for the Nintendo 3DS. Less smartphone time, without losing touch.",
       "author": "KaykCaputo",
-      "version": "v0.2.2",
+      "version": "v0.2.3",
       "license": "Mozilla Public License 2.0",
       "icon_url": "https://raw.githubusercontent.com/KaykCaputo/Whats3DS/master/assets/icon.png",
       "release_url": "https://github.com/KaykCaputo/Whats3DS/releases",
@@ -193134,20 +193666,20 @@
         {
           "format": "3dsx",
           "filename": "whats3ds.3dsx",
-          "url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.2.2/whats3ds.3dsx",
-          "size": 44946392
+          "url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.2.3/whats3ds.3dsx",
+          "size": 45031596
         },
         {
           "format": "cia",
           "filename": "whats3ds.cia",
-          "url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.2.2/whats3ds.cia",
-          "size": 45401024
+          "url": "https://github.com/KaykCaputo/Whats3DS/releases/download/v0.2.3/whats3ds.cia",
+          "size": 45482944
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-17T02:18:31Z"
+      "updated_at": "2026-12-23T14:46:53Z"
     },
     {
       "id": "vitadbtoo-vita:1631",
