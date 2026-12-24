@@ -39585,19 +39585,19 @@
           "format": "3dsx",
           "filename": "DK64.3dsx",
           "url": "https://github.com/oneup03/Donkey-Kong-64-3D/releases/download/rolling/DK64.3dsx",
-          "size": 8988232
+          "size": 9044440
         },
         {
           "format": "cia",
           "filename": "DK64Recompiled3D-3ds.cia",
           "url": "https://github.com/oneup03/Donkey-Kong-64-3D/releases/download/rolling/DK64Recompiled3D-3ds.cia",
-          "size": 5891008
+          "size": 5923776
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-12T08:13:05Z"
+      "updated_at": "2026-12-24T02:28:51Z"
     },
     {
       "id": "open-shop-channel-wii:dkjunior",
@@ -78339,19 +78339,19 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3129016
+          "size": 3117376
         },
         {
           "format": "cia",
           "filename": "isle.cia",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-          "size": 2240448
+          "size": 2233792
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-22T23:41:54Z"
+      "updated_at": "2026-12-24T02:34:46Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -78374,8 +78374,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7262680,
-          "md5": "d1cbf4a4a60377f4be0a17fe6540d3de"
+          "size": 7251391,
+          "md5": "47577824dd686f3b2f00dc10424ffe82"
         }
       ],
       "popularity": 0,
@@ -119095,7 +119095,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 6067,
+      "popularity": 6109,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -119122,7 +119122,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 312,
+      "popularity": 314,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -119940,30 +119940,30 @@
       "updated_at": "2026-10-10T01:12:13+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5-vicefx-1.1.1.elf",
+      "id": "ps5-payloads-atlas:ps5-vicefx-1.1.2.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-vicefx",
       "summary": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
       "author": "",
-      "version": "v1.1.1",
+      "version": "v1.1.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/windystrife/ps5-vicefx",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5-vicefx-1.1.1.elf",
-          "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.1/ps5-vicefx-1.1.1.elf",
-          "sha256": "07734e8a01cb8efa04409abaf1ca3e3e709056989782c87aecd25b3b5dbc5fae"
+          "filename": "ps5-vicefx-1.1.2.elf",
+          "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.2/ps5-vicefx-1.1.2.elf",
+          "sha256": "cf5eff9bae0304ed0cdcc5754f220e74360007a3027e7c26048a41e4bbafe461"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-24T01:03:02+08:00"
+      "updated_at": "2026-12-24T13:41:09+08:00"
     },
     {
       "id": "ps5-payloads-atlas:web-browser-fullscreen-v0.1b.elf",
@@ -120205,30 +120205,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-13.1.57.elf",
+      "id": "ps5-payloads-atlas:ps5upload-14.0.0.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v13.1.57",
+      "version": "v14.0.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-13.1.57.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf",
-          "sha256": "3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784"
+          "filename": "ps5upload-14.0.0.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf",
+          "sha256": "7e4d2c5f35ce043d664580af557448ed857df629391e475b083be454f498d0e0"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-24T03:25:46+08:00"
+      "updated_at": "2026-12-24T13:54:35+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -135056,7 +135056,7 @@
       "name": "PSWloader",
       "summary": "Native Windows 11 on PS5",
       "author": "",
-      "version": "v1.4",
+      "version": "v1.4.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/mr-native/pswloader",
@@ -135064,15 +135064,15 @@
         {
           "format": "elf",
           "filename": "pswloader.elf",
-          "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4/PSWloader.elf",
-          "sha256": "e3e1b4ac7df8cb3f662b3b00bc4c05bd7e56d86e61be6cbaf0ce3514210ebd44"
+          "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.1/PSWloader.elf",
+          "sha256": "96e3887d7201667f8348b8c3c8bb2c593a7ea3f444fb8c4804b32997cf257cca"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-24T03:35:01+08:00"
+      "updated_at": "2026-12-24T09:00:43+08:00"
     },
     {
       "id": "vitadbtoo-psp:3671",
@@ -169968,7 +169968,7 @@
       "name": "th06-3ds-native",
       "summary": "A port of GensokyouClub's 東方紅魔郷　～ the Embodiment of Scarlet Devil (1.02h) (Touhou 6) decompilation to the Nintendo 3ds using Citro3d",
       "author": "Faveing2",
-      "version": "v1.3.0",
+      "version": "v1.4.0",
       "license": "GNU General Public License v3.0",
       "icon_url": "https://raw.githubusercontent.com/Faveing2/th06-3ds-native/main/icon.png",
       "release_url": "https://github.com/Faveing2/th06-3ds-native/releases",
@@ -169976,20 +169976,20 @@
         {
           "format": "3dsx",
           "filename": "th06-3ds-native.3dsx",
-          "url": "https://github.com/Faveing2/th06-3ds-native/releases/download/v1.3.0/th06-3ds-native.3dsx",
-          "size": 2981804
+          "url": "https://github.com/Faveing2/th06-3ds-native/releases/download/v1.4.0/th06-3ds-native.3dsx",
+          "size": 2986132
         },
         {
           "format": "cia",
           "filename": "th06-3ds-native.cia",
-          "url": "https://github.com/Faveing2/th06-3ds-native/releases/download/v1.3.0/th06-3ds-native.cia",
-          "size": 2453440
+          "url": "https://github.com/Faveing2/th06-3ds-native/releases/download/v1.4.0/th06-3ds-native.cia",
+          "size": 2456512
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-10T20:21:09Z"
+      "updated_at": "2026-12-24T03:11:39Z"
     },
     {
       "id": "vitadbtoo-psp:2846",
@@ -174387,7 +174387,7 @@
       "name": "TJAP_3DS",
       "summary": "TJAPlayer for 3DS - Music game of the TJA file.",
       "author": "TogeToge & MarioGames",
-      "version": "v2.4.5A",
+      "version": "v2.4.5B",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/LuMariGames/TJAP_3DS/main/resource/icon.png",
       "release_url": "https://github.com/LuMariGames/TJAP_3DS/releases",
@@ -174395,20 +174395,20 @@
         {
           "format": "3dsx",
           "filename": "TJAP_3DS.3dsx",
-          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5A/TJAP_3DS.3dsx",
-          "size": 10304128
+          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5B/TJAP_3DS.3dsx",
+          "size": 10304088
         },
         {
           "format": "cia",
           "filename": "TJAP_3DS.cia",
-          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5A/TJAP_3DS.cia",
+          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5B/TJAP_3DS.cia",
           "size": 10458048
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-07T04:13:19Z"
+      "updated_at": "2026-12-15T20:18:28Z"
     },
     {
       "id": "vitadbtoo-psp:984",
@@ -183950,30 +183950,30 @@
       "updated_at": "2023-02-11T20:33:51Z"
     },
     {
-      "id": "ps5-payloads-atlas:vicetuner_v2.4.1.elf",
+      "id": "ps5-payloads-atlas:vicetuner_v2.4.2.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ViceTuner",
       "summary": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "author": "",
-      "version": "v2.4.1",
+      "version": "v2.4.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/hsgod/vicetuner",
       "downloads": [
         {
           "format": "elf",
-          "filename": "vicetuner_v2.4.1.elf",
-          "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
-          "sha256": "18abbee9eb4b72bae6858fa64c327fb18b18f4cfc11ab6a722990c23c3c506f6"
+          "filename": "vicetuner_v2.4.2.elf",
+          "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.2/ViceTuner_v2.4.2.elf",
+          "sha256": "c5eec71d9b933a2b2374a1bb9a2dcc8d4213f8b62d2d050908d1b45f6d56cbc7"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-22T08:04:41+08:00"
+      "updated_at": "2026-12-24T07:38:07+08:00"
     },
     {
       "id": "vitadbtoo-vita:541",
@@ -190534,8 +190534,8 @@
           "format": "vpk",
           "filename": "VitaWoW.vpk",
           "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
-          "size": 13736228,
-          "md5": "bec86d063bc8e855e7f2fffda7b45b6d"
+          "size": 13834405,
+          "md5": "6292252dbd3968693059876e5500d2e9"
         }
       ],
       "popularity": 0,
