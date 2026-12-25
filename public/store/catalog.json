@@ -2081,7 +2081,7 @@
       "name": "3DS Recorder",
       "summary": "Record games, the HOME Menu and apps on your 3DS",
       "author": "Max Bolhar",
-      "version": "v2.2.1",
+      "version": "v2.3.0",
       "license": "MIT License",
       "icon_url": "https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/icon.png",
       "release_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases",
@@ -2089,20 +2089,20 @@
         {
           "format": "3dsx",
           "filename": "3ds-recorder.3dsx",
-          "url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.1/3ds-recorder.3dsx",
-          "size": 8951212
+          "url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/3ds-recorder.3dsx",
+          "size": 11106432
         },
         {
           "format": "cia",
           "filename": "3ds-recorder.cia",
-          "url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.1/3ds-recorder.cia",
-          "size": 8942528
+          "url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/3ds-recorder.cia",
+          "size": 11084736
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-23T09:58:18Z"
+      "updated_at": "2026-12-25T07:33:28Z"
     },
     {
       "id": "universal-db:memeToasty/3ds_sorting",
@@ -2184,6 +2184,37 @@
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
       "updated_at": "2026-08-05T07:02:25Z"
+    },
+    {
+      "id": "universal-db:BolgarMaxym97/3ds-ua-hub",
+      "platforms": [
+        "3ds"
+      ],
+      "name": "3DS UA Hub",
+      "summary": "Українізатори ігор для Nintendo 3DS в одному застосунку.",
+      "author": "Max Bolhar",
+      "version": "v1.3.0",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/BolgarMaxym97/3ds-ua-hub/main/assets/icon.png",
+      "release_url": "https://github.com/BolgarMaxym97/3ds-ua-hub/releases",
+      "downloads": [
+        {
+          "format": "cia",
+          "filename": "3ds-ua-hub-1.3.0.cia",
+          "url": "https://github.com/BolgarMaxym97/3ds-ua-hub/releases/download/v1.3.0/3ds-ua-hub-1.3.0.cia",
+          "size": 1483712
+        },
+        {
+          "format": "3dsx",
+          "filename": "3ds-ua-hub.3dsx",
+          "url": "https://github.com/BolgarMaxym97/3ds-ua-hub/releases/download/v1.3.0/3ds-ua-hub.3dsx",
+          "size": 1545424
+        }
+      ],
+      "source": "Universal-DB",
+      "source_url": "https://db.universal-team.net/",
+      "license_url": null,
+      "updated_at": "2026-12-25T06:38:44Z"
     },
     {
       "id": "universal-db:StringJan/3ds-vJoy-controller",
@@ -2809,7 +2840,7 @@
       "name": "3dslibris",
       "summary": "An ebook and manga reader for Nintendo 3DS",
       "author": "Rigle",
-      "version": "v4.1.2",
+      "version": "v4.1.3",
       "license": "Other",
       "icon_url": "https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/icon-32x32.png",
       "release_url": "https://github.com/RigleGit/3dslibris/releases",
@@ -2817,38 +2848,38 @@
         {
           "format": "3dsx",
           "filename": "3dslibris-debug.3dsx",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris-debug.3dsx",
-          "size": 16275920
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris-debug.3dsx",
+          "size": 16277796
         },
         {
           "format": "cia",
           "filename": "3dslibris-debug.cia",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris-debug.cia",
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris-debug.cia",
           "size": 14672832
         },
         {
           "format": "zip",
           "filename": "3dslibris-sdmc.zip",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris-sdmc.zip",
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris-sdmc.zip",
           "size": 5298918
         },
         {
           "format": "3dsx",
           "filename": "3dslibris.3dsx",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris.3dsx",
-          "size": 16530320
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris.3dsx",
+          "size": 16533304
         },
         {
           "format": "cia",
           "filename": "3dslibris.cia",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris.cia",
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris.cia",
           "size": 14914496
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-16T17:20:02Z"
+      "updated_at": "2026-12-25T17:56:00Z"
     },
     {
       "id": "universal-db:s4ammy/3DSLink",
@@ -10393,6 +10424,37 @@
       "updated_at": "2026-11-13"
     },
     {
+      "id": "vitadbtoo-vita:5668",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Area51",
+      "summary": "Port of Area 51 for PSVita.",
+      "author": "sabaudaniel",
+      "version": "v.1.0",
+      "title_id": "AREA51GAM",
+      "description": "Native PS Vita port of Area 51 (Midway, 2005), based on the source code released by ProjectDreamland.\nThe original game code runs natively on the Vita, with a new platform layer and renderer written for its hardware. It is not an emulator. No game data is included: you need your own copy of the game.",
+      "requirements": "- libshacccg.suprx\n- CapUnlocker.skprx\n- Game Data Files: Xbox",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/0c161f75381f8497855bc1c79a970f5d4aa08ed08859b0778918911a6e139998.png",
+      "screenshots": [],
+      "release_url": "https://github.com/sabaudaniel/Area-51-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Area51-Vita.vpk",
+          "url": "https://github.com/sabaudaniel/Area-51-Vita/releases/download/v1.0/Area51-Vita.vpk",
+          "size": 3027578,
+          "md5": "792139c044c48277b0557701aed8e7a1"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
+    },
+    {
       "id": "vitadbtoo-vita:5184",
       "platforms": [
         "psvita"
@@ -14749,6 +14811,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2016-08-17"
+    },
+    {
+      "id": "vitadbtoo-vita:5669",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "BattleTech",
+      "summary": "Port of BattleTech: A Game of Armored Combat for PSVita.",
+      "author": "Buyukcaglar",
+      "version": "v.1.2",
+      "title_id": "BTCH00002",
+      "description": "A native PS Vita version of BattleTech: A Game of Armored Combat (Extreme Entertainment Group, 1994), made by static recompilation of the 68000 program of the Sega Genesis version to C, with native GXM rendering, sound and controls. The game's program is not emulated; the sound chips are.\nThe world is drawn at 960x544, 60 pictures a second, with a widened view of the map, smooth motion between the game's own ticks, zoom, and an optional CRT filter (scanlines or full tube). All buttons can be changed. Two-stick control (legs and torso), and a choice of the five enemy mechs, can be turned on in the settings.",
+      "requirements": "- Game Data Files: Genesis",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/08d0149f78c08de2a6aa06676ea075e7319a6d7cb864bd939fa5ce1c59843d8f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Buyukcaglar/battletech/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "BattleTech-v1.2-PSVita-nodata.vpk",
+          "url": "https://github.com/Buyukcaglar/battletech/releases/download/v1.2/BattleTech-v1.2-PSVita-nodata.vpk",
+          "size": 2388668,
+          "md5": "1a48ef35c149a981fc47f0b8ef687a19"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "universal-db:zdextiny/Bazado-DS",
@@ -20647,7 +20740,7 @@
       "name": "Breeze",
       "summary": "Custom fan curve for the PS5: a payload with a web panel and a home screen app. Live CPU and GPU temps, 24-hour history and presets.",
       "author": "",
-      "version": "v1.9.1",
+      "version": "v1.9.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/miladrtx/breeze",
@@ -20655,15 +20748,15 @@
         {
           "format": "elf",
           "filename": "breeze.elf",
-          "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.1/breeze.elf",
-          "sha256": "7f6720795036c51025ddaef5692f62cda3988c67c7c338e3b617b9c98d36cff3"
+          "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.2/breeze.elf",
+          "sha256": "8c8c79a4776d136809e133a426c132d65451c56e1f5d8ca9802f881fca4eb50c"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-10-27T04:01:07+08:00"
+      "updated_at": "2026-12-25T21:25:48+08:00"
     },
     {
       "id": "vitadbtoo-psp:2722",
@@ -36973,6 +37066,37 @@
       "updated_at": "2026-07-27"
     },
     {
+      "id": "vitadbtoo-vita:5670",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "DELTATRAVELER",
+      "summary": "Port of DELTATRAVELER for PSVita.",
+      "author": "OtterGamingGH",
+      "version": "v.1.0",
+      "title_id": "DLTR00001",
+      "description": "Unofficial port of DELTATRAVELER Classic 3.0.13, powered by Radical and ahead-of-time compiled original managed game logic.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/3829e0cb1ae52b22230ec487b9c15d4ce69d6422b41b98df52bb1bf5e024ea17.png",
+      "screenshots": [],
+      "release_url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Deltatraveler-PSVita-v1.0.vpk",
+          "url": "https://github.com/OtterGamingGH/OtterPorts-Repository/releases/download/deltatraveler/v1.0/Deltatraveler-PSVita-v1.0.vpk",
+          "size": 10565038,
+          "md5": "98627e8e6d90f3ff718e5b5a700c2352"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
+    },
+    {
       "id": "vitadbtoo-vita:5094",
       "platforms": [
         "psvita"
@@ -37432,6 +37556,68 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2024-01-31"
+    },
+    {
+      "id": "vitadbtoo-vita:5654",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Desert Strike",
+      "summary": "Native version of Desert Strike: Return to the Gulf (DOS) for PS Vita.",
+      "author": "Buyukcaglar",
+      "version": "v.1.0",
+      "title_id": "DSTR00001",
+      "description": "A native PS Vita version of Desert Strike: Return to the Gulf (Electronic Arts; DOS CD version by Gremlin Interactive), made by static recompilation of the x86 program of the DOS CD version to C, with native GXM rendering, sound and controls. The game's program is not emulated; the sound chips are.\nThe world is drawn at 960x544, 60 pictures a second, with a widened view of the map, smooth motion between the game's own ticks, zoom, and an optional CRT filter (scanlines or full tube). AdLib music, or Roland MT-32 and Sound Canvas music with the user's own ROMs or a SoundFont. All buttons can be changed.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/487610b739fe64a9452e1d63c057e223d7e8ceb1245ca59616da6eece8316573.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Buyukcaglar/desert-strike/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Desert-Strike-v1.0-PSVita-DOS-nodata.vpk",
+          "url": "https://github.com/Buyukcaglar/desert-strike/releases/download/v1.0/Desert-Strike-v1.0-PSVita-DOS-nodata.vpk",
+          "size": 2859902,
+          "md5": "2a019e9e1e308837200bb995b6e5df90"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
+    },
+    {
+      "id": "vitadbtoo-vita:5655",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Desert Strike (Genesis)",
+      "summary": "Native version of Desert Strike: Return to the Gulf (Genesis) for PS Vita.",
+      "author": "Buyukcaglar",
+      "version": "v.1.0",
+      "title_id": "DSTR00002",
+      "description": "A native PS Vita version of Desert Strike: Return to the Gulf (Electronic Arts; DOS CD version by Gremlin Interactive), made by static recompilation of the x86 program of the DOS CD version to C, with native GXM rendering, sound and controls. The game's program is not emulated; the sound chips are.\nThe world is drawn at 960x544, 60 pictures a second, with a widened view of the map, smooth motion between the game's own ticks, zoom, and an optional CRT filter (scanlines or full tube). AdLib music, or Roland MT-32 and Sound Canvas music with the user's own ROMs or a SoundFont. All buttons can be changed.",
+      "requirements": "- Game Data Files: Genesis",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/0a72af328161862a2f2809e60751916680b6cbd694ad3fae662fe7700a4de31e.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Buyukcaglar/desert-strike/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Desert-Strike-v1.0-PSVita-Genesis-nodata.vpk",
+          "url": "https://github.com/Buyukcaglar/desert-strike/releases/download/v1.0/Desert-Strike-v1.0-PSVita-Genesis-nodata.vpk",
+          "size": 2136440,
+          "md5": "3c4c9ced3ccd0bbfddd3d0dff9c74c7a"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "vitadbtoo-psp:2638",
@@ -44137,6 +44323,37 @@
       "updated_at": "2006-01-01"
     },
     {
+      "id": "vitadbtoo-vita:5656",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "eidos",
+      "summary": "Port of Pokemon Black and White for PSVita.",
+      "author": "Project Holon",
+      "version": "v.0.3.0",
+      "title_id": "EIDS00001",
+      "description": "A native port of PokÃ©mon Black and White built on the aletheia decompilation. Rather than emulating the Nintendo DS, eidos compiles the decompiled C source directly to native code and loads assets from a user-supplied ROM.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: NDS",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/feb5938be6b000f0b595e310f8f3a14ed43b945b6ef0452c42af6b49c6fbdd6a.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Project-Holon/eidos/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "eidos-psvita.vpk",
+          "url": "https://github.com/Project-Holon/eidos/releases/download/v0.3.0/eidos-psvita.vpk",
+          "size": 9425361,
+          "md5": "74f82078bd9cbbf7370efd7f4f71c857"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
+    },
+    {
       "id": "vitadbtoo-psp:1885",
       "platforms": [
         "psp"
@@ -47516,6 +47733,37 @@
       "updated_at": "2009-01-01"
     },
     {
+      "id": "vitadbtoo-vita:5671",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Fairly OddParents",
+      "summary": "Port of The Fairly OddParents: Breakin' Da Rules (Xbox) for PSVita.",
+      "author": "notloogi",
+      "version": "v.0.9.0",
+      "title_id": "FAIRY0002",
+      "description": "An unofficial native PS Vita port of The Fairly OddParents: Breakin' Da Rules (THQ, 2003), made by static recompilation of the original Xbox version. It builds on xboxrecomp and the Vita runtime of DestroyAllHumans2-Vita, with graphics through vitaGL.\nAll levels load and run, with saving and loading, sound, speech, cutscenes and videos working. In test runs on a PS Vita 1000 the levels ran at about 30 to 55 frames per second. The game shows the original Xbox button names on the screen.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Xbox",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/2248f9ce39089e89a29b4dd271425951828d7fa0a0da584da66fb1ba1f080947.png",
+      "screenshots": [],
+      "release_url": "https://github.com/notloogi/fairy-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "fairy-vita-0.9.0.vpk",
+          "url": "https://github.com/notloogi/fairy-vita/releases/download/v0.9.0/fairy-vita-0.9.0.vpk",
+          "size": 5153482,
+          "md5": "7fa5e6c44945ad017f952563c66646a1"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
+    },
+    {
       "id": "hbas-wiiu:Fake-08",
       "platforms": [
         "wiiu"
@@ -49473,6 +49721,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-04-12"
+    },
+    {
+      "id": "vitadbtoo-vita:5659",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "FIFA Street",
+      "summary": "Port of Fifa Street for PSVita.",
+      "author": "vitarchy",
+      "version": "v.1.0",
+      "title_id": "FIFS00001",
+      "description": "A native PS Vita port of the first FIFA Street (2005), made by statically recompiling the original Xbox version to ARM with xboxrecomp. It is not an emulator: the game's code runs natively on the Vita, with its graphics, sound, movies and saves rebuilt for the console.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Xbox",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/00ffb0f2c94a75f9becbd02137daef78e48f9a2dae1bcac3fe36d3bd594f397f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/vitarchy/fifa-street-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "fifa-street-vita-1.0.vpk",
+          "url": "https://github.com/vitarchy/fifa-street-vita/releases/download/v1.0/fifa-street-vita-1.0.vpk",
+          "size": 7629136,
+          "md5": "5ce54fc88cea7691b5a6593a7cd24a8f"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "vitadbtoo-vita:5350",
@@ -53348,7 +53627,7 @@
       "name": "freeciv3ds",
       "summary": "",
       "author": "xPsycho999",
-      "version": "v0.3.0",
+      "version": "v0.5.0",
       "license": "GNU General Public License v2.0",
       "icon_url": "https://raw.githubusercontent.com/xPsycho999/freeciv3ds/main/icons/icon.png",
       "release_url": "https://github.com/xPsycho999/freeciv3ds/releases",
@@ -53356,14 +53635,14 @@
         {
           "format": "3dsx",
           "filename": "3ds_port.3dsx",
-          "url": "https://github.com/xPsycho999/freeciv3ds/releases/download/v0.3.0/3ds_port.3dsx",
-          "size": 16580476
+          "url": "https://github.com/xPsycho999/freeciv3ds/releases/download/v0.5.0/3ds_port.3dsx",
+          "size": 17731276
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-24T23:32:58Z"
+      "updated_at": "2026-12-25T17:43:11Z"
     },
     {
       "id": "vitadbtoo-psp:4360",
@@ -63921,30 +64200,30 @@
       "updated_at": "2008-05-10"
     },
     {
-      "id": "ps5-payloads-atlas:hearbridge-1.5.2.elf",
+      "id": "ps5-payloads-atlas:hearbridge-1.5.3.elf",
       "platforms": [
         "ps5"
       ],
       "name": "HearBridge-PS5",
       "summary": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
       "author": "",
-      "version": "v1.5.2",
+      "version": "v1.5.3",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/x-f1reball-x/hearbridge-ps5",
       "downloads": [
         {
           "format": "elf",
-          "filename": "hearbridge-1.5.2.elf",
-          "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.2/HearBridge-1.5.2.elf",
-          "sha256": "bd7f28fd5338e79529e4af6367b894a827794ea8005a8cd2be9876f518dcd340"
+          "filename": "hearbridge-1.5.3.elf",
+          "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.3/HearBridge-1.5.3.elf",
+          "sha256": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-24T23:21:51+08:00"
+      "updated_at": "2026-12-25T17:28:31+08:00"
     },
     {
       "id": "vitadbtoo-psp:2135",
@@ -72206,6 +72485,37 @@
       "updated_at": "2024-01-12"
     },
     {
+      "id": "vitadbtoo-vita:5672",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Jet Set Radio Future",
+      "summary": "Port of Jet Set Radio Future for PSVita.",
+      "author": "SonicMastr",
+      "version": "v.1.0",
+      "title_id": "JSRF00001",
+      "description": "A PlayStation Vita port of Jet Set Radio Future (Xbox, NTSC-U), built from source on your PC.",
+      "requirements": "- Game Data Files: Xbox",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/5c36cf5283e3ea460a32cec0117a4d9d6538e74a6176c2a5792d0d5908e4a9ac.png",
+      "screenshots": [],
+      "release_url": "https://github.com/SonicMastr/JSRF-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "JSRF-Vita.vpk",
+          "url": "https://github.com/SonicMastr/JSRF-Vita/releases/download/v1.0/JSRF-Vita.vpk",
+          "size": 5070032,
+          "md5": "14746a706caaff810afbbf7ef338a2a4"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
+    },
+    {
       "id": "vitadbtoo-vita:719",
       "platforms": [
         "psvita"
@@ -73048,6 +73358,37 @@
       "updated_at": "2010-12-10"
     },
     {
+      "id": "vitadbtoo-vita:5666",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "JSRF",
+      "summary": "Port of Jet Set Radio Future for PSVita.",
+      "author": "AngeloGalav",
+      "version": "v.0.1.0",
+      "title_id": "VJET2VITA",
+      "description": "jet2-vita plays Jet Set Radio Future from the Xbox disc's own files, as native code on the Vita's CPU and GPU. It is based on Jet2, the source port for PC, and on Jet2Decomp, the decompilation under it: the game itself is their work. Here it runs on vitaGL, with a renderer, sound, controls and settings for the console.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Xbox",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/d16bf45e52242ddf380e97d2b8c7265e27fc8399449a31d342be7413aabdf75d.png",
+      "screenshots": [],
+      "release_url": "https://github.com/AngeloGalav/jet2-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Jet2-vita.vpk",
+          "url": "https://github.com/AngeloGalav/jet2-vita/releases/download/v0.1.0/Jet2-vita.vpk",
+          "size": 3312423,
+          "md5": "a889f565a7e398d29f8ffc7c54e72f21"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
+    },
+    {
       "id": "hbas-switch:julius",
       "platforms": [
         "switch"
@@ -73515,6 +73856,68 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2009-01-03"
+    },
+    {
+      "id": "vitadbtoo-vita:5673",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Jungle Strike",
+      "summary": "Port of Jungle Strike (DOS) for PSVita.",
+      "author": "Buyukcaglar",
+      "version": "v.1.0",
+      "title_id": "JSTR00001",
+      "description": "A native PS Vita version of Jungle Strike (Electronic Arts; DOS CD version by Gremlin Interactive), made by static recompilation of the x86 program of the DOS CD version to C, with native GXM rendering, sound and controls. The game's program is not emulated; the sound chips are.\nThe world is drawn at 960x544, 60 pictures a second, with a widened view of the map, smooth motion between the game's own ticks, zoom, and an optional CRT filter (scanlines or full tube). AdLib music, or Roland MT-32 and Sound Canvas music with the user's own ROMs or a SoundFont. All buttons can be changed.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/dadbaff5c8f70151f607e6cd830efda296f40d8b77129cd345850198ab6aa43a.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Buyukcaglar/jungle-strike/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Jungle-Strike-v1.0-PSVita-DOS-nodata.vpk",
+          "url": "https://github.com/Buyukcaglar/jungle-strike/releases/download/v1.0/Jungle-Strike-v1.0-PSVita-DOS-nodata.vpk",
+          "size": 2912341,
+          "md5": "054a9abc26bf3d6edb9da086badb80dc"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
+    },
+    {
+      "id": "vitadbtoo-vita:5674",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Jungle Strike (Genesis)",
+      "summary": "Port of Jungle Strike (Genesis) for PSVita.",
+      "author": "Buyukcaglar",
+      "version": "v.1.0",
+      "title_id": "JSTR00002",
+      "description": "A native PS Vita version of Jungle Strike (Electronic Arts, 1993), made by static recompilation of the 68000 program of the Sega Genesis version to C, with native GXM rendering, sound and controls. The game's program is not emulated; the sound chips are.\nThe world is drawn at 960x544, 60 pictures a second, with a widened view of the map, smooth motion between the game's own ticks, zoom, and an optional CRT filter (scanlines or full tube). All buttons can be changed.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/ba398baa7afa4badf8e9aa3e1bed4567f98af98d7e2d89cce43e3f5f613fb20f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Buyukcaglar/jungle-strike/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Jungle-Strike-v1.0-PSVita-Genesis-nodata.vpk",
+          "url": "https://github.com/Buyukcaglar/jungle-strike/releases/download/v1.0/Jungle-Strike-v1.0-PSVita-Genesis-nodata.vpk",
+          "size": 2156308,
+          "md5": "d4b93c8aedff8537c02a63a09058b953"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "vitadbtoo-vita:1218",
@@ -76414,7 +76817,7 @@
       "name": "kraken-mount",
       "summary": "Minimalist PS5/PS4 game mounter and Library manager",
       "author": "",
-      "version": "v0.6.2",
+      "version": "v0.6.3",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/quer3q/kraken-mount",
@@ -76422,15 +76825,15 @@
         {
           "format": "elf",
           "filename": "kraken-mount.elf",
-          "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.2/kraken-mount.elf",
-          "sha256": "ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84"
+          "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.3/kraken-mount.elf",
+          "sha256": "8c2eb7eeb850a2893e7966996d696d2f6ed1e931a59f4bcee4d769a1efba6778"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-23T17:34:36+08:00"
+      "updated_at": "2026-12-25T20:11:09+08:00"
     },
     {
       "id": "vitadbtoo-psp:2785",
@@ -77979,6 +78382,37 @@
       "updated_at": "2026-12-15"
     },
     {
+      "id": "vitadbtoo-vita:5660",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Le Glas des Oubliés",
+      "summary": "2D gothic souls-like game for PSVita.",
+      "author": "ombreverte2",
+      "version": "v.01.00",
+      "title_id": "GLAS00001",
+      "description": "Le Glas des Oubliés is a 2D gothic action RPG in the souls-like genre. The player is a bell-ringer exploring Gibet-le-Bas and its surroundings, where the great bell has fallen silent. The game offers six starting classes, face customization, selectable difficulty, melee weapons and crossbows, shields, rings, consumables, special \"breath\" abilities, levelling up at bells, detailed equipment statistics, an explorable map, non-player characters and boss fights. In-game text is in French.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/76ae8c41c1e4905af2fdd6f9da49374e2048f4b0f5dc808255001553b5db6ea1.png",
+      "screenshots": [],
+      "release_url": "https://github.com/ombreverte2/glas-des-oublies/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "glas-des-oublies.vpk",
+          "url": "https://github.com/ombreverte2/glas-des-oublies/releases/download/v01.00/glas-des-oublies.vpk",
+          "size": 35806680,
+          "md5": "3c5b941a2500465170b3d636a044a3fb"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
+    },
+    {
       "id": "vitadbtoo-psp:3237",
       "platforms": [
         "psp"
@@ -78599,7 +79033,7 @@
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-25T02:56:56Z"
+      "updated_at": "2026-12-25T05:29:40Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -78622,8 +79056,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7252122,
-          "md5": "30d6b944c5cc461a91348d7e3afd35e8"
+          "size": 7252659,
+          "md5": "7b5822c863b176b0bbb21ac6546b33be"
         }
       ],
       "popularity": 0,
@@ -88955,7 +89389,7 @@
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote",
       "author": "Vicki Pfau (endrift)",
-      "version": "0.10.5",
+      "version": "0.11.0",
       "title_id": "000100014E3F633C",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/mgba/icon.png",
@@ -88965,7 +89399,7 @@
           "format": "zip",
           "filename": "mgba.zip",
           "url": "https://hbb1.oscwii.org/api/contents/mgba/mgba.zip",
-          "size": 990061
+          "size": 1075450
         }
       ],
       "source": "Open Shop Channel",
@@ -92652,6 +93086,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2007-01-01"
+    },
+    {
+      "id": "vitadbtoo-vita:5661",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Mother 3",
+      "summary": "Port of Mother 3 for PSVita.",
+      "author": "BabaHalwa",
+      "version": "v.2.3",
+      "title_id": "M3VT00007",
+      "description": "Standalone PlayStation Vita application using gpSP's ARM dynarec, independently of RetroArch. It supports eight translated ROMs and their HQ Audio variants, a localized native interface, isolated progress, true widescreen and native Vita controls. Approved startup media, artwork and compiled shaders are included.",
+      "requirements": "- Game Data Files: GBA",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/2fa8fe0620f185f9bb343b130e309656633887b15863d0505d81ebd2656289d6.png",
+      "screenshots": [],
+      "release_url": "https://github.com/BabaHalwa/Mother3-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Mother-3-v2.3.vpk",
+          "url": "https://github.com/BabaHalwa/Mother3-Vita/releases/download/v2.3/Mother-3-v2.3.vpk",
+          "size": 26616366,
+          "md5": "0270d61975af9ab4a0cd0f12623e0f55"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "vitadbtoo-vita:1431",
@@ -101619,6 +102084,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2020-01-23"
+    },
+    {
+      "id": "vitadbtoo-vita:5675",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "NSMBU Deluxe",
+      "summary": "Port of New Super Mario Bros U Deluxe for PSVita.",
+      "author": "cy",
+      "version": "v.1.0.1",
+      "title_id": "NSMBUDX01",
+      "description": "A port of New Super Mario Bros U Deluxe for the PSVita! New Super Mario Bros. U is a 2D/2.5D side-scrolling platformer developed by Nintendo EAD and originally released for the Wii U in late 2012, later re-released on Nintendo Switch as New Super Mario Bros. U Deluxe on January 11, 2019.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- GameOS\n- Game Data Files: Switch",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/55d40ec1b87844600f2616fbd0a08857f249fb57909302ff3d27fb6d1fb87e44.png",
+      "screenshots": [],
+      "release_url": "https://github.com/PupueStudios/NSMBUD-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "NSMBUDX01.vpk",
+          "url": "https://github.com/PupueStudios/NSMBUD-Vita/releases/download/R1.0.1/NSMBUDX01.vpk",
+          "size": 27960308,
+          "md5": "3ccd9d9ae6fadfc364d608af4b03befa"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "hbas-switch:nso-icon-tool",
@@ -119436,7 +119932,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 6334,
+      "popularity": 6459,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -119463,7 +119959,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 347,
+      "popularity": 361,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -120572,30 +121068,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-14.0.2.elf",
+      "id": "ps5-payloads-atlas:ps5upload-14.0.3.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v14.0.2",
+      "version": "v14.0.3",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-14.0.2.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
-          "sha256": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2"
+          "filename": "ps5upload-14.0.3.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf",
+          "sha256": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-25T03:48:32+08:00"
+      "updated_at": "2026-12-25T18:24:10+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -135423,7 +135919,7 @@
       "name": "PSWloader",
       "summary": "Native Windows 11 on PS5",
       "author": "",
-      "version": "v1.4.12",
+      "version": "v1.4.13",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/mr-native/pswloader",
@@ -135431,15 +135927,15 @@
         {
           "format": "elf",
           "filename": "pswloader.elf",
-          "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.12/PSWloader.elf",
-          "sha256": "23633381f01b6bcca6b9493757f0948291e87db83e9fd3dadf516d655d86b927"
+          "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.13/PSWloader.elf",
+          "sha256": "6e3d384c953fafff71cdf75c38e0a8e88e4abebbef40a6a26ec493be83abdc3e"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-25T06:36:31+08:00"
+      "updated_at": "2026-12-25T18:58:41+08:00"
     },
     {
       "id": "vitadbtoo-psp:3671",
@@ -135874,6 +136370,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2009-07-03"
+    },
+    {
+      "id": "vitadbtoo-vita:5662",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "PUKEY GODDESS SHOT TRICK",
+      "summary": "Port of PUKEY GODDESS SHOT TRICK for PSVita.",
+      "author": "Jenova776",
+      "version": "v.1.0.1",
+      "title_id": "PUKE00001",
+      "description": "An unofficial native port of the PC game PUKEY GODDESS SHOT TRICK, published by Alliance Arts. The original is an Unreal Engine 5 game; this port runs it on an engine written in C with VitaSDK and vitaGL, which reads the original game files. There is no emulation, and the game logic was rewritten.\nThe game is a drinking match against the demon Femme Soule (Fam) in a bar in Hell. Each turn both sides pick one of the glasses on the table and drink it, and whoever goes over their alcohol limit loses the round. Trick cards reveal, change or remove glasses, and Fam can impose rules of her own. Between rounds the bar can be explored for souls that unlock new drinks and tricks. The game has themes of alcohol and vomiting.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/1046b291e5d12b69195845f4e882657a6c851e4140daa60e573dc5f4cb31776a.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Jenova776/pukey-goddess-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "pukey_vita.vpk",
+          "url": "https://github.com/Jenova776/pukey-goddess-vita/releases/download/v1.0.1/pukey_vita.vpk",
+          "size": 1546103,
+          "md5": "30c0391e351902761b403641790785e1"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "vitadbtoo-vita:1322",
@@ -138855,6 +139382,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-12-12"
+    },
+    {
+      "id": "vitadbtoo-vita:5676",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Rayman 3 Vita",
+      "summary": "Port of Rayman 3: Hoodlum Havoc for PSVita.",
+      "author": "MEGAgameBoy",
+      "version": "v.0.14",
+      "title_id": "RAYM30001",
+      "description": "A Work-in-progress static recompilation of Rayman 3: Hoodlum Havoc (Gamecube) for PSVita.",
+      "requirements": "- libshacccg.suprx\n- CapUnlocker.skprx\n- Game Data Files: Gamecube",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/93dfa2d588cfc88d93bc64ad2b6e537d403a752d73ab8d7a5931e6a9b01e9255.png",
+      "screenshots": [],
+      "release_url": "https://github.com/MEGAgameBoy/Rayman-3-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Rayman3Vita.vpk",
+          "url": "https://github.com/MEGAgameBoy/Rayman-3-Vita/releases/download/v0.14/Rayman3Vita.vpk",
+          "size": 1278614,
+          "md5": "689ac2040b3340ce6d57099b1f438f00"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "vitadbtoo-vita:1813",
@@ -142519,6 +143077,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-19"
+    },
+    {
+      "id": "vitadbtoo-vita:5664",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Ridge Racer V Revival",
+      "summary": "Port of Ridge Racer V for PSVita.",
+      "author": "kanikama0601",
+      "version": "v.1.00",
+      "title_id": "RRVR00001",
+      "description": "This project runs the PS2 game Ridge Racer V (Japanese version, SLPS-20001) by reading its data at run time from an image made from your own disc. It is not an emulator: the original game's logic was analysed and rewritten in C++.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PS2",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/7e88a951280845b03f4553d8460383c8f7290414f40925e940c0435f0133d010.png",
+      "screenshots": [],
+      "release_url": "https://github.com/kanikama0601/RidgeRacerV-Revival/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "RidgeRacerV-Revival-v1.00.vpk",
+          "url": "https://github.com/kanikama0601/RidgeRacerV-Revival/releases/download/v1.00/RidgeRacerV-Revival-v1.00.vpk",
+          "size": 1428551,
+          "md5": "10cbb61b454364d571bc58a114ab69b1"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "vitadbtoo-vita:988",
@@ -146325,6 +146914,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-11"
+    },
+    {
+      "id": "vitadbtoo-vita:5677",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Salt and Sacrifice",
+      "summary": "Port of Salt & Sacrifice for PSVita.",
+      "author": "PsV-Player",
+      "version": "v.1.0",
+      "title_id": "SALT00001",
+      "description": "This project brings Salt and Sacrifice to the PS Vita with native ARM execution, customizable touchscreen controls, configurable button combinations, quick-access consumable slots, adjustable frame-rate limits and numerous performance optimizations designed specifically for the Vita.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/e322c3bbd08c667c9e63962debaf0de8585db0b75313ad6a3f7d79de43b9a34d.png",
+      "screenshots": [],
+      "release_url": "https://github.com/PsV-Player/Ps-Vita-Salt-Sacrifice-Port/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "SaltVita.vpk",
+          "url": "https://github.com/PsV-Player/Ps-Vita-Salt-Sacrifice-Port/releases/download/Beta/SaltVita.vpk",
+          "size": 15706169,
+          "md5": "a9c08a85ca5d0419357aad45ed4f7bd6"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "hbas-switch:SaltyNX",
@@ -151343,6 +151963,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-12-23"
+    },
+    {
+      "id": "vitadbtoo-vita:5657",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Silent Hill - The Escape",
+      "summary": "Port of Silent Hill: The Escape (3D)",
+      "author": "LokiDSx",
+      "version": "v.1.1.1",
+      "title_id": "ESCA00001",
+      "description": "Silent Hill: The Escape (3D) is an unofficial PS Vita port of Konami's mobile first-person survival horror shooter",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/0292bf58f342cf620f7e292b69b7ceff00de46c89a567c90252ae8a0e3dae34f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "silent_hill_escape.vpk",
+          "url": "https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases/download/vita-1.1.1/silent_hill_escape.vpk",
+          "size": 842533,
+          "md5": "8650c07709cc2ece3585013c7a0998b2"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
     },
     {
       "id": "vitadbtoo-vita:5644",
@@ -172721,6 +173372,37 @@
       "updated_at": "2023-12-27"
     },
     {
+      "id": "vitadbtoo-vita:5663",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "The Return of the King\nVita Aeterna",
+      "summary": "Port of The Lord of the Rings: The Return of the King for PSVita.",
+      "author": "maxxieheart",
+      "version": "v.1.0",
+      "title_id": "ROTKGAME0",
+      "description": "An unofficial, non-commercial port of The Lord of the Rings: The Return of the King (2003, EA Redwood Shores) to the PS Vita. The game is rewritten function by function as readable C, from the original programs: the names and structure come from the Mac OS X release's symbols, and the behaviour is checked against the Xbox release through a recompilation of the original running beside the port. It is not an emulator and not a decompiler dump.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Xbox",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/212ee64268d9a97f6853c3654765c1f98b8fc798e9819a882dbcc8a7bfbe3173.png",
+      "screenshots": [],
+      "release_url": "https://github.com/maxxieheart/rotk-vita-aeterna/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "ROTK.vpk",
+          "url": "https://github.com/maxxieheart/rotk-vita-aeterna/releases/download/v1.0/ROTK.vpk",
+          "size": 1916493,
+          "md5": "cd61ee5a4b7fcf816288e1c0903424ca"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
+    },
+    {
       "id": "vitadbtoo-vita:1704",
       "platforms": [
         "psvita"
@@ -178178,6 +178860,37 @@
       "updated_at": "2026-12-12T20:37:10Z"
     },
     {
+      "id": "vitadbtoo-vita:5665",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "TSTO Vita (test build)",
+      "summary": "Port of The Simpsons: Tapped Out for PSVita.",
+      "author": "Thousandsum4452",
+      "version": "v.0.4.5-alpha",
+      "title_id": "TSTO00001",
+      "description": "TSTO Vita runs your own Android copy of The Simpsons: Tapped Out on a hacked PS Vita. It works fully offline: no account, no internet and no cloud. The app is free and contains nothing of the game. You bring your own files.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/4802c21cf1267c5c00625fef41115c1171f6ca6102e47d980b93e6c675997a2d.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Thousandsum4452/tsto-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "tsto-vita.vpk",
+          "url": "https://github.com/Thousandsum4452/tsto-vita/releases/download/v0.4.5-alpha/tsto-vita.vpk",
+          "size": 1762345,
+          "md5": "b4d60dd723409e90c1fcb277e20190c6"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
+    },
+    {
       "id": "vitadbtoo-psp:2020",
       "platforms": [
         "psp"
@@ -182289,6 +183002,37 @@
       "updated_at": "2008-06-04"
     },
     {
+      "id": "vitadbtoo-vita:5658",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Urban Strike",
+      "summary": "Native version of Urban Strike (Genesis) for PS Vita.",
+      "author": "Buyukcaglar",
+      "version": "v.1.0",
+      "title_id": "USTR00002",
+      "description": "A native PS Vita version of Urban Strike (Electronic Arts, 1994), made by static recompilation of the 68000 program of the Sega Genesis version to C, with native GXM rendering, sound and controls. The game's program is not emulated; the sound chips are.\nThe world is drawn at 960x544, 60 pictures a second, with a widened view of the map, smooth motion between the game's own ticks, zoom, and an optional CRT filter (scanlines or full tube). All buttons can be changed.",
+      "requirements": "- Game Data Files: Genesis",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/127a1c8fd8ab5782614054c23eca871ad139d87792db7c66a8a6ca2f854e424f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Buyukcaglar/urban-strike/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Urban-Strike-v1.0-PSVita-nodata.vpk",
+          "url": "https://github.com/Buyukcaglar/urban-strike/releases/download/v1.0/Urban-Strike-v1.0-PSVita-nodata.vpk",
+          "size": 2180080,
+          "md5": "f632dd40623b79acc43338cfe18dc13d"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-25"
+    },
+    {
       "id": "vitadbtoo-vita:150",
       "platforms": [
         "psvita"
@@ -184529,30 +185273,30 @@
       "updated_at": "2026-12-24T13:03:31+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:vicetuner_v2.4.2.elf",
+      "id": "ps5-payloads-atlas:vicetuner_v2.4.3.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ViceTuner",
       "summary": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "author": "",
-      "version": "v2.4.2",
+      "version": "v2.4.3",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/hsgod/vicetuner",
       "downloads": [
         {
           "format": "elf",
-          "filename": "vicetuner_v2.4.2.elf",
-          "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.2/ViceTuner_v2.4.2.elf",
-          "sha256": "c5eec71d9b933a2b2374a1bb9a2dcc8d4213f8b62d2d050908d1b45f6d56cbc7"
+          "filename": "vicetuner_v2.4.3.elf",
+          "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3/ViceTuner_v2.4.3.elf",
+          "sha256": "e7cfd703ef79a46252d6184a931cb7ea09fa65ca4f03d6ea2d1c8a5301a9057c"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-24T07:38:07+08:00"
+      "updated_at": "2026-12-25T18:27:42+08:00"
     },
     {
       "id": "vitadbtoo-vita:541",
@@ -191144,8 +191888,8 @@
           "format": "vpk",
           "filename": "VitaWoW.vpk",
           "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
-          "size": 14198369,
-          "md5": "37e0f339d0571954ef2f3d665b6cb64c"
+          "size": 14278580,
+          "md5": "bfca2024e934e4bafbad72b9f831515b"
         }
       ],
       "popularity": 0,
