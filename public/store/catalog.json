@@ -2305,7 +2305,7 @@
       "name": "3ds-fastfetch",
       "summary": "A fastfetch-style system info tool for the Nintendo 3DS",
       "author": "xPsycho999",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "license": "GNU General Public License v3.0",
       "icon_url": "https://raw.githubusercontent.com/xPsycho999/3ds-fastfetch/main/icons/iconA_device.png",
       "release_url": "https://github.com/xPsycho999/3ds-fastfetch/releases",
@@ -2313,14 +2313,14 @@
         {
           "format": "3dsx",
           "filename": "3ds-fastfetch.3dsx",
-          "url": "https://github.com/xPsycho999/3ds-fastfetch/releases/download/v1.0.0/3ds-fastfetch.3dsx",
-          "size": 207436
+          "url": "https://github.com/xPsycho999/3ds-fastfetch/releases/download/v1.1.0/3ds-fastfetch.3dsx",
+          "size": 214704
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-06-20T01:58:42Z"
+      "updated_at": "2026-12-24T18:33:35Z"
     },
     {
       "id": "universal-db:AtexBg/fbge-installer",
@@ -53348,7 +53348,7 @@
       "name": "freeciv3ds",
       "summary": "",
       "author": "xPsycho999",
-      "version": "v0.2.0",
+      "version": "v0.3.0",
       "license": "GNU General Public License v2.0",
       "icon_url": "https://raw.githubusercontent.com/xPsycho999/freeciv3ds/main/icons/icon.png",
       "release_url": "https://github.com/xPsycho999/freeciv3ds/releases",
@@ -53356,14 +53356,14 @@
         {
           "format": "3dsx",
           "filename": "3ds_port.3dsx",
-          "url": "https://github.com/xPsycho999/freeciv3ds/releases/download/v0.2.0/3ds_port.3dsx",
-          "size": 10317124
+          "url": "https://github.com/xPsycho999/freeciv3ds/releases/download/v0.3.0/3ds_port.3dsx",
+          "size": 16580476
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-07-15T23:51:13Z"
+      "updated_at": "2026-12-24T23:32:58Z"
     },
     {
       "id": "vitadbtoo-psp:4360",
@@ -54512,7 +54512,7 @@
       "name": "ftpsrv",
       "summary": "A simple FTP server for jailbroken PS4s and PS5s",
       "author": "",
-      "version": "1.16-ng-stable",
+      "version": "1.16.1-ng",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/drakmor/ftpsrv",
@@ -54520,15 +54520,15 @@
         {
           "format": "elf",
           "filename": "ftpsrv-ps5.elf",
-          "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps5.elf",
-          "sha256": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32"
+          "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps5.elf",
+          "sha256": "e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-09-21T04:48:47+08:00"
+      "updated_at": "2026-12-23T00:47:50+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ftpsrv.elf",
@@ -56421,7 +56421,7 @@
       "name": "garlic-savemgr",
       "summary": "A Local Save Manager for your PS5",
       "author": "",
-      "version": "v2.0.8",
+      "version": "v2.0.8-sdk-src",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/earthonion/garlic-savemgr",
@@ -56429,15 +56429,15 @@
         {
           "format": "elf",
           "filename": "garlic-savemgr.elf",
-          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf",
-          "sha256": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded"
+          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
+          "sha256": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-19T20:36:54+08:00"
+      "updated_at": "2026-12-25T10:31:53+08:00"
     },
     {
       "id": "ps5-payloads-atlas:garlic-worker-ps5.elf",
@@ -56447,7 +56447,7 @@
       "name": "garlic-worker",
       "summary": "Help decrypt, encrypt, and resign PS4/PS5 saves",
       "author": "",
-      "version": "v1.7.11",
+      "version": "v1.7.13",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/earthonion/garlic-worker",
@@ -56455,15 +56455,15 @@
         {
           "format": "elf",
           "filename": "garlic-worker-ps5.elf",
-          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.11/garlic-worker-ps5.elf",
-          "sha256": "b9bb5c393af4af7575a6291e9bf34745f04e83fc2c0c8fc9717beff8005d868f"
+          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.13/garlic-worker-ps5.elf",
+          "sha256": "c3f4c3f4a29ddfa9dbb93cd6e925becfa2ee9d69ab606f790e673e7424c928a1"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-23T09:13:25+08:00"
+      "updated_at": "2026-12-25T10:31:16+08:00"
     },
     {
       "id": "vitadbtoo-psp:2741",
@@ -78587,19 +78587,19 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3117376
+          "size": 3120164
         },
         {
           "format": "cia",
           "filename": "isle.cia",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-          "size": 2233792
+          "size": 2236352
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-24T02:34:46Z"
+      "updated_at": "2026-12-25T02:56:56Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -78622,8 +78622,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7251391,
-          "md5": "47577824dd686f3b2f00dc10424ffe82"
+          "size": 7252122,
+          "md5": "30d6b944c5cc461a91348d7e3afd35e8"
         }
       ],
       "popularity": 0,
@@ -88572,7 +88572,7 @@
       "name": "Meteo3DS",
       "summary": "Meteo3DS - a polished bilingual (EN/DE) weather app for the Nintendo 3DS (Open-Meteo): live forecast, hourly/7-day, air quality & pollen, multi-city, citro2d UI",
       "author": "xPsycho999",
-      "version": "v1.1.0",
+      "version": "v1.1.1",
       "license": "GNU General Public License v3.0",
       "icon_url": "https://raw.githubusercontent.com/xPsycho999/Meteo3DS/main/icon.png",
       "release_url": "https://github.com/xPsycho999/Meteo3DS/releases",
@@ -88580,20 +88580,20 @@
         {
           "format": "3dsx",
           "filename": "Meteo3DS.3dsx",
-          "url": "https://github.com/xPsycho999/Meteo3DS/releases/download/v1.1.0/Meteo3DS.3dsx",
-          "size": 221008
+          "url": "https://github.com/xPsycho999/Meteo3DS/releases/download/v1.1.1/Meteo3DS.3dsx",
+          "size": 270872
         },
         {
           "format": "cia",
           "filename": "Meteo3DS.cia",
-          "url": "https://github.com/xPsycho999/Meteo3DS/releases/download/v1.1.0/Meteo3DS.cia",
-          "size": 467904
+          "url": "https://github.com/xPsycho999/Meteo3DS/releases/download/v1.1.1/Meteo3DS.cia",
+          "size": 521152
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-07-06T03:26:32Z"
+      "updated_at": "2026-12-24T18:23:36Z"
     },
     {
       "id": "vitadbtoo-vita:5371",
@@ -95083,7 +95083,7 @@
       "name": "nanoDNS",
       "summary": "Playstation 4/5 DNS proxy server",
       "author": "",
-      "version": "0.4",
+      "version": "0.4a",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/drakmor/nanodns",
@@ -95091,15 +95091,15 @@
         {
           "format": "elf",
           "filename": "nanodns.elf",
-          "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
-          "sha256": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1"
+          "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+          "sha256": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-08-05T02:27:26+08:00"
+      "updated_at": "2026-12-25T03:27:05+08:00"
     },
     {
       "id": "vitadbtoo-vita:1241",
@@ -95770,7 +95770,7 @@
       "name": "Nazi Zombies Portable: Reboot",
       "summary": "3D shooter game for PSP. Created by: Blubswillrule: Coding, Models, GFX, Sounds, Music Ju[s]tice: Maps, Models, GFX Jukki: Coding Biodude: Sounds Dr_Mabuse1981: Sounds Naievil: Coding, NX Maintaining MotoLegacy: Coding, GFX, Music Derped_Crusader: Models, GFX",
       "author": "NZP Team",
-      "version": "Nightly 2026-12-17",
+      "version": "Nightly 2026-12-24",
       "title_id": "NZPO01089",
       "description": "",
       "requirements": "",
@@ -95783,8 +95783,8 @@
           "format": "zip",
           "filename": "nzportable-psp.zip",
           "url": "https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-psp.zip",
-          "size": 73008413,
-          "md5": "f1656d06efb90058024c9b973f327b07"
+          "size": 73167111,
+          "md5": "5f4b0fd716dfed7682083c1ed9f07b9e"
         }
       ],
       "popularity": 0,
@@ -95859,7 +95859,7 @@
       "name": "Nazi Zombies: Portable",
       "summary": "Nazi Zombies: Portable, a fan-made zombies game on a Quake engine, for PSVITA.",
       "author": "NZP Team",
-      "version": "Nightly 2026-12-17",
+      "version": "Nightly 2026-12-24",
       "title_id": "NZZMBSPTB",
       "description": "Nazi Zombies: Portable, a fan-made zombies game on a Quake engine, for PSVITA.",
       "requirements": "- Data files: extract the data archive to ux0:data/",
@@ -95872,8 +95872,8 @@
           "format": "vpk",
           "filename": "nzportable-vita.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita.vpk",
-          "size": 2871551,
-          "md5": "5cdf980796306b542a57cbdfefcd844f"
+          "size": 2934127,
+          "md5": "74f771b925200dd3afd0e70a3d6e6d83"
         },
         {
           "format": "data",
@@ -98587,7 +98587,7 @@
       "name": "nexHEN",
       "summary": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
       "author": "",
-      "version": "v1.10",
+      "version": "v1.50",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/itsjokerzz/nexhen",
@@ -98595,15 +98595,15 @@
         {
           "format": "elf",
           "filename": "nexhen-ps5.elf",
-          "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
-          "sha256": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b"
+          "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
+          "sha256": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-13T19:19:01+08:00"
+      "updated_at": "2026-12-25T08:31:52+08:00"
     },
     {
       "id": "vitadbtoo-psp:2181",
@@ -111728,7 +111728,7 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.7.9",
+      "version": "v1.7.10",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
@@ -111736,14 +111736,14 @@
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.9/PictoRelay.cia",
-          "size": 7672768
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.10/PictoRelay.cia",
+          "size": 7842752
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-23T22:00:24Z"
+      "updated_at": "2026-12-25T00:00:33Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -117723,30 +117723,30 @@
       "updated_at": "2026-11-11"
     },
     {
-      "id": "ps5-payloads-atlas:prefbar_v0.4.0.elf",
+      "id": "ps5-payloads-atlas:prefbar_v0.4.1.elf",
       "platforms": [
         "ps5"
       ],
       "name": "PrefBar",
       "summary": "Standalone PS5 Performance Overlay",
       "author": "",
-      "version": "v0.4.0",
+      "version": "v0.4.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/x1nons/prefbar",
       "downloads": [
         {
           "format": "elf",
-          "filename": "prefbar_v0.4.0.elf",
-          "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
-          "sha256": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4"
+          "filename": "prefbar_v0.4.1.elf",
+          "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
+          "sha256": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-16T17:29:40+08:00"
+      "updated_at": "2026-12-25T05:44:40+08:00"
     },
     {
       "id": "vitadbtoo-vita:777",
@@ -119436,7 +119436,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 6242,
+      "popularity": 6334,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -119463,7 +119463,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 331,
+      "popularity": 347,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -120572,30 +120572,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-14.0.1.elf",
+      "id": "ps5-payloads-atlas:ps5upload-14.0.2.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v14.0.1",
+      "version": "v14.0.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-14.0.1.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf",
-          "sha256": "25f2c252198eebcd713c2d23c0a9b4ae771e9567c79091ff0fa9872d0fdb5a28"
+          "filename": "ps5upload-14.0.2.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
+          "sha256": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-24T21:26:37+08:00"
+      "updated_at": "2026-12-25T03:48:32+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -135423,7 +135423,7 @@
       "name": "PSWloader",
       "summary": "Native Windows 11 on PS5",
       "author": "",
-      "version": "v1.4.11",
+      "version": "v1.4.12",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/mr-native/pswloader",
@@ -135431,15 +135431,15 @@
         {
           "format": "elf",
           "filename": "pswloader.elf",
-          "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.11/PSWloader.elf",
-          "sha256": "dff41a6b5b1873e7ca89ae40be20ca084e3d6114f05398aa8ea9d6e8cd5c02d1"
+          "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.12/PSWloader.elf",
+          "sha256": "23633381f01b6bcca6b9493757f0948291e87db83e9fd3dadf516d655d86b927"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-24T21:42:56+08:00"
+      "updated_at": "2026-12-25T06:36:31+08:00"
     },
     {
       "id": "vitadbtoo-psp:3671",
@@ -191144,8 +191144,8 @@
           "format": "vpk",
           "filename": "VitaWoW.vpk",
           "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
-          "size": 14177287,
-          "md5": "14464db4a5026f3083a0d8021ddedc5c"
+          "size": 14198369,
+          "md5": "37e0f339d0571954ef2f3d665b6cb64c"
         }
       ],
       "popularity": 0,
@@ -203235,30 +203235,30 @@
       "updated_at": "2026-12-22"
     },
     {
-      "id": "ps5-payloads-atlas:zftpd-ps5-zhttp-v1.7.1.elf",
+      "id": "ps5-payloads-atlas:zftpd-ps5-zhttp-v1.7.2.elf",
       "platforms": [
         "ps5"
       ],
       "name": "zftpd",
       "summary": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
       "author": "",
-      "version": "v1.7.1",
+      "version": "1.7.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/seregonwar/zftpd",
       "downloads": [
         {
           "format": "elf",
-          "filename": "zftpd-ps5-zhttp-v1.7.1.elf",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps5-zhttp-v1.7.1.elf",
-          "sha256": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf"
+          "filename": "zftpd-ps5-zhttp-v1.7.2.elf",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
+          "sha256": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-27T20:15:25+08:00"
+      "updated_at": "2026-12-25T05:18:15+08:00"
     },
     {
       "id": "vitadbtoo-vita:731",
