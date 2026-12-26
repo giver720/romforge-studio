@@ -10586,7 +10586,7 @@
       "name": "ARK-5",
       "summary": "Custom firmware for PSP and the PSVita ePSP.",
       "author": "PSP-Arkfive",
-      "version": "Nightly 2026-12-22",
+      "version": "Nightly 2026-12-25",
       "title_id": null,
       "description": "Custom firmware for PSP and the PSVita ePSP.",
       "requirements": "",
@@ -10599,8 +10599,8 @@
           "format": "zip",
           "filename": "ARK-5.zip",
           "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
-          "size": 355266,
-          "md5": "7972c01a3bbf7e295cae8b6e18017b3e"
+          "size": 355609,
+          "md5": "0c46a0aeab8c016201f6e51c36c44143"
         }
       ],
       "popularity": 0,
@@ -53627,7 +53627,7 @@
       "name": "freeciv3ds",
       "summary": "",
       "author": "xPsycho999",
-      "version": "v0.5.0",
+      "version": "v0.6.0",
       "license": "GNU General Public License v2.0",
       "icon_url": "https://raw.githubusercontent.com/xPsycho999/freeciv3ds/main/icons/icon.png",
       "release_url": "https://github.com/xPsycho999/freeciv3ds/releases",
@@ -53635,14 +53635,14 @@
         {
           "format": "3dsx",
           "filename": "3ds_port.3dsx",
-          "url": "https://github.com/xPsycho999/freeciv3ds/releases/download/v0.5.0/3ds_port.3dsx",
-          "size": 17731276
+          "url": "https://github.com/xPsycho999/freeciv3ds/releases/download/v0.6.0/3ds_port.3dsx",
+          "size": 16572016
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-25T17:43:11Z"
+      "updated_at": "2026-12-25T18:33:43Z"
     },
     {
       "id": "vitadbtoo-psp:4360",
@@ -79021,19 +79021,19 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3120164
+          "size": 3120460
         },
         {
           "format": "cia",
           "filename": "isle.cia",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-          "size": 2236352
+          "size": 2236864
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-25T05:29:40Z"
+      "updated_at": "2026-12-25T23:32:56Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -79056,8 +79056,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7252659,
-          "md5": "7b5822c863b176b0bbb21ac6546b33be"
+          "size": 7252657,
+          "md5": "79f04982a3fb3b37a3e744e3368d13b7"
         }
       ],
       "popularity": 0,
@@ -80862,7 +80862,7 @@
       "name": "LME-3",
       "summary": "Updated version of the LME custom firmware by Neur0n.",
       "author": "PSP-Arkfive",
-      "version": "Nightly 2026-12-21",
+      "version": "Nightly 2026-12-25",
       "title_id": null,
       "description": "",
       "requirements": "",
@@ -80875,8 +80875,8 @@
           "format": "zip",
           "filename": "LME-3.zip",
           "url": "https://github.com/PSP-Arkfive/LME-3/releases/download/latest/LME-3.zip",
-          "size": 2317115,
-          "md5": "40d235e2d65c76c6c96909a9c37c7bfc"
+          "size": 2317545,
+          "md5": "3f354c3f0eb41f88929d614fc5a8a472"
         }
       ],
       "popularity": null,
@@ -84119,7 +84119,7 @@
       "name": "M33-8",
       "summary": "Continuation of the M33 custom firmware for several older PSP firmwares.",
       "author": "PSP-Arkfive",
-      "version": "Nightly 2026-12-23",
+      "version": "Nightly 2026-12-25",
       "title_id": null,
       "description": "",
       "requirements": "",
@@ -84132,8 +84132,8 @@
           "format": "zip",
           "filename": "M33-8.zip",
           "url": "https://github.com/PSP-Arkfive/M33-8/releases/download/latest/M33-8.zip",
-          "size": 1377095,
-          "md5": "c2d25cdc328362202e641f079585d219"
+          "size": 1377328,
+          "md5": "f589afed98ad842aa0bfa340bd94bd6e"
         }
       ],
       "popularity": null,
@@ -119932,7 +119932,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 6459,
+      "popularity": 6564,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -119959,7 +119959,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 361,
+      "popularity": 371,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -120517,6 +120517,32 @@
       "updated_at": "2026-09-05T16:40:09+08:00"
     },
     {
+      "id": "ps5-payloads-atlas:ps5_litejb_v1.0.3.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "PS5-LiteJB",
+      "summary": "100% Offline PS5 homescreen WebKit autoloader (3.00–13.60) with Wobkot Relapse, Poops fallback & Payload Manager",
+      "author": "",
+      "version": "v1.0.3",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/edigax/ps5-litejb",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5_litejb_v1.0.3.elf",
+          "url": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0.3/PS5_LiteJB_v1.0.3.elf",
+          "sha256": "b58684ee7e72b81f8da25c0c2ed80276c3f07bfab84722df306085463e48b302"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-10T22:34:18+08:00"
+    },
+    {
       "id": "ps5-payloads-atlas:lz4-compression.elf",
       "platforms": [
         "ps5"
@@ -120933,30 +120959,30 @@
       "updated_at": "2026-08-31T19:42:15+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5debug-ng_v1.3.3.elf",
+      "id": "ps5-payloads-atlas:ps5debug-ng_v1.3.4.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5debug-NG",
       "summary": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3.",
       "author": "",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/pharaoh2k/ps5debug-ng",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5debug-ng_v1.3.3.elf",
-          "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf",
-          "sha256": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c"
+          "filename": "ps5debug-ng_v1.3.4.elf",
+          "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf",
+          "sha256": "befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-30T03:50:21+08:00"
+      "updated_at": "2026-12-25T22:40:23+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5diag.elf",
@@ -121068,30 +121094,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-14.0.3.elf",
+      "id": "ps5-payloads-atlas:ps5upload-14.0.6.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v14.0.3",
+      "version": "v14.0.6",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-14.0.3.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf",
-          "sha256": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee"
+          "filename": "ps5upload-14.0.6.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.6/ps5upload-14.0.6.elf",
+          "sha256": "972e0ab14e104f0af567368d742df1a92beefc56b9f6c97e782603f1c9c94683"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-25T18:24:10+08:00"
+      "updated_at": "2026-12-26T09:40:39+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -135919,7 +135945,7 @@
       "name": "PSWloader",
       "summary": "Native Windows 11 on PS5",
       "author": "",
-      "version": "v1.4.13",
+      "version": "v1.4.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/mr-native/pswloader",
@@ -135927,15 +135953,15 @@
         {
           "format": "elf",
           "filename": "pswloader.elf",
-          "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.13/PSWloader.elf",
-          "sha256": "6e3d384c953fafff71cdf75c38e0a8e88e4abebbef40a6a26ec493be83abdc3e"
+          "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.2/PSWloader.elf",
+          "sha256": "2769ffdbc174538449909019febe6882cabbcd72880028e797659a0ada123ae6"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-25T18:58:41+08:00"
+      "updated_at": "2026-12-26T09:30:30+08:00"
     },
     {
       "id": "vitadbtoo-psp:3671",
@@ -176860,7 +176886,7 @@
       "name": "Tougelike",
       "summary": "Night racing roguelike on Japanese mountain roads.",
       "author": "noeljustin",
-      "version": "v0.1.74",
+      "version": "v0.1.75",
       "license": "Other",
       "icon_url": "https://raw.githubusercontent.com/njlent/tougelike-3ds-pub/main/assets/icon.png",
       "release_url": "https://github.com/njlent/tougelike-3ds-pub/releases",
@@ -176868,20 +176894,20 @@
         {
           "format": "3dsx",
           "filename": "tougelike.3dsx",
-          "url": "https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.74/tougelike.3dsx",
-          "size": 52628516
+          "url": "https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.75/tougelike.3dsx",
+          "size": 52748956
         },
         {
           "format": "cia",
           "filename": "tougelike.cia",
-          "url": "https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.74/tougelike.cia",
-          "size": 52777920
+          "url": "https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.75/tougelike.cia",
+          "size": 52868032
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-30T20:58:27Z"
+      "updated_at": "2026-12-25T22:05:13Z"
     },
     {
       "id": "vitadbtoo-vita:5268",
@@ -185273,30 +185299,30 @@
       "updated_at": "2026-12-24T13:03:31+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:vicetuner_v2.4.3.elf",
+      "id": "ps5-payloads-atlas:vicetuner_v2.4.3b.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ViceTuner",
       "summary": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "author": "",
-      "version": "v2.4.3",
+      "version": "v2.4.3b",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/hsgod/vicetuner",
       "downloads": [
         {
           "format": "elf",
-          "filename": "vicetuner_v2.4.3.elf",
-          "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3/ViceTuner_v2.4.3.elf",
-          "sha256": "e7cfd703ef79a46252d6184a931cb7ea09fa65ca4f03d6ea2d1c8a5301a9057c"
+          "filename": "vicetuner_v2.4.3b.elf",
+          "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
+          "sha256": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-25T18:27:42+08:00"
+      "updated_at": "2026-12-26T00:11:05+08:00"
     },
     {
       "id": "vitadbtoo-vita:541",
@@ -191888,8 +191914,8 @@
           "format": "vpk",
           "filename": "VitaWoW.vpk",
           "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
-          "size": 14278580,
-          "md5": "bfca2024e934e4bafbad72b9f831515b"
+          "size": 14416912,
+          "md5": "2f8f86addbc5f81d3ea26f0b657ec18f"
         }
       ],
       "popularity": 0,
@@ -203979,30 +204005,30 @@
       "updated_at": "2026-12-22"
     },
     {
-      "id": "ps5-payloads-atlas:zftpd-ps5-zhttp-v1.7.2.elf",
+      "id": "ps5-payloads-atlas:zftpd-ps5-zhttp-v1.8.0.elf",
       "platforms": [
         "ps5"
       ],
       "name": "zftpd",
       "summary": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
       "author": "",
-      "version": "1.7.2",
+      "version": "v1.8.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/seregonwar/zftpd",
       "downloads": [
         {
           "format": "elf",
-          "filename": "zftpd-ps5-zhttp-v1.7.2.elf",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
-          "sha256": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb"
+          "filename": "zftpd-ps5-zhttp-v1.8.0.elf",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf",
+          "sha256": "591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-25T05:18:15+08:00"
+      "updated_at": "2026-12-26T08:03:02+08:00"
     },
     {
       "id": "vitadbtoo-vita:731",
