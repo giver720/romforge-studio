@@ -16257,7 +16257,7 @@
       "name": "BFpilot",
       "summary": "Lightweight PS5 file manager | browser based",
       "author": "",
-      "version": "v0.5.1",
+      "version": "v0.5.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/itsblurf/bfpilot",
@@ -16265,15 +16265,15 @@
         {
           "format": "elf",
           "filename": "bfpilot.elf",
-          "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf",
-          "sha256": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56"
+          "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.2/bfpilot.elf",
+          "sha256": "de742a41ce2ead97e3648345e77fcffe9860aeb9b28e6cd1102eabd5513058cf"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-22T04:58:41+08:00"
+      "updated_at": "2026-12-27T00:33:54+08:00"
     },
     {
       "id": "ps5-payloads-atlas:bfplayer-standalone.elf",
@@ -17170,6 +17170,37 @@
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
       "updated_at": "2016-02-25T20:42:30Z"
+    },
+    {
+      "id": "vitadbtoo-vita:5685",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Blasphemous",
+      "summary": "Port of Blasphemous for PSVita.",
+      "author": "jrefill",
+      "version": "v.0.1.0",
+      "title_id": "BLSR00001",
+      "description": "Port of the PC version of Blasphemous running on Radical, all audio, cutscenes and textures retained. Runs at a target 60 fps.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/1a90b014a86d6d4feb7d609891f35bc146d7fc628a8aa6016ce1daa4c7174539.png",
+      "screenshots": [],
+      "release_url": "https://github.com/jrefill/blasphemous-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "blasphemous.vpk",
+          "url": "https://github.com/jrefill/blasphemous-vita/releases/download/v0.1.0/blasphemous.vpk",
+          "size": 4607173,
+          "md5": "a99fee66491ce8c5720eb5d02f596863"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-26"
     },
     {
       "id": "vitadbtoo-vita:1209",
@@ -39600,6 +39631,37 @@
       "updated_at": "2007-03-14"
     },
     {
+      "id": "vitadbtoo-vita:5686",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Dodonpachi Blissful Death",
+      "summary": "Port of DoDonPachi Blissful Death for PSVita.",
+      "author": "nahucirujano",
+      "version": "v.1.0",
+      "title_id": "DDPD00001",
+      "description": "An unofficial PlayStation Vita port of iOS DoDonPachi Blissful Death (DoDonPachi Dai-Ou-Jou, CAVE, version 1.0.8).\nThe port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. You can play in landscape (YOKO) with physical buttons and side wallpapers, or in portrait (TATE) with the touch screen, just like on the iPhone, or with buttons. It adds an options menu, separate records for every difficulty, an optional Unlock All, the arcade board's speed, and support for the Xbox 360 Stereo and Arrange soundtracks from your own disc.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: iOS",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/b0c514a2c9a0213b7c48a7117d4fb59893e64bfe273c7e9150dfd2a37f684090.png",
+      "screenshots": [],
+      "release_url": "https://github.com/nahucirujano/daioujou-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "DoDonPachiBlissfulDeath_1.0.vpk",
+          "url": "https://github.com/nahucirujano/daioujou-vita/releases/download/v1.0/DoDonPachiBlissfulDeath_1.0.vpk",
+          "size": 27276181,
+          "md5": "5139a3f91430e1027c489a1e53ecbaf5"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-26"
+    },
+    {
       "id": "vitadbtoo-psp:4253",
       "platforms": [
         "psp"
@@ -41496,6 +41558,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-12-22"
+    },
+    {
+      "id": "vitadbtoo-vita:5680",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Driver PL Vita",
+      "summary": "Port of Driver: Parallel Lines for PSVita.",
+      "author": "chazzarchibald-ops",
+      "version": "v.0.9",
+      "title_id": "DPLR00001",
+      "description": "A native PS Vita port of the Xbox version of Driver: Parallel Lines (2006). It is not an emulator: the game's program was statically recompiled for the Vita's processor and given a new renderer written on GXM, along with new sound and input code. Many of the slowest functions were then rewritten by hand.",
+      "requirements": "- libshacccg.suprx\n- CapUnlocker.skprx\n- Game Data Files: Xbox",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/1df75e4f6cf56f73604055bb7b4e89c2dd34cc1c275b44e2dc90da91168ecc55.png",
+      "screenshots": [],
+      "release_url": "https://github.com/chazzarchibald-ops/driver-pl-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "driver-pl-vita-0.9.vpk",
+          "url": "https://github.com/chazzarchibald-ops/driver-pl-vita/releases/download/v0.9/driver-pl-vita-0.9.vpk",
+          "size": 22104465,
+          "md5": "3ce5d4e08146445ae7033f4922850e2c"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-26"
     },
     {
       "id": "vitadbtoo-vita:5155",
@@ -52502,6 +52595,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2023-01-01"
+    },
+    {
+      "id": "vitadbtoo-vita:5687",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "FNaF Sister Location",
+      "summary": "Port of FNaF Sister Location for PSVita.",
+      "author": "noxgp",
+      "version": "v.1.0.0",
+      "title_id": "FNSL00001",
+      "description": "An unofficial port of Five Nights at Freddy's: Sister Location (Android version 2.0.6). The port is not an emulator or a so_loader wrapper: it uses a Clickteam Fusion runtime written from scratch in C++ with SDL2, the same engine as the FNaF 2, 3 and 4 Vita ports. The runtime loads the original game data from the Android APK and runs the game's events, animations, movements, collisions and extensions natively. Graphics are converted to GPU texture formats at the Vita's resolution and streamed per scene, and audio is played through a custom mixer.\nThe port includes all nights, the Custom Night, the minigames, cutscenes, Extras and Options. It keeps the original 16:9 presentation with the panorama and perspective effects, supports the game's subtitles and blueprint texts, and is played with the touch screen, like on Android. Physical buttons are mapped for looking around and for the on-screen joystick. No game files are included; the game data is made from the user's own copy of the Android APK with the included data tool.",
+      "requirements": "- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/f68f1be10e7cba72585f4728af487eb3032bca2473aae729fcb5d2187311f211.png",
+      "screenshots": [],
+      "release_url": "https://github.com/noxgp/fnafSL_ps_vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "FNaFSL_Vita_v1.0.0.vpk",
+          "url": "https://github.com/noxgp/fnafSL_ps_vita/releases/download/v1.0.0/FNaFSL_Vita_v1.0.0.vpk",
+          "size": 2256117,
+          "md5": "2b80c674018972dbdf07b71da04480de"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-26"
     },
     {
       "id": "vitadbtoo-vita:5351",
@@ -63744,7 +63868,7 @@
       "name": "Haul",
       "summary": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use. brewology forum: dang3rzone",
       "author": "",
-      "version": "v2.4.2",
+      "version": "v2.4.3",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/dang3rzone/haul",
@@ -63752,15 +63876,15 @@
         {
           "format": "elf",
           "filename": "haul.elf",
-          "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.4.2/haul.elf",
-          "sha256": "8967258fd0b5dccecc8c16126179a649dfe43e7bca6ebc948f5978b6bc7b7b61"
+          "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.4.3/haul.elf",
+          "sha256": "d3664dd79c0c3e074773dc01134643a77c9242068b7a01e8d1cd4b0813125bea"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-22T20:45:18+08:00"
+      "updated_at": "2026-12-27T03:08:37+08:00"
     },
     {
       "id": "vitadbtoo-vita:5331",
@@ -64941,6 +65065,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-10-04"
+    },
+    {
+      "id": "vitadbtoo-vita:5683",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Hemaris",
+      "summary": "A native PS Vita client for Colibri Social, a discord like chat app.",
+      "author": "kandake.africa",
+      "version": "v.0.3.2",
+      "title_id": "PA9DB4E74",
+      "description": "A native PS Vita client for Colibri Social, the discord like AT Protocol chat app. Sign in with your Atmosphere account via user/password on the login screen.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/aa974ec272ca61318ea3547dd50f4d1de7233b333ebb897b291f5c2c2b08ecb5.png",
+      "screenshots": [],
+      "release_url": "https://tangled.org/kandake.africa/Hemaris",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2188-hemaris.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2188-hemaris.vpk",
+          "size": 4911574,
+          "md5": "1bb737e5899bd96dd09e9d1e3c0fb46f"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-26"
     },
     {
       "id": "vitadbtoo-vita:130",
@@ -67827,6 +67982,37 @@
       "updated_at": "2026-08-14"
     },
     {
+      "id": "vitadbtoo-vita:5679",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "I Misteri di Capri 2",
+      "summary": "Port of I Misteri di Capri 2 for PSVita.",
+      "author": "Rinnegatamante",
+      "version": "v.1.0",
+      "title_id": "CAPRI0001",
+      "description": "Port of I Misteri di Capri 2 - The Capri Connection for PSVita, the point and click adventure set between Capri, Naples and the Amalfi Coast. The port runs the original game code through an x86 interpreter, on top of a reimplementation of the Visual Basic 6 runtime.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/8755180c13d742a0da0d0e12f7e819fc2d9f9fb7254676a4b0a7321e08bdc74d.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Rinnegatamante/capri2-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "capri.vpk",
+          "url": "https://github.com/Rinnegatamante/capri2-vita/releases/download/v.1.0/capri.vpk",
+          "size": 1549019,
+          "md5": "a85dabb3f8f17c5ba6e0004b49e8bb16"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-26"
+    },
+    {
       "id": "vitadbtoo-vita:1045",
       "platforms": [
         "psvita"
@@ -69396,6 +69582,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-12-24"
+    },
+    {
+      "id": "vitadbtoo-vita:5681",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Infinity Blade Vita",
+      "summary": "Port of Infinity Blade for PSVita.",
+      "author": "rodingley",
+      "version": "v.1.02",
+      "title_id": "INFB00001",
+      "description": "A port of the first Infinity Blade to the PS Vita. The engine of the Android version runs directly on the console: a loader puts it in memory, gives it the Android functions it expects, and translates its graphics with vitaGL.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/a3fc096116fd3189943e4e9e8c52bbf37db8b7ace70dbb930ba466f8c0303f95.png",
+      "screenshots": [],
+      "release_url": "https://github.com/samicocm12/infinity-blade-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2157-InfinityBlade.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2157-InfinityBlade.vpk",
+          "size": 2417438,
+          "md5": "7092a8b65d2dd4537938a18a3f947a62"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-26"
     },
     {
       "id": "vitadbtoo-psp:923",
@@ -79021,7 +79238,7 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3120460
+          "size": 3120588
         },
         {
           "format": "cia",
@@ -79033,7 +79250,7 @@
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-25T23:32:56Z"
+      "updated_at": "2026-12-26T17:50:41Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -104235,6 +104452,37 @@
       "updated_at": "2011-03-21"
     },
     {
+      "id": "vitadbtoo-vita:5682",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Okabe 2004 Vita",
+      "summary": "Port of Obake for PSVita.",
+      "author": "ZehetpowerSutdios",
+      "version": "v.1.0",
+      "title_id": "OBAK02004",
+      "description": "Originally released in Japan in 2004, Obake returns 22 years later with an English translation and a PlayStation Vita port.\nThe goal of this project is to preserve the original game and make it accessible to a new generation of players while staying faithful to the original experience.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/db750dbbd2184b0ebf24bdf7007318eca4f5dd11be1ae68e70c980cb0b3be4f2.png",
+      "screenshots": [],
+      "release_url": "https://zehetpowerstudios.itch.io/obake-psvita",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2192-Obakepsvitaport.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2192-Obakepsvitaport.vpk",
+          "size": 103067473,
+          "md5": "8d4ed9b2eb49cc7e0ca1d3d081169087"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-26"
+    },
+    {
       "id": "vitadbtoo-psp:2987",
       "platforms": [
         "psp"
@@ -119958,7 +120206,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 6628,
+      "popularity": 6740,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -119985,7 +120233,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 376,
+      "popularity": 383,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -120281,6 +120529,32 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2026-12-04T09:44:33+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5-dualsense-overlay-v1.0.1.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-dualsense-overlay",
+      "summary": "On-screen DualSense controller overlay for a PS5 running homebrew. GPL-3.0 derivative of Common FPS for PS5.",
+      "author": "",
+      "version": "v1.0.1",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/erickdavestech/ps5-dualsense-overlay",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5-dualsense-overlay-v1.0.1.elf",
+          "url": "https://github.com/erickdavestech/ps5-dualsense-overlay/releases/download/v1.0.1/ps5-dualsense-overlay-v1.0.1.elf",
+          "sha256": "3790c590088b275a8d803c7c46394af6c7e0d8ede2546c0507a05a246fbf9747"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-10-04T22:53:02+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-dump-forge-0.7.2-ps5.elf",
@@ -121120,30 +121394,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-14.0.8.elf",
+      "id": "ps5-payloads-atlas:ps5upload-14.0.10.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v14.0.8",
+      "version": "v14.0.10",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-14.0.8.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/ps5upload-14.0.8.elf",
-          "sha256": "352eb6e6d003a365ccead2773c7a8f71da9d47f72b91ff3a8ccbe300a7ca6a4d"
+          "filename": "ps5upload-14.0.10.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf",
+          "sha256": "9d3048c8c164bdda3e18fc3e1d776f8ed5da17512f422fa9e91d1ab6f71ec08b"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-26T17:37:06+08:00"
+      "updated_at": "2026-12-27T00:30:47+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -135971,7 +136245,7 @@
       "name": "PSWloader",
       "summary": "Native Windows 11 on PS5",
       "author": "",
-      "version": "v1.4.2",
+      "version": "v1.4.22",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/mr-native/pswloader",
@@ -135979,15 +136253,15 @@
         {
           "format": "elf",
           "filename": "pswloader.elf",
-          "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.2/PSWloader.elf",
-          "sha256": "2769ffdbc174538449909019febe6882cabbcd72880028e797659a0ada123ae6"
+          "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.22/PSWloader.elf",
+          "sha256": "c42aed850f0d9af3c0dfb6fd0c4dd814d8f2018b55a68548a18f6df4301e334f"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-26T09:30:30+08:00"
+      "updated_at": "2026-12-27T03:26:56+08:00"
     },
     {
       "id": "vitadbtoo-psp:3671",
@@ -140276,6 +140550,37 @@
       "updated_at": "2007-01-01"
     },
     {
+      "id": "vitadbtoo-vita:5684",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Recettear",
+      "summary": "Port of Recettear: An Item Shop's Tale for PSVita.",
+      "author": "Tolstovku",
+      "version": "v.1.0",
+      "title_id": "VSBT00001",
+      "description": "Recettear-Vita is a native PS Vita port of Recettear: An Item Shop's Tale. It is based on OpenRecet, an open-source reimplementation of the game's engine in C, with a renderer, sound, controls and loading written for the PS Vita.\nIt covers the shop, the town and its guilds, the dungeons, all eight adventurers, New Game+, Endless Mode, Survival and Boss Rush. The shop and the dungeons are drawn in widescreen at 960x544. The title, the town map, the guilds and some story scenes keep the 4:3 picture of the original. The game runs at about 60 frames per second at the normal clock speed. The texts show the Vita's button names.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/59fc603a612f0173ff65a9db020b8ea31ba8c3a321bac35a2cf19ebbfcea0777.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Tolstovku/recettear-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Recettear-Vita.vpk",
+          "url": "https://github.com/Tolstovku/recettear-vita/releases/download/v1.0/Recettear-Vita.vpk",
+          "size": 2452645,
+          "md5": "96e8577ffee60eff36ff5979e93ec785"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-26"
+    },
+    {
       "id": "vitadbtoo-vita:5376",
       "platforms": [
         "psvita"
@@ -140314,7 +140619,7 @@
       "name": "RecompStore",
       "summary": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
       "author": "",
-      "version": "v4.0.1",
+      "version": "v4.0.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/elripalda/recompstore",
@@ -140322,15 +140627,15 @@
         {
           "format": "elf",
           "filename": "recompstore-installer.elf",
-          "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.1/RecompStore-Installer.elf",
-          "sha256": "d08a3375eff2996525dc0ab89a21bee605d479c640d9a3780998a91d995c9a09"
+          "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.2/RecompStore-Installer.elf",
+          "sha256": "51e4b18cd0f1de0cb9466484c1254b73b4070dca1866a7e36338632ddf006756"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-26T18:31:07+08:00"
+      "updated_at": "2026-12-27T02:57:12+08:00"
     },
     {
       "id": "vitadbtoo-psp:4452",
@@ -152015,6 +152320,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-12-23"
+    },
+    {
+      "id": "vitadbtoo-vita:5678",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Silent Hill - The Escape",
+      "summary": "Port of Silent Hill: The Escape (3D)",
+      "author": "LokiDSx",
+      "version": "v.1.1.1",
+      "title_id": "ESCA00001",
+      "description": "Silent Hill: The Escape (3D) is an unofficial PS Vita port of Konami's mobile first-person survival horror shooter",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/0292bf58f342cf620f7e292b69b7ceff00de46c89a567c90252ae8a0e3dae34f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "silent_hill_escape.vpk",
+          "url": "https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases/download/vita-1.1.1/silent_hill_escape.vpk",
+          "size": 842533,
+          "md5": "8650c07709cc2ece3585013c7a0998b2"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-26"
     },
     {
       "id": "vitadbtoo-vita:5657",
@@ -185306,7 +185642,7 @@
       "name": "ViceHUD-Native",
       "summary": "",
       "author": "",
-      "version": "v0.10.1",
+      "version": "v0.10.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/vyouweiyou/vicehud-native",
@@ -185314,15 +185650,15 @@
         {
           "format": "elf",
           "filename": "vicehud-native.elf",
-          "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.10.1/ViceHUD-Native.elf",
-          "sha256": "a915c7846c54f8b2a30d18a9b2404e88c5a559e0abe5c33371939aaefb136904"
+          "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.10.2/ViceHUD-Native.elf",
+          "sha256": "ca346b84bd9d5f490cb7e515d4b31972a08e6f2b0173ce22e5185c6ff378cd6f"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-26T16:46:01+08:00"
+      "updated_at": "2026-12-26T21:25:24+08:00"
     },
     {
       "id": "ps5-payloads-atlas:vicetuner_v2.4.3b.elf",
@@ -191940,8 +192276,8 @@
           "format": "vpk",
           "filename": "VitaWoW.vpk",
           "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
-          "size": 14478410,
-          "md5": "be770c93d1dad3a46921a7fbf1d0bb67"
+          "size": 14533652,
+          "md5": "184ef9c448826dc2add454014a1f3a78"
         }
       ],
       "popularity": 0,
@@ -192769,7 +193105,7 @@
       "name": "VN3DS",
       "summary": "Visual novel player for Nintendo 3DS: plays VNDS novels from DS, PS Vita (incl. Higurashi) and Android ports, with stereoscopic 3D.",
       "author": "Pedro8b",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "license": "GNU General Public License v3.0",
       "icon_url": "https://raw.githubusercontent.com/Pedro8b/VN3DS/main/icon.png",
       "release_url": "https://github.com/Pedro8b/VN3DS/releases",
@@ -192777,20 +193113,20 @@
         {
           "format": "3dsx",
           "filename": "VN3DS.3dsx",
-          "url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.3dsx",
-          "size": 2090168
+          "url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.1.0/VN3DS.3dsx",
+          "size": 2930532
         },
         {
           "format": "cia",
           "filename": "VN3DS.cia",
-          "url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.cia",
-          "size": 2253760
+          "url": "https://github.com/Pedro8b/VN3DS/releases/download/v1.1.0/VN3DS.cia",
+          "size": 3089344
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-10-07T18:49:42Z"
+      "updated_at": "2026-12-26T12:16:50Z"
     },
     {
       "id": "vitadbtoo-psp:3456",
@@ -204031,30 +204367,30 @@
       "updated_at": "2026-12-22"
     },
     {
-      "id": "ps5-payloads-atlas:zftpd-ps5-zhttp-v1.8.1.elf",
+      "id": "ps5-payloads-atlas:zftpd-ps5-zhttp-v1.9.0-beta.elf",
       "platforms": [
         "ps5"
       ],
       "name": "zftpd",
       "summary": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
       "author": "",
-      "version": "v1.8.1",
+      "version": "v1.9.0-beta",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/seregonwar/zftpd",
       "downloads": [
         {
           "format": "elf",
-          "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
-          "sha256": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269"
+          "filename": "zftpd-ps5-zhttp-v1.9.0-beta.elf",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
+          "sha256": "902f46a9593dcd3ed3b2531ef192dc03b1d2aef8d810b68f424ba43104742382"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-26T19:22:28+08:00"
+      "updated_at": "2026-12-26T20:17:37+08:00"
     },
     {
       "id": "vitadbtoo-vita:731",
