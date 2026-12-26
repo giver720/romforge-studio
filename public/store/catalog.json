@@ -101894,6 +101894,32 @@
       "updated_at": "2026-10-02T08:58:43+08:00"
     },
     {
+      "id": "ps5-payloads-atlas:np-fake-signin-2.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "np-fake-signin",
+      "summary": "Sets PSN state to \"signed in\" on PS4/PS5",
+      "author": "",
+      "version": "v1.5",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/earthonion/np-fake-signin",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "np-fake-signin-2.elf",
+          "url": "https://github.com/earthonion/np-fake-signin/releases/download/v1.5/np-fake-signin-ps5.elf",
+          "sha256": "6033b233b5b8441f4a4271b20333e58251f8c58d8dc4fd4ec557cfc9ce0ba15b"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-25T10:41:53+08:00"
+    },
+    {
       "id": "vitadbtoo-psp:3821",
       "platforms": [
         "psp"
@@ -118219,30 +118245,30 @@
       "updated_at": "2026-11-11"
     },
     {
-      "id": "ps5-payloads-atlas:prefbar_v0.4.1.elf",
+      "id": "ps5-payloads-atlas:prefbar_v0.4.2.elf",
       "platforms": [
         "ps5"
       ],
       "name": "PrefBar",
       "summary": "Standalone PS5 Performance Overlay",
       "author": "",
-      "version": "v0.4.1",
+      "version": "v0.4.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/x1nons/prefbar",
       "downloads": [
         {
           "format": "elf",
-          "filename": "prefbar_v0.4.1.elf",
-          "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
-          "sha256": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf"
+          "filename": "prefbar_v0.4.2.elf",
+          "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf",
+          "sha256": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-25T05:44:40+08:00"
+      "updated_at": "2026-12-26T19:17:06+08:00"
     },
     {
       "id": "vitadbtoo-vita:777",
@@ -119932,7 +119958,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 6564,
+      "popularity": 6628,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -119959,7 +119985,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 371,
+      "popularity": 376,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -120569,30 +120595,30 @@
       "updated_at": "2026-12-17T04:19:38+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:patchdl_0.3.18.elf",
+      "id": "ps5-payloads-atlas:patchdl_0.3.19.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-patchdl",
       "summary": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
       "author": "",
-      "version": "v0.3.18",
+      "version": "v0.3.19",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/knutwurst/ps5-patchdl",
       "downloads": [
         {
           "format": "elf",
-          "filename": "patchdl_0.3.18.elf",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
-          "sha256": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560"
+          "filename": "patchdl_0.3.19.elf",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf",
+          "sha256": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-21T16:52:09+08:00"
+      "updated_at": "2026-12-26T16:32:30+08:00"
     },
     {
       "id": "ps5-payloads-atlas:pldmgr_v0.6.6.elf",
@@ -121094,30 +121120,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-14.0.6.elf",
+      "id": "ps5-payloads-atlas:ps5upload-14.0.8.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v14.0.6",
+      "version": "v14.0.8",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-14.0.6.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.6/ps5upload-14.0.6.elf",
-          "sha256": "972e0ab14e104f0af567368d742df1a92beefc56b9f6c97e782603f1c9c94683"
+          "filename": "ps5upload-14.0.8.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/ps5upload-14.0.8.elf",
+          "sha256": "352eb6e6d003a365ccead2773c7a8f71da9d47f72b91ff3a8ccbe300a7ca6a4d"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-26T09:40:39+08:00"
+      "updated_at": "2026-12-26T17:37:06+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -140288,7 +140314,7 @@
       "name": "RecompStore",
       "summary": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
       "author": "",
-      "version": "v4.0.0",
+      "version": "v4.0.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/elripalda/recompstore",
@@ -140296,15 +140322,15 @@
         {
           "format": "elf",
           "filename": "recompstore-installer.elf",
-          "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.0/RecompStore-Installer.elf",
-          "sha256": "303147da8ba5483538c870b206cfe0bf4cb0c82974a5afc88e630f614cd42745"
+          "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.1/RecompStore-Installer.elf",
+          "sha256": "d08a3375eff2996525dc0ab89a21bee605d479c640d9a3780998a91d995c9a09"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-23T13:37:09+08:00"
+      "updated_at": "2026-12-26T18:31:07+08:00"
     },
     {
       "id": "vitadbtoo-psp:4452",
@@ -185273,30 +185299,30 @@
       "updated_at": "2023-02-11T20:33:51Z"
     },
     {
-      "id": "ps5-payloads-atlas:vicehud-native_v1.1.42.elf",
+      "id": "ps5-payloads-atlas:vicehud-native.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ViceHUD-Native",
-      "summary": "PS5 GTA VI 字幕与 HUD 增强插件（业务本体 vyouweiyou，优化修改 鱼加面）",
+      "summary": "",
       "author": "",
-      "version": "v1.1.42",
+      "version": "v0.10.1",
       "license": null,
       "icon_url": null,
-      "release_url": "https://github.com/a872617/vicehud-native",
+      "release_url": "https://github.com/vyouweiyou/vicehud-native",
       "downloads": [
         {
           "format": "elf",
-          "filename": "vicehud-native_v1.1.42.elf",
-          "url": "https://github.com/a872617/ViceHUD-Native/releases/download/v1.1.42/ViceHUD-Native_v1.1.42.elf",
-          "sha256": "a53c6b90c7ec7ec57cb2dafa00437aa0f0c63331fb95424591534f9506b948bf"
+          "filename": "vicehud-native.elf",
+          "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.10.1/ViceHUD-Native.elf",
+          "sha256": "a915c7846c54f8b2a30d18a9b2404e88c5a559e0abe5c33371939aaefb136904"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-24T13:03:31+08:00"
+      "updated_at": "2026-12-26T16:46:01+08:00"
     },
     {
       "id": "ps5-payloads-atlas:vicetuner_v2.4.3b.elf",
@@ -191914,8 +191940,8 @@
           "format": "vpk",
           "filename": "VitaWoW.vpk",
           "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
-          "size": 14416912,
-          "md5": "2f8f86addbc5f81d3ea26f0b657ec18f"
+          "size": 14478410,
+          "md5": "be770c93d1dad3a46921a7fbf1d0bb67"
         }
       ],
       "popularity": 0,
@@ -194884,30 +194910,30 @@
       "updated_at": "2026-12-16T03:24:40+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:welcomehubactivator-v1.3.0.elf",
+      "id": "ps5-payloads-atlas:welcomehubactivator-v1.4.0.elf",
       "platforms": [
         "ps5"
       ],
       "name": "WelcomeHubActivator",
       "summary": "A PS5 ELF payload that enables the Welcome Hub.",
       "author": "",
-      "version": "v1.3.0",
+      "version": "v1.4.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/ghost1372/welcomehubactivator",
       "downloads": [
         {
           "format": "elf",
-          "filename": "welcomehubactivator-v1.3.0.elf",
-          "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
-          "sha256": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107"
+          "filename": "welcomehubactivator-v1.4.0.elf",
+          "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.4.0/WelcomeHubActivator-v1.4.0.elf",
+          "sha256": "27424ca517d3fa3de37cb54a38e1df406198b0b2b39b5d4be4c23860cc7f6720"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-23T20:00:25+08:00"
+      "updated_at": "2026-12-26T15:43:07+08:00"
     },
     {
       "id": "vitadbtoo-vita:1692",
@@ -200164,7 +200190,7 @@
       "name": "Xash3D-FWGS",
       "summary": "Port of Xash3D-FWGS for PSVITA.",
       "author": "Xash3D-FWGS Team & fgsfdsfgs",
-      "version": "Nightly 2026-12-22",
+      "version": "Nightly 2026-12-26",
       "title_id": "XASH10000",
       "description": "Port of Xash3D-FWGS for PSVITA.\nXash3D-FWGS is an open source re-creation of the GoldSrc engine, a modified Quake Engine running Half-Life, Counter Strike and Team Fortress.\n\nNOTE: Data files are slightly different from vitaXash3D. This means both versions can't be installed at the same time.",
       "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -200177,8 +200203,8 @@
           "format": "zip",
           "filename": "xash3d-fwgs-psvita.7z",
           "url": "https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-psvita.7z",
-          "size": 27992135,
-          "md5": "7e99525efdf24444f7e54799cd8ce0cb"
+          "size": 28014734,
+          "md5": "6159bc4ed5f7f574057e010a5bf51a67"
         },
         {
           "format": "data",
@@ -204005,30 +204031,30 @@
       "updated_at": "2026-12-22"
     },
     {
-      "id": "ps5-payloads-atlas:zftpd-ps5-zhttp-v1.8.0.elf",
+      "id": "ps5-payloads-atlas:zftpd-ps5-zhttp-v1.8.1.elf",
       "platforms": [
         "ps5"
       ],
       "name": "zftpd",
       "summary": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
       "author": "",
-      "version": "v1.8.0",
+      "version": "v1.8.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/seregonwar/zftpd",
       "downloads": [
         {
           "format": "elf",
-          "filename": "zftpd-ps5-zhttp-v1.8.0.elf",
-          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf",
-          "sha256": "591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3"
+          "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
+          "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
+          "sha256": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-26T08:03:02+08:00"
+      "updated_at": "2026-12-26T19:22:28+08:00"
     },
     {
       "id": "vitadbtoo-vita:731",
