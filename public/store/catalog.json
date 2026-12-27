@@ -4175,7 +4175,7 @@
       "author": "wavemotion-dave",
       "version": "4.2",
       "license": "GNU General Public License v2.0",
-      "icon_url": "https://raw.githubusercontent.com/wavemotion-dave/A8DS/main/logo.bmp",
+      "icon_url": "https://db.universal-team.net/assets/images/icons/a8ds.png",
       "release_url": "https://github.com/wavemotion-dave/A8DS/releases",
       "downloads": [
         {
@@ -18392,7 +18392,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-27T01:56:53+00:00"
+      "updated_at": "2026-11-14T00:00:00+00:00"
     },
     {
       "id": "vitadbtoo-psp:2919",
@@ -28620,7 +28620,7 @@
           "format": "3dsx",
           "filename": "ClassiCube-3ds.3dsx",
           "url": "https://cdn.classicube.net/client/latest/ClassiCube-3ds.3dsx",
-          "size": 784356
+          "size": 784416
         },
         {
           "format": "cia",
@@ -29206,7 +29206,7 @@
       "author": "AlekMaul / wavemotion-dave",
       "version": "11.2",
       "license": null,
-      "icon_url": "https://raw.githubusercontent.com/wavemotion-dave/ColecoDS/master/logo.bmp",
+      "icon_url": "https://db.universal-team.net/assets/images/icons/colecods.png",
       "release_url": "https://github.com/wavemotion-dave/ColecoDS/releases",
       "downloads": [
         {
@@ -30825,7 +30825,7 @@
       "author": "Fewnity",
       "version": "1.0.0",
       "license": null,
-      "icon_url": "https://github.com/Fewnity/Counter-Strike-Nintendo-DS/raw/main/Counter-Strike-nds/icon.bmp",
+      "icon_url": "https://db.universal-team.net/assets/images/icons/counter-strike-nintendo-ds.png",
       "release_url": "https://github.com/Fewnity/Counter-Strike-Nintendo-DS/releases",
       "downloads": [
         {
@@ -34781,7 +34781,7 @@
       "author": "N•I•L",
       "version": "0.3",
       "license": null,
-      "icon_url": "https://raw.githubusercontent.com/NotImplementedLife/d-Elusion/master/icon.bmp",
+      "icon_url": "https://db.universal-team.net/assets/images/icons/d-elusion.png",
       "release_url": "https://github.com/NotImplementedLife/d-Elusion/releases",
       "downloads": [
         {
@@ -41842,7 +41842,7 @@
       "author": "Pk11",
       "version": "v1.1.0",
       "license": "The Unlicense",
-      "icon_url": "https://raw.githubusercontent.com/Epicpkmn11/dsi-camera/master/icon.bmp",
+      "icon_url": "https://db.universal-team.net/assets/images/icons/dsi-camera.png",
       "release_url": "https://github.com/Epicpkmn11/dsi-camera/releases",
       "downloads": [
         {
@@ -56671,7 +56671,7 @@
       "author": "Stewmath",
       "version": "v0.5.2",
       "license": "MIT License",
-      "icon_url": "https://raw.githubusercontent.com/Drenn1/GameYob/master/platform/ds/icon.bmp",
+      "icon_url": "https://db.universal-team.net/assets/images/icons/gameyob.png",
       "release_url": "https://github.com/Drenn1/GameYob/releases",
       "downloads": [
         {
@@ -57285,7 +57285,7 @@
       "author": "Gericom",
       "version": "v20200812-131430_6e4ce45",
       "license": null,
-      "icon_url": "https://raw.githubusercontent.com/Gericom/GBARunner2/master/icon.bmp",
+      "icon_url": "https://db.universal-team.net/assets/images/icons/gbarunner2.png",
       "release_url": "https://github.com/Gericom/GBARunner2/releases",
       "downloads": [
         {
@@ -61216,7 +61216,7 @@
       "author": "Garhoogin",
       "version": "v1.0.0.0",
       "license": "BSD 2-Clause \"Simplified\" License",
-      "icon_url": "https://raw.githubusercontent.com/Garhoogin/Gravity/main/icon.bmp",
+      "icon_url": "https://db.universal-team.net/assets/images/icons/gravity.png",
       "release_url": "https://github.com/Garhoogin/Gravity/releases",
       "downloads": [
         {
@@ -74386,6 +74386,32 @@
       "updated_at": "2026-11-11"
     },
     {
+      "id": "ps5-payloads-atlas:aio-activator.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "Kacpers-PS5-Account-Activator",
+      "summary": "All-in-one offline PS5 Account Activator & NP Fake Sign-in payload for firmware 14.00-14.42 (14.23 tested)",
+      "author": "",
+      "version": "v2.1.2-14.23",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/kacperfr/kacpers-ps5-account-activator",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "aio-activator.elf",
+          "url": "https://github.com/KacperFR/Kacpers-PS5-Account-Activator/releases/download/v2.1.2-14.23/AIO-Activator.elf",
+          "sha256": "f0a87e40486e33ef23d738438dc7771081821278bab6807c142d036d42d4dee7"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-24T21:59:17+08:00"
+    },
+    {
       "id": "vitadbtoo-psp:3235",
       "platforms": [
         "psp"
@@ -76262,7 +76288,7 @@
       "author": "rayasticot",
       "version": "v1.0.2",
       "license": null,
-      "icon_url": "https://raw.githubusercontent.com/rayasticot/kirikou/main/icon.bmp",
+      "icon_url": "https://db.universal-team.net/assets/images/icons/kirikou.png",
       "release_url": "https://github.com/rayasticot/kirikou/releases",
       "downloads": [
         {
@@ -79273,8 +79299,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7252950,
-          "md5": "3af418f14a9d612a00dffb575893d9e9"
+          "size": 7252909,
+          "md5": "533ba450f738ebc66f80597edd5d77bd"
         }
       ],
       "popularity": 0,
@@ -100363,7 +100389,7 @@
       "author": "wavemotion-dave",
       "version": "6.4",
       "license": null,
-      "icon_url": "https://raw.githubusercontent.com/wavemotion-dave/NINTV-DS/main/logo.bmp",
+      "icon_url": "https://db.universal-team.net/assets/images/icons/nintellivision.png",
       "release_url": "https://github.com/wavemotion-dave/NINTV-DS/releases",
       "downloads": [
         {
@@ -109879,14 +109905,14 @@
       "author": "Tim 'Mighty Max' Seidel",
       "version": "02012021",
       "license": "BSD 3-Clause \"New\" or \"Revised\" License",
-      "icon_url": "https://raw.githubusercontent.com/DesperateProgrammer/ParkingRampage/main/icon.bmp",
+      "icon_url": "https://db.universal-team.net/assets/images/icons/parkinrampage.png",
       "release_url": "https://github.com/DesperateProgrammer/ParkingRampage",
       "downloads": [
         {
           "format": "nds",
           "filename": "ParkingRampage.nds",
           "url": "https://github.com/DesperateProgrammer/ParkingRampage/raw/main/ParkingRampage.nds",
-          "size": null
+          "size": 691200
         }
       ],
       "source": "Universal-DB",
@@ -120232,7 +120258,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 6797,
+      "popularity": 6853,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -120259,7 +120285,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 393,
+      "popularity": 398,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -121446,30 +121472,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-14.0.10.elf",
+      "id": "ps5-payloads-atlas:ps5upload-14.0.11.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v14.0.10",
+      "version": "v14.0.11",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-14.0.10.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf",
-          "sha256": "9d3048c8c164bdda3e18fc3e1d776f8ed5da17512f422fa9e91d1ab6f71ec08b"
+          "filename": "ps5upload-14.0.11.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/ps5upload-14.0.11.elf",
+          "sha256": "f063c1cc27828f96709243bce369d3c1544353b52f1ad978627dd5fe48f42faa"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-27T00:30:47+08:00"
+      "updated_at": "2026-12-27T20:55:43+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -162909,7 +162935,7 @@
       "author": "AlekMaul / wavemotion-dave",
       "version": "8.5",
       "license": "GNU General Public License v2.0",
-      "icon_url": "https://raw.githubusercontent.com/wavemotion-dave/StellaDS/master/logo.bmp",
+      "icon_url": "https://db.universal-team.net/assets/images/icons/stellads.png",
       "release_url": "https://github.com/wavemotion-dave/StellaDS/releases",
       "downloads": [
         {
@@ -174813,7 +174839,7 @@
       "author": "Jonatan",
       "version": "v3.1",
       "license": "GNU General Public License v3.0",
-      "icon_url": "https://raw.githubusercontent.com/Jonatan6/Tic-Tac-DS/master/icon.bmp",
+      "icon_url": "https://db.universal-team.net/assets/images/icons/tic-tac-ds.png",
       "release_url": "https://github.com/Jonatan6/Tic-Tac-DS/releases",
       "downloads": [
         {
@@ -176087,7 +176113,7 @@
       "name": "TJAP_3DS",
       "summary": "TJAPlayer for 3DS - Music game of the TJA file.",
       "author": "TogeToge & MarioGames",
-      "version": "v2.4.5B",
+      "version": "v2.4.5C",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/LuMariGames/TJAP_3DS/main/resource/icon.png",
       "release_url": "https://github.com/LuMariGames/TJAP_3DS/releases",
@@ -176095,20 +176121,20 @@
         {
           "format": "3dsx",
           "filename": "TJAP_3DS.3dsx",
-          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5B/TJAP_3DS.3dsx",
-          "size": 10304088
+          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5C/TJAP_3DS.3dsx",
+          "size": 10315348
         },
         {
           "format": "cia",
           "filename": "TJAP_3DS.cia",
-          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5B/TJAP_3DS.cia",
-          "size": 10458048
+          "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5C/TJAP_3DS.cia",
+          "size": 10470336
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-15T20:18:28Z"
+      "updated_at": "2026-12-25T06:41:28Z"
     },
     {
       "id": "vitadbtoo-psp:984",
@@ -185719,7 +185745,7 @@
       "name": "ViceHUD-Native",
       "summary": "",
       "author": "",
-      "version": "v0.10.2",
+      "version": "v0.11.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/vyouweiyou/vicehud-native",
@@ -185727,15 +185753,15 @@
         {
           "format": "elf",
           "filename": "vicehud-native.elf",
-          "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.10.2/ViceHUD-Native.elf",
-          "sha256": "ca346b84bd9d5f490cb7e515d4b31972a08e6f2b0173ce22e5185c6ff378cd6f"
+          "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.11.0/ViceHUD-Native.elf",
+          "sha256": "cee540a3340dfa8939417c774c70e7ebd11ac52e719839575e2a2dea6a736c70"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-26T21:25:24+08:00"
+      "updated_at": "2026-12-27T15:35:46+08:00"
     },
     {
       "id": "ps5-payloads-atlas:vicetuner_v2.4.4.elf",
@@ -192353,8 +192379,8 @@
           "format": "vpk",
           "filename": "VitaWoW.vpk",
           "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
-          "size": 14550009,
-          "md5": "ee75e298fa28e15c27034ef2ca21a81b"
+          "size": 14567439,
+          "md5": "de98aaa04599378ff7e9b30c51acb7d4"
         }
       ],
       "popularity": 0,
@@ -195634,7 +195660,7 @@
       "author": "Cavv",
       "version": "v1.0.0",
       "license": null,
-      "icon_url": "https://raw.githubusercontent.com/cavv-dev/WHITE-SPACE-DS/refs/heads/main/icon.bmp",
+      "icon_url": "https://db.universal-team.net/assets/images/icons/white-space-ds.png",
       "release_url": "https://github.com/cavv-dev/WHITE-SPACE-DS/releases",
       "downloads": [
         {
@@ -203195,7 +203221,7 @@
       "name": "YTune",
       "summary": "Best way to use youtube music almost natively on your Ps5",
       "author": "",
-      "version": "v0.2.0",
+      "version": "v0.3.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/tonitsu-oss/ytune",
@@ -203203,15 +203229,15 @@
         {
           "format": "elf",
           "filename": "ytune-app.elf",
-          "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.2.0/ytune-app.elf",
-          "sha256": "9e895679b2d53d9f42d0d7d7cc449d2ed745bf6732964e17a442bdaf9a4ef958"
+          "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.3.2/ytune-app.elf",
+          "sha256": "c901c58d0c9e8e3e403ce3439af546969589b1afb9e26a7dd0f351ec6a026064"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-26T22:54:37+08:00"
+      "updated_at": "2026-12-27T20:37:18+08:00"
     },
     {
       "id": "open-shop-channel-wii:YGO-DT_DLC_Tool",
