@@ -193,15 +193,15 @@
       "name": "007-First-Light-PS5",
       "summary": "007 First Light online on a jailbroken PS5, with the whole backend inside the payload. No PC needed.",
       "author": "",
-      "version": "v0.4.1",
+      "version": "v0.4.2",
       "license": null,
       "icon_url": null,
-      "release_url": "https://theghostonline.dev/theghostonline/007-first-light-ps5",
+      "release_url": "https://github.com/theghostonline1/007-first-light-ps5",
       "downloads": [
         {
           "format": "elf",
           "filename": "bond-server-0.4.1.elf",
-          "url": "https://theghostonline.dev/theghostonline/007-First-Light-PS5/releases/download/v0.4.1/bond-server-0.4.1.elf",
+          "url": "https://github.com/theghostonline1/007-First-Light-PS5/releases/download/v0.4.2/bond-server-0.4.1.elf",
           "sha256": "0bc2ba558cc7adfb2d0bd69e268c12125bacb3d2cfe9c7722e01d54da5eca60a"
         }
       ],
@@ -209,7 +209,7 @@
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-11-16T15:56:43+08:00"
+      "updated_at": "2026-12-28T01:00:18+08:00"
     },
     {
       "id": "vitadbtoo-psp:4457",
@@ -2840,7 +2840,7 @@
       "name": "3dslibris",
       "summary": "An ebook and manga reader for Nintendo 3DS",
       "author": "Rigle",
-      "version": "v4.1.3",
+      "version": "v4.2.0",
       "license": "Other",
       "icon_url": "https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/icon-32x32.png",
       "release_url": "https://github.com/RigleGit/3dslibris/releases",
@@ -2848,38 +2848,38 @@
         {
           "format": "3dsx",
           "filename": "3dslibris-debug.3dsx",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris-debug.3dsx",
-          "size": 16277796
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris-debug.3dsx",
+          "size": 16304556
         },
         {
           "format": "cia",
           "filename": "3dslibris-debug.cia",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris-debug.cia",
-          "size": 14672832
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris-debug.cia",
+          "size": 14701504
         },
         {
           "format": "zip",
           "filename": "3dslibris-sdmc.zip",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris-sdmc.zip",
-          "size": 5298918
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris-sdmc.zip",
+          "size": 5328592
         },
         {
           "format": "3dsx",
           "filename": "3dslibris.3dsx",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris.3dsx",
-          "size": 16533304
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris.3dsx",
+          "size": 16594972
         },
         {
           "format": "cia",
           "filename": "3dslibris.cia",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris.cia",
-          "size": 14914496
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris.cia",
+          "size": 14963648
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-25T17:56:00Z"
+      "updated_at": "2026-12-27T14:05:17Z"
     },
     {
       "id": "universal-db:s4ammy/3DSLink",
@@ -8536,6 +8536,37 @@
       "updated_at": "2026-06-06"
     },
     {
+      "id": "vitadbtoo-vita:5708",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Animal Crossing: Wild World",
+      "summary": "Port of Animal Crossing: Wild World for PSVita.",
+      "author": "ayarmz",
+      "version": "v.0.9",
+      "title_id": "ACWW00001",
+      "description": "A native PlayStation Vita port of Animal Crossing: Wild World (Nintendo DS), built on top of 7ucina/acww-decomp.",
+      "requirements": "- libshacccg.suprx\n- CapUnlocker.skprx\n- Game Data Files: NDS",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/2f823b1663d4b70f290b4532c29ab6b83536cc0323e10818c1674a92f8c0120d.png",
+      "screenshots": [],
+      "release_url": "https://github.com/ayarmz/acww-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "acww_vita.vpk",
+          "url": "https://github.com/ayarmz/acww-Vita/releases/download/v0.9/acww_vita.vpk",
+          "size": 4081771,
+          "md5": "2d93ba6d8052e7b3cdafd0953a227444"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
+    },
+    {
       "id": "vitadbtoo-vita:1130",
       "platforms": [
         "psvita"
@@ -11412,6 +11443,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2005-11-21"
+    },
+    {
+      "id": "vitadbtoo-vita:5707",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "AssaultCube",
+      "summary": "Port of AssaultCube for PSVita.",
+      "author": "DDGLyt",
+      "version": "v.0.65",
+      "title_id": "ACVT00001",
+      "description": "AssaultCube is a free multiplayer first-person shooter based on the Cube engine, first released in 2006 and set in realistic environments. This is an unofficial, modified port for the PS Vita, not made or supported by the AssaultCube team.\nIt includes eight maps and five modes: Deathmatch, Team Deathmatch, One Shot One Kill, Capture the Flag and Hunt the Flag. It can be played online on a dedicated server or offline against bots with four difficulty levels. It also features touch screen aiming, optional aim assist and remappable buttons.",
+      "requirements": "- libshacccg.suprx",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/fc6a49880c957676a6355e040a5c13e7846a917ab3dd685b07f2d06d24f86314.png",
+      "screenshots": [],
+      "release_url": "https://github.com/DDGLyt/assaultcube-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "ACVita-v0.65.vpk",
+          "url": "https://github.com/DDGLyt/assaultcube-vita/releases/download/v0.65/ACVita-v0.65.vpk",
+          "size": 37755304,
+          "md5": "7d5489d078b0cce494b05b5f3c5fc95c"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
     },
     {
       "id": "vitadbtoo-vita:1309",
@@ -36261,6 +36323,37 @@
       "updated_at": "2024-03-23"
     },
     {
+      "id": "vitadbtoo-vita:5698",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Dead Estate",
+      "summary": "Port of Dead Estate for PSVita.",
+      "author": "Botarguirix",
+      "version": "v.0.2.6-alpha",
+      "title_id": "DEST00001",
+      "description": "Port of Dead Estate for PSVita.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/26edec8096b6eb914561da5a66ee766f4511faa7a3628794f7d81899ec42044d.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Botarguirix/DeadEstateVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "devita.vpk",
+          "url": "https://github.com/Botarguirix/DeadEstateVita/releases/download/v0.2.6-alpha/devita.vpk",
+          "size": 1780697,
+          "md5": "77a5d8292b77538853cbcde216b2e302"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
+    },
+    {
       "id": "vitadbtoo-vita:791",
       "platforms": [
         "psvita"
@@ -39040,6 +39133,37 @@
       "updated_at": "2026-05-26T00:00:00+00:00"
     },
     {
+      "id": "vitadbtoo-vita:5693",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Disc Room",
+      "summary": "Port of Disc Room for PSVita.",
+      "author": "Botarguirix",
+      "version": "v.0.2.0",
+      "title_id": "DISC00001",
+      "description": "Port of Disc Room for PSVita.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/6614e6f3729a343e87f713cea38a4e014b765a7ba2c7cb460e257c6a9555fb5b.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Botarguirix/DiskRoomVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "DiscRoom.vpk",
+          "url": "https://github.com/Botarguirix/DiskRoomVita/releases/download/v0.2.0/DiscRoom.vpk",
+          "size": 2348609,
+          "md5": "7a6f08845a163b94699c777d367aca05"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
+    },
+    {
       "id": "hbas-wiiu:disc2appWUTPort",
       "platforms": [
         "wiiu"
@@ -39069,6 +39193,37 @@
       "source_url": "https://hb-app.store/wiiu",
       "license_url": null,
       "updated_at": "2025-01-30"
+    },
+    {
+      "id": "vitadbtoo-vita:5699",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Disciples II Reborn",
+      "summary": "Reimplementation of Disciples II engine.",
+      "author": "Rinnegatamante",
+      "version": "v.0.5",
+      "title_id": "DSC2NAT01",
+      "description": "Disciples II Reborn is a brand new engine based on game logic from Gallean, an open-source remake of Disciples II engine, targeting specifically PSVita.\nIt supports Disciples II: Gallean's Return and Disciples II: Rise of the Elves.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/c9a04026e939d50f37c00e20823e8f802f6001d7b179bfea03af75ccff723bc4.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Rinnegatamante/disciples2-reborn/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Disciples2Reborn.vpk",
+          "url": "https://github.com/Rinnegatamante/disciples2-reborn/releases/download/v.0.5/Disciples2Reborn.vpk",
+          "size": 3723568,
+          "md5": "c5e567a58e6b91f5a5c7a9fb544f3d62"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
     },
     {
       "id": "vitadbtoo-psp:3827",
@@ -41161,6 +41316,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": ""
+    },
+    {
+      "id": "vitadbtoo-vita:5694",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Dragon Quest",
+      "summary": "Enhanced port of Dragon Quest for PSVita.",
+      "author": "frangarcj",
+      "version": "v.1.0.0-beta1",
+      "title_id": "DQ1V00001",
+      "description": "Dragon Quest (the 1986 game, from its Android version) running inside the native PS Vita port of Dragon Quest V: the maps, story, texts, monsters, numbers and music of the first game, with the engine, battles, menus and 3D scenery of the fifth. In English.",
+      "requirements": "- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/3852e9c402fdea9148685b42ce9000e1c18a83b7cb6b56ab234824602a3d9d3a.png",
+      "screenshots": [],
+      "release_url": "https://github.com/frangarcj/dq1_vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "DragonQuest.vpk",
+          "url": "https://github.com/frangarcj/dq1_vita/releases/download/v1.0.0-beta1/DragonQuest.vpk",
+          "size": 1509038,
+          "md5": "6c0d7821fdcc45d01a702659925ebd4b"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
     },
     {
       "id": "vitadbtoo-vita:5382",
@@ -49135,7 +49321,7 @@
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote · Wii Remote · Wii Remote · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · SDHC",
       "author": "Tantric",
-      "version": "4.0.6",
+      "version": "4.1.0",
       "title_id": "000100014E3DC7D1",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/fceugx/icon.png",
@@ -49145,14 +49331,14 @@
           "format": "zip",
           "filename": "fceugx.zip",
           "url": "https://hbb1.oscwii.org/api/contents/fceugx/fceugx.zip",
-          "size": 2966553
+          "size": 2947132
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-15T00:00:00+00:00"
+      "updated_at": "2026-12-27T20:32:06+00:00"
     },
     {
       "id": "open-shop-channel-wii:fceugx-channel-installer",
@@ -49845,6 +50031,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-12-25"
+    },
+    {
+      "id": "vitadbtoo-vita:5700",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "FIFA Street 2",
+      "summary": "Port of Fifa Street 2 (Xbox) for PSVita.",
+      "author": "vitarchy",
+      "version": "v.1.0",
+      "title_id": "FIFS00002",
+      "description": "A native PS Vita port of FIFA Street 2 (2006), made by statically recompiling the original Xbox version to ARM with xboxrecomp. It is not an emulator: the game's code runs natively on the Vita, with its graphics, sound, movies and saves rebuilt for the console.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Xbox",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/e3f41d586dcdd3383a640259741ea0b0e8983711d80cc9255bdc1b3bcbbdcbf2.png",
+      "screenshots": [],
+      "release_url": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "fifa-street-2-xbox-vita-1.0.vpk",
+          "url": "https://github.com/vitarchy/fifa-street-2-xbox-vita/releases/download/v1.0/fifa-street-2-xbox-vita-1.0.vpk",
+          "size": 7051307,
+          "md5": "5cf02d754e8b3fd8682dc2544d933133"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
     },
     {
       "id": "vitadbtoo-vita:5350",
@@ -56850,7 +57067,7 @@
       "name": "garlic-worker",
       "summary": "Help decrypt, encrypt, and resign PS4/PS5 saves",
       "author": "",
-      "version": "v1.7.13",
+      "version": "v1.7.15",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/earthonion/garlic-worker",
@@ -56858,15 +57075,15 @@
         {
           "format": "elf",
           "filename": "garlic-worker-ps5.elf",
-          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.13/garlic-worker-ps5.elf",
-          "sha256": "c3f4c3f4a29ddfa9dbb93cd6e925becfa2ee9d69ab606f790e673e7424c928a1"
+          "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.15/garlic-worker-ps5.elf",
+          "sha256": "a59ec19b23f0812ff7b4b444e3206c2f1f9686ac8fb2766138f49cae4f32887a"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-25T10:31:16+08:00"
+      "updated_at": "2026-12-28T02:17:08+08:00"
     },
     {
       "id": "vitadbtoo-psp:2741",
@@ -57886,7 +58103,7 @@
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote · Wii Remote · Wii Remote · Wii Remote · Classic Controller · GameCube Controller · SDHC",
       "author": "Eke-Eke",
-      "version": "1.7.5-2026.09.23",
+      "version": "1.7.5-RC-20261220",
       "title_id": "000100014E22A5FA",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/genplus-gx/icon.png",
@@ -57896,14 +58113,14 @@
           "format": "zip",
           "filename": "genplus-gx.zip",
           "url": "https://hbb1.oscwii.org/api/contents/genplus-gx/genplus-gx.zip",
-          "size": 3113490
+          "size": 11531378
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2024-08-01T00:00:00+00:00"
+      "updated_at": "2026-12-27T20:30:48+00:00"
     },
     {
       "id": "vitadbtoo-vita:158",
@@ -75592,6 +75809,37 @@
       "updated_at": "2018-12-29"
     },
     {
+      "id": "vitadbtoo-vita:5702",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "khReVita",
+      "summary": "Port of Kingdom Hearts Re:coded for PSVita.",
+      "author": "Chimi6",
+      "version": "v.1.3.3",
+      "title_id": "KHRV00001",
+      "description": "Kingdom Hearts Re:coded, running natively on the PS Vita. 60 fps, widescreen, sharper 3D, no emulator. Battery Optimized.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: NDS",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/e8b6243580a600836fede978a0b0f4ed088301bbb638cab0f02fd1ed82d94427.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Chimi6/khrevita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "khrevita.vpk",
+          "url": "https://github.com/Chimi6/khrevita/releases/download/v1.3.3/khrevita.vpk",
+          "size": 2453198,
+          "md5": "7e85fcbf7637a61f69bf85bee9be5928"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
+    },
+    {
       "id": "vitadbtoo-vita:5473",
       "platforms": [
         "psvita"
@@ -77060,7 +77308,7 @@
       "name": "kraken-mount",
       "summary": "Minimalist PS5/PS4 game mounter and Library manager",
       "author": "",
-      "version": "v0.6.3",
+      "version": "v0.6.4",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/quer3q/kraken-mount",
@@ -77068,15 +77316,15 @@
         {
           "format": "elf",
           "filename": "kraken-mount.elf",
-          "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.3/kraken-mount.elf",
-          "sha256": "8c2eb7eeb850a2893e7966996d696d2f6ed1e931a59f4bcee4d769a1efba6778"
+          "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
+          "sha256": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-25T20:11:09+08:00"
+      "updated_at": "2026-12-27T21:34:40+08:00"
     },
     {
       "id": "vitadbtoo-psp:2785",
@@ -79264,19 +79512,19 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3121580
+          "size": 3123212
         },
         {
           "format": "cia",
           "filename": "isle.cia",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-          "size": 2237376
+          "size": 2238400
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-27T02:32:10Z"
+      "updated_at": "2026-12-27T21:49:54Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -79299,8 +79547,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7252909,
-          "md5": "533ba450f738ebc66f80597edd5d77bd"
+          "size": 7255171,
+          "md5": "cf115fb82257a8a1ca516e05ec3b8302"
         }
       ],
       "popularity": 0,
@@ -87313,6 +87561,37 @@
       "updated_at": "2022-07-13"
     },
     {
+      "id": "vitadbtoo-vita:5695",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Maximo",
+      "summary": "Port of Maximo: Ghost of Glory for PSVita.",
+      "author": "frangarcj",
+      "version": "v.0.1.0-beta.1",
+      "title_id": "MAXI00001",
+      "description": "An unofficial native port of the PS2 game (European release, SLES-50703) to the PS Vita, made by static recompilation: the game's own code translated to the Vita's processor, with the graphics, sound and movies done natively. It is not an emulator.",
+      "requirements": "- Game Data Files: PS2",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/9885022ebbe93d6e5246536e0c91782850ca5f2f36ea09953dd2ae8ecc5acc73.png",
+      "screenshots": [],
+      "release_url": "https://github.com/frangarcj/maximo_vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Maximo-Vita.vpk",
+          "url": "https://github.com/frangarcj/maximo_vita/releases/download/v0.1.0-beta.1/Maximo-Vita.vpk",
+          "size": 1059319,
+          "md5": "265b06f998935c04e5f5b367b86b40a3"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
+    },
+    {
       "id": "vitadbtoo-psp:4664",
       "platforms": [
         "psp"
@@ -87681,6 +87960,37 @@
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
       "updated_at": "2019-04-01T01:27:47Z"
+    },
+    {
+      "id": "vitadbtoo-vita:5709",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "MDK Vita",
+      "summary": "Port of MDK for PSVita.",
+      "author": "SuperVitaKDM",
+      "version": "v.2.0.22",
+      "title_id": "MDKR00001",
+      "description": "A free fan port of the 1997 PC game MDK to the PlayStation Vita. It's built on mdk-sdl by Marek Draskaba, with the graphics, sound, buttons and file handling redone for the Vita.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/50ce1bad8f0bf09b3e97596f2fd767f78be0701f01d6ad0f1fc0e3a39aff4595.png",
+      "screenshots": [],
+      "release_url": "https://github.com/SuperVitaKDM/mdk-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "MDK_Vita.vpk",
+          "url": "https://github.com/SuperVitaKDM/mdk-vita/releases/download/v2.0.22/MDK_Vita.vpk",
+          "size": 2651390,
+          "md5": "84f440c41f6d4412f7931743497be9e7"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
     },
     {
       "id": "vitadbtoo-psp:3867",
@@ -97386,7 +97696,7 @@
       "name": "NeoEnabler",
       "summary": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
       "author": "",
-      "version": "v0.8.0",
+      "version": "v0.8.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/gasb07/neoenabler",
@@ -97394,15 +97704,15 @@
         {
           "format": "elf",
           "filename": "neo-manager.elf",
-          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.0/neo-manager.elf",
-          "sha256": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852"
+          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf",
+          "sha256": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-08T13:39:14+08:00"
+      "updated_at": "2026-12-28T01:52:35+08:00"
     },
     {
       "id": "vitadbtoo-psp:2584",
@@ -101005,6 +101315,130 @@
       "updated_at": "2019-04-18"
     },
     {
+      "id": "vitadbtoo-vita:5703",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "No One Lives Forever 2",
+      "summary": "Port of No One Lives Forever 2: A Spy in H.A.R.M.'s Way for PSVita.",
+      "author": "robin994",
+      "version": "v.2/v0.1.0-beta.1",
+      "title_id": "NOLF20000",
+      "description": "No One Lives Forever 2: A Spy in H.A.R.M.'s Way is a first-person shooter by Monolith Productions, first released for PC in 2002. UNITY agent Cate Archer returns to face the criminal organization H.A.R.M. during the Cold War, in locations such as Japan, Siberia, Ohio and Calcutta. Levels can be approached with weapons, stealth or gadgets, and skill points earned along the way improve the character's abilities.\nThis is an unofficial native PS Vita port of the PC version. It runs at 960 Ã— 544 and includes the single player campaign with saves, story scenes, voices and music, with controls adapted to the Vita. The four opening logos can be shown after conversion from the original game files.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/7da20dd2a9f683fc0832833d4203ed0894cab1c1b16521c7c0f5ef2dd8428ae9.png",
+      "screenshots": [],
+      "release_url": "https://github.com/robin994/PSVita-Releases/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "no-one-lives-forever-2-v0.1.0-beta.1.vpk",
+          "url": "https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.1/no-one-lives-forever-2-v0.1.0-beta.1.vpk",
+          "size": 5946264,
+          "md5": "054ab71af804dfa92340efb107a48ee7"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
+    },
+    {
+      "id": "vitadbtoo-vita:5701",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "No One Lives Forever 2",
+      "summary": "Port of I-Ninja for PSVita.",
+      "author": "robin994",
+      "version": "v.2/v0.1.0-beta.1",
+      "title_id": "NOLF20000",
+      "description": "I-Ninja is a 3D action platformer by Argonaut Games, first released in 2003. A young ninja fights the army of Master O-Dor and recovers the Rage Stones. Levels combine sword combat, wall running, rail grinding and platforming with special sections such as piloting a giant robot.\nThis is an unofficial native PS Vita port of the European PlayStation 2 version, made through static recompilation. It runs at 960 Ã— 544 in widescreen, with music, sound effects and saves. A limiter in the options offers 30, 50, 60 FPS or no limit without changing the game speed. The original movies can be shown after conversion from the game disc.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PS2",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/7da20dd2a9f683fc0832833d4203ed0894cab1c1b16521c7c0f5ef2dd8428ae9.png",
+      "screenshots": [],
+      "release_url": "https://github.com/robin994/PSVita-Releases/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "no-one-lives-forever-2-v0.1.0-beta.1.vpk",
+          "url": "https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.1/no-one-lives-forever-2-v0.1.0-beta.1.vpk",
+          "size": 5946264,
+          "md5": "054ab71af804dfa92340efb107a48ee7"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
+    },
+    {
+      "id": "vitadbtoo-vita:5697",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "No One Lives Forever 2",
+      "summary": "Port of Crash Nitro Kart for PSVita.",
+      "author": "robin994",
+      "version": "v.2/v0.1.0-beta.1",
+      "title_id": "NOLF20000",
+      "description": "Crash Nitro Kart is a kart racing game by Vicarious Visions, first released in 2003. Emperor Velo abducts Crash Bandicoot, his friends and his enemies and makes them race for the fate of the Earth. Races take place on thirteen tracks, some with anti-gravity sections that run along walls and ceilings, with weapons and power-ups collected from crates.\nThis is an unofficial native PS Vita port of the European PlayStation 2 version, made through static recompilation. It runs at 960x544 in widescreen and follows the language of the console when the disc has it. A frame rate option offers 30, 50, 60 FPS or no limit without changing the game speed. The original movies can be shown after conversion from the game disc.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PS2",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/7da20dd2a9f683fc0832833d4203ed0894cab1c1b16521c7c0f5ef2dd8428ae9.png",
+      "screenshots": [],
+      "release_url": "https://github.com/robin994/PSVita-Releases/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "no-one-lives-forever-2-v0.1.0-beta.1.vpk",
+          "url": "https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.1/no-one-lives-forever-2-v0.1.0-beta.1.vpk",
+          "size": 5946264,
+          "md5": "054ab71af804dfa92340efb107a48ee7"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
+    },
+    {
+      "id": "vitadbtoo-vita:5690",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "No One Lives Forever 2",
+      "summary": "Port of The Operative: No One Lives Forever for PSVita.",
+      "author": "robin994",
+      "version": "v.2/v0.1.0-beta.1",
+      "title_id": "NOLF20000",
+      "description": "The Operative: No One Lives Forever is a first-person shooter by Monolith Productions, first released for PC in 2000. In the 1960s, Cate Archer, a former thief working for the secret agency UNITY, investigates the criminal organization H.A.R.M. Missions in places such as Morocco, Berlin and Hamburg mix gunfights, stealth and spy gadgets, with a humorous take on the spy films of the period.\nThis is an unofficial native PS Vita port of the PC version. It runs at 960 Ã— 544 and includes the single player campaign with saves, cutscenes, voices and interactive music. The original menus are scaled for the Vita screen, the HUD size and opacity are adjustable, and 2Ã— or 4Ã— antialiasing and a 60 FPS limiter are optional.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/7da20dd2a9f683fc0832833d4203ed0894cab1c1b16521c7c0f5ef2dd8428ae9.png",
+      "screenshots": [],
+      "release_url": "https://github.com/robin994/PSVita-Releases/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "no-one-lives-forever-2-v0.1.0-beta.1.vpk",
+          "url": "https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.1/no-one-lives-forever-2-v0.1.0-beta.1.vpk",
+          "size": 5946264,
+          "md5": "054ab71af804dfa92340efb107a48ee7"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
+    },
+    {
       "id": "vitadbtoo-psp:3102",
       "platforms": [
         "psp"
@@ -102768,23 +103202,23 @@
       "name": "Nuvio-PS5",
       "summary": "Nuvio as a PS5 app, with a native 4K HDR player built for the console's own video hardware.",
       "author": "",
-      "version": "v1.9.1",
+      "version": "v1.9.2",
       "license": null,
       "icon_url": null,
-      "release_url": "https://theghostonline.dev/theghostonline/nuvio-ps5",
+      "release_url": "https://github.com/theghostonline1/nuvio-ps5",
       "downloads": [
         {
           "format": "elf",
           "filename": "nuvio-ps5.elf",
-          "url": "https://theghostonline.dev/theghostonline/Nuvio-PS5/releases/download/v1.9.1/nuvio-ps5.elf",
-          "sha256": "f79777c24c0105af008ea03333ed3090974715fe3cc89790eb1f51808e10d98d"
+          "url": "https://github.com/theghostonline1/Nuvio-PS5/releases/download/v1.9.2/nuvio-ps5.elf",
+          "sha256": "68303080b5054a6c3c4dd983c95a75ea99fac23864c76834fdcd6ad350b2f3d0"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-10-20T08:17:18+08:00"
+      "updated_at": "2026-12-28T00:49:22+08:00"
     },
     {
       "id": "hbas-switch:NXBadApple",
@@ -104178,7 +104612,7 @@
       "name": "Ocarina of Time PSP",
       "summary": "Port of the Ocarina of Time decompilation for PSP.",
       "author": "z2442",
-      "version": "Nightly 2026-12-17",
+      "version": "Nightly 2026-12-27",
       "title_id": "UCJS10041",
       "description": "Port of the Ocarina of Time decompilation for PSP.",
       "requirements": "- Game Data Files: your own Ocarina of Time NTSC 1.0 ROM",
@@ -104191,8 +104625,8 @@
           "format": "zip",
           "filename": "oot-psp-ntsc-1.0.zip",
           "url": "https://github.com/z2442/oot-PSP/releases/download/latest/oot-psp-ntsc-1.0.zip",
-          "size": 2799406,
-          "md5": "cc4d6a8395166a0cf699de65d962d43c"
+          "size": 2802312,
+          "md5": "402ab47468f2e1d1e49a051eb9894827"
         }
       ],
       "popularity": 0,
@@ -106555,6 +106989,37 @@
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
       "updated_at": "2021-04-25"
+    },
+    {
+      "id": "vitadbtoo-vita:5705",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "OpenRCT2",
+      "summary": "Port of OpenRCT2 for PSVita.",
+      "author": "nas-t",
+      "version": "v.0.5.8-vita.1",
+      "title_id": "ORCT00002",
+      "description": "A playable port of OpenRCT2 v0.5.8, the open-source re-implementation of RollerCoaster Tycoon 2.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/47b38f078f93291924369a482c80105d91d593196415512526023aa204b3fddb.png",
+      "screenshots": [],
+      "release_url": "https://github.com/nas-t/OpenRCT2-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "OpenRCT2.vpk",
+          "url": "https://github.com/nas-t/OpenRCT2-Vita/releases/download/v0.5.8-vita.1/OpenRCT2.vpk",
+          "size": 77396960,
+          "md5": "a7d87e621ab4b5b1d69a093f6708b85e"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
     },
     {
       "id": "vitadbtoo-vita:1269",
@@ -111775,6 +112240,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-12-24"
+    },
+    {
+      "id": "vitadbtoo-vita:5691",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Pharaoh Rebirth+",
+      "summary": "Port of Pharaoh Rebirth+ for PSVita.",
+      "author": "Botarguirix",
+      "version": "v.0.8",
+      "title_id": "PHRB00001",
+      "description": "Unofficial port from Pharaoh Rebirth+ (Steam version) to PS Vita. It is a C++ own engine that reads the original data of your copy of the game and interprets its events (Multimedia Fusion 2).",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/163791d74e8296c4fb2db422157752971027bd82f6a012012ebb49b862e1e76d.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Botarguirix/PharaohRebirthVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "PharaohRebirthVita-v0.8.vpk",
+          "url": "https://github.com/Botarguirix/PharaohRebirthVita/releases/download/v0.8/PharaohRebirthVita-v0.8.vpk",
+          "size": 1606805,
+          "md5": "aafa2a940a520a37e19a62c2e5f5d566"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
     },
     {
       "id": "vitadbtoo-psp:1010",
@@ -120258,7 +120754,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 6853,
+      "popularity": 6968,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -120285,7 +120781,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 398,
+      "popularity": 406,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -120609,30 +121105,30 @@
       "updated_at": "2026-10-04T22:53:02+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5-dump-forge-0.7.2-ps5.elf",
+      "id": "ps5-payloads-atlas:ps5-dump-forge-0.7.3-ps5.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-dump-forge",
       "summary": "A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself.",
       "author": "",
-      "version": "v0.7.2",
+      "version": "v0.7.3",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/quer3q/ps5-dump-forge",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5-dump-forge-0.7.2-ps5.elf",
-          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
-          "sha256": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14"
+          "filename": "ps5-dump-forge-0.7.3-ps5.elf",
+          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf",
+          "sha256": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-23T18:30:33+08:00"
+      "updated_at": "2026-12-27T23:38:16+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-exporter.elf",
@@ -120775,12 +121271,12 @@
       "version": "v1.1.2",
       "license": null,
       "icon_url": null,
-      "release_url": "https://theghostonline.dev/theghostonline/ps5-game-updater",
+      "release_url": "https://github.com/theghostonline1/ps5-game-updater",
       "downloads": [
         {
           "format": "elf",
           "filename": "game-updater.elf",
-          "url": "https://theghostonline.dev/theghostonline/PS5-Game-Updater/releases/download/v1.1.2/game-updater.elf",
+          "url": "https://github.com/theghostonline1/PS5-Game-Updater/releases/download/v1.1.2/game-updater.elf",
           "sha256": "3a21c41c901c29536e3e1a303861f8d4000c76957f52ea482eff8220d125759c"
         }
       ],
@@ -120788,7 +121284,7 @@
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-10-28T08:13:46+08:00"
+      "updated_at": "2026-12-12T16:47:41+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-homeassistant.elf",
@@ -120902,23 +121398,23 @@
       "name": "PS5-LZ4-Compression",
       "summary": "Shrink PS5 games on the console itself with LZ4 asset packs and .ffpfsc compression.",
       "author": "",
-      "version": "v1.6.5",
+      "version": "v1.6.6",
       "license": null,
       "icon_url": null,
-      "release_url": "https://theghostonline.dev/theghostonline/ps5-lz4-compression",
+      "release_url": "https://github.com/theghostonline1/ps5-lz4-compression",
       "downloads": [
         {
           "format": "elf",
           "filename": "lz4-compression.elf",
-          "url": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.5/lz4-compression.elf",
-          "sha256": "cf7966e243469ab345bf883802f3774ddbfd343ddf652e92c142f47a0e324b0a"
+          "url": "https://github.com/theghostonline1/PS5-LZ4-Compression/releases/download/v1.6.6/lz4-compression.elf",
+          "sha256": "d4c19c5711b996d1901b72714b8026dbd57c3538e346655289cfb6fd7ddfca1e"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-17T04:19:38+08:00"
+      "updated_at": "2026-12-28T00:43:48+08:00"
     },
     {
       "id": "ps5-payloads-atlas:patchdl_0.3.19.elf",
@@ -121058,7 +121554,7 @@
       "name": "ps5-spotify-card",
       "summary": "Spotify in the PS5's own music card on jailbroken consoles, no PSN needed",
       "author": "",
-      "version": "v0.4.0",
+      "version": "v0.5.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/maksio2019/ps5-spotify-card",
@@ -121066,15 +121562,15 @@
         {
           "format": "elf",
           "filename": "spotify-card.elf",
-          "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.4.0/spotify-card.elf",
-          "sha256": "8f55bf3e5eda71441d3e4f150fad01ead0f256076b6a7d9a05b4f751af5814be"
+          "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.5.0/spotify-card.elf",
+          "sha256": "d941d1b5a50a7594958a1d3a70c17276a8eac2951b58d54d6f2cd1a4b8b5ca7e"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-27T06:07:05+08:00"
+      "updated_at": "2026-12-27T22:38:28+08:00"
     },
     {
       "id": "ps5-payloads-atlas:syslang-zh-hans-v0.3.elf",
@@ -121337,30 +121833,30 @@
       "updated_at": "2026-08-31T19:42:15+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5debug-ng_v1.3.4.elf",
+      "id": "ps5-payloads-atlas:ps5debug-ng_v1.3.5.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5debug-NG",
       "summary": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3.",
       "author": "",
-      "version": "1.3.4",
+      "version": "1.3.5",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/pharaoh2k/ps5debug-ng",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5debug-ng_v1.3.4.elf",
-          "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf",
-          "sha256": "befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d"
+          "filename": "ps5debug-ng_v1.3.5.elf",
+          "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.5/ps5debug-NG_v1.3.5.elf",
+          "sha256": "a71392faca9a02439973f82daac72180f22a1bae1054b6f3d8dae81af22bddf1"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-25T22:40:23+08:00"
+      "updated_at": "2026-12-28T00:12:48+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5diag.elf",
@@ -121472,30 +121968,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-14.0.11.elf",
+      "id": "ps5-payloads-atlas:ps5upload-14.0.12.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v14.0.11",
+      "version": "v14.0.12",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-14.0.11.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/ps5upload-14.0.11.elf",
-          "sha256": "f063c1cc27828f96709243bce369d3c1544353b52f1ad978627dd5fe48f42faa"
+          "filename": "ps5upload-14.0.12.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/ps5upload-14.0.12.elf",
+          "sha256": "34c3b4b24d40cd1c860e084beec76d2823a8bd8798f58f95ce3eeb631661931b"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-27T20:55:43+08:00"
+      "updated_at": "2026-12-28T01:25:14+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -148805,7 +149301,7 @@
       "name": "Scratch Everywhere!",
       "summary": "Play Scratch games on your 3DS!",
       "author": "NateXS",
-      "version": "1.3",
+      "version": "2.0-alpha.1",
       "license": "GNU Lesser General Public License v3.0",
       "icon_url": "https://github.com/ScratchEverywhere/ScratchEverywhere/raw/refs/heads/main/gfx/icon.png",
       "release_url": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases",
@@ -148813,26 +149309,26 @@
         {
           "format": "3dsx",
           "filename": "scratch-3ds.3dsx",
-          "url": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases/download/1.3/scratch-3ds.3dsx",
-          "size": 9862056
+          "url": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases/download/2.0-alpha.1/scratch-3ds.3dsx",
+          "size": 11996380
         },
         {
           "format": "cia",
           "filename": "scratch-3ds.cia",
-          "url": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases/download/1.3/scratch-3ds.cia",
-          "size": 7926720
+          "url": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases/download/2.0-alpha.1/scratch-3ds.cia",
+          "size": 9581504
         },
         {
           "format": "nds",
           "filename": "scratch-ds.nds",
-          "url": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases/download/1.3/scratch-ds.nds",
-          "size": 10997248
+          "url": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases/download/2.0-alpha.1/scratch-ds.nds",
+          "size": 7574016
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-11-01T09:02:42Z"
+      "updated_at": "2026-12-27T19:44:43Z"
     },
     {
       "id": "hbas-wiiu:ScratchWiiU",
@@ -152398,6 +152894,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-12-23"
+    },
+    {
+      "id": "vitadbtoo-vita:5689",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Silent Hill - The Escape",
+      "summary": "Port of Silent Hill: The Escape (3D)",
+      "author": "LokiDSx",
+      "version": "v.1.1.1",
+      "title_id": "ESCA00001",
+      "description": "Silent Hill: The Escape (3D) is an unofficial PS Vita port of Konami's mobile first-person survival horror shooter",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/0292bf58f342cf620f7e292b69b7ceff00de46c89a567c90252ae8a0e3dae34f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "silent_hill_escape.vpk",
+          "url": "https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases/download/vita-1.1.1/silent_hill_escape.vpk",
+          "size": 842533,
+          "md5": "8650c07709cc2ece3585013c7a0998b2"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
     },
     {
       "id": "vitadbtoo-vita:5678",
@@ -156442,7 +156969,7 @@
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote · Wii Remote · Wii Remote · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · SDHC",
       "author": "Tantric",
-      "version": "5.0.7",
+      "version": "5.1.0",
       "title_id": "000100014E18E199",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/snes9xgx/icon.png",
@@ -156452,14 +156979,14 @@
           "format": "zip",
           "filename": "snes9xgx.zip",
           "url": "https://hbb1.oscwii.org/api/contents/snes9xgx/snes9xgx.zip",
-          "size": 3167511
+          "size": 3152939
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-15T00:00:00+00:00"
+      "updated_at": "2026-12-27T20:25:39+00:00"
     },
     {
       "id": "open-shop-channel-wii:snes9xgx-channel-installer",
@@ -157332,6 +157859,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-11"
+    },
+    {
+      "id": "vitadbtoo-vita:5704",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Soldier of Fortune",
+      "summary": "Port of Soldier of Fortune for PSVita.",
+      "author": "ha3ng",
+      "version": "v.0.2.1_Test",
+      "title_id": "OMRC10013",
+      "description": "An unofficial native PS Vita port of Soldier of Fortune (2000), based on openMERC. Play the single-player campaign or set up a local match with up to seven bots. The port includes remappable controls, gyro aiming, adjustable resolution and Korean localization.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/a2aff52456a234cbe60cbb3da6d06900563d3ddc11f255741bf8480595e0d018.png",
+      "screenshots": [],
+      "release_url": "https://github.com/ha3ng/SoFVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "SoF-Vita-0.2.1.vpk",
+          "url": "https://github.com/ha3ng/SoFVita/releases/download/0.2.1_Test/SoF-Vita-0.2.1.vpk",
+          "size": 2436060,
+          "md5": "42e1d321bd3571d67ebf2f5d7d8134f8"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
     },
     {
       "id": "vitadbtoo-psp:3918",
@@ -162147,6 +162705,37 @@
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
       "updated_at": "2026-12-06T15:38:00Z"
+    },
+    {
+      "id": "vitadbtoo-vita:5692",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Star of Providence",
+      "summary": "Port of Star of Providence for PSVita.",
+      "author": "Botarguirix",
+      "version": "v.1.0.0",
+      "title_id": "STPR00001",
+      "description": "Port of Star of Providence for PSVita.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/01926fe7e1a25b24c5fc0a9a069cca4733dab9403c4871736b3dcdb01f656885.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Botarguirix/StarofProvidenceVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vsvita.vpk",
+          "url": "https://github.com/Botarguirix/StarofProvidenceVita/releases/download/v1.0.0/vsvita.vpk",
+          "size": 2416669,
+          "md5": "38733313a926b30235c0efe59a9cc80b"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
     },
     {
       "id": "vitadbtoo-vita:4916",
@@ -171656,6 +172245,37 @@
       "updated_at": "2016-08-23"
     },
     {
+      "id": "vitadbtoo-vita:5696",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "TFoRI Vita",
+      "summary": "Port of The Friends of Ringo Ishikawa for PSVita.",
+      "author": "Botarguirix",
+      "version": "v.0.1.3",
+      "title_id": "TFRI00001",
+      "description": "Port of The Friends of Ringo Ishikawa for PSVita.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/051a079ff666274394a6f31c1603fcd385a1087db7afe76bdca2f248f91f301a.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Botarguirix/TFORIVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "TFORIVita-0.1.3.vpk",
+          "url": "https://github.com/Botarguirix/TFORIVita/releases/download/v0.1.3/TFORIVita-0.1.3.vpk",
+          "size": 1382793,
+          "md5": "67a5d331afb357836f4cd528e9b265cd"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
+    },
+    {
       "id": "universal-db:Faveing2/th06-3ds-native",
       "platforms": [
         "3ds"
@@ -176122,13 +176742,13 @@
           "format": "3dsx",
           "filename": "TJAP_3DS.3dsx",
           "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5C/TJAP_3DS.3dsx",
-          "size": 10315348
+          "size": 10313100
         },
         {
           "format": "cia",
           "filename": "TJAP_3DS.cia",
           "url": "https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5C/TJAP_3DS.cia",
-          "size": 10470336
+          "size": 10466240
         }
       ],
       "source": "Universal-DB",
@@ -185150,7 +185770,7 @@
       "name": "VegPlayer",
       "summary": "Plays VEGAS Pro project files in real time.",
       "author": "HarommelRabbid",
-      "version": "Nightly 2026-12-09",
+      "version": "Nightly 2026-12-27",
       "title_id": "VEGP00001",
       "description": "Plays VEGAS Pro project files in real time.",
       "requirements": "- libshacccg.suprx",
@@ -185163,8 +185783,8 @@
           "format": "vpk",
           "filename": "VegPlayer.vpk",
           "url": "https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk",
-          "size": 498034,
-          "md5": "6c59a3a4ca0226e87c6035c8c51269a6"
+          "size": 1326078,
+          "md5": "2ec4c6bd0c2c06fc0b4bc43fa6a4f376"
         }
       ],
       "popularity": 0,
@@ -186475,7 +187095,7 @@
       ],
       "requirements": "wii · vwii · wii_mini · Wii Remote · Wii Remote · Wii Remote · Wii Remote · Nunchuk · Classic Controller · GameCube Controller · SDHC",
       "author": "Tantric",
-      "version": "3.0.7",
+      "version": "3.1.0",
       "title_id": "000100014E113DA1",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/vbagx/icon.png",
@@ -186485,14 +187105,14 @@
           "format": "zip",
           "filename": "vbagx.zip",
           "url": "https://hbb1.oscwii.org/api/contents/vbagx/vbagx.zip",
-          "size": 3802751
+          "size": 3778681
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-15T00:00:00+00:00"
+      "updated_at": "2026-12-27T20:27:13+00:00"
     },
     {
       "id": "open-shop-channel-wii:VC_Test",
@@ -192379,8 +192999,8 @@
           "format": "vpk",
           "filename": "VitaWoW.vpk",
           "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
-          "size": 14567439,
-          "md5": "de98aaa04599378ff7e9b30c51acb7d4"
+          "size": 25878479,
+          "md5": "c1e324f6ca36450b67d40dba6202c832"
         }
       ],
       "popularity": 0,
@@ -199720,6 +200340,37 @@
       "updated_at": "2023-09-05"
     },
     {
+      "id": "vitadbtoo-vita:5710",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "WORLD OF HORROR",
+      "summary": "Port of WORLD OF HORROR for PS Vita.",
+      "author": "jrefill",
+      "version": "v.1.0",
+      "title_id": "WOHBS0984",
+      "description": "Unofficial PS Vita port of the PC version 1.2. It runs on Butterscotch, an open-source reimplementation of the GameMaker runner. It runs at about 30 FPS.\nThe port supports touch and physical controls, trophies through the NoTrpDrm plugin and mods, including Steam Workshop items.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/1049e829d9eabe4d03e960c5acb09a901fbe978a3c104adf72900ac727defc05.png",
+      "screenshots": [],
+      "release_url": "https://github.com/jrefill/woh-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "WOH-Butterscotch-0.9.84.vpk",
+          "url": "https://github.com/jrefill/woh-vita/releases/download/v1.0/WOH-Butterscotch-0.9.84.vpk",
+          "size": 2571324,
+          "md5": "7612e0d4d80651c577de148373735371"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-27"
+    },
+    {
       "id": "vitadbtoo-vita:1830",
       "platforms": [
         "psvita"
@@ -203219,9 +203870,9 @@
         "ps5"
       ],
       "name": "YTune",
-      "summary": "Best way to use youtube music almost natively on your Ps5",
+      "summary": "Best way to use youtube music on your Ps5",
       "author": "",
-      "version": "v0.3.2",
+      "version": "v0.3.3",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/tonitsu-oss/ytune",
@@ -203229,7 +203880,7 @@
         {
           "format": "elf",
           "filename": "ytune-app.elf",
-          "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.3.2/ytune-app.elf",
+          "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.3.3/ytune-app.elf",
           "sha256": "c901c58d0c9e8e3e403ce3439af546969589b1afb9e26a7dd0f351ec6a026064"
         }
       ],
@@ -203237,7 +203888,7 @@
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-27T20:37:18+08:00"
+      "updated_at": "2026-12-27T23:21:15+08:00"
     },
     {
       "id": "open-shop-channel-wii:YGO-DT_DLC_Tool",
