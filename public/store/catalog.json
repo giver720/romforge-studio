@@ -2840,7 +2840,7 @@
       "name": "3dslibris",
       "summary": "An ebook and manga reader for Nintendo 3DS",
       "author": "Rigle",
-      "version": "v4.2.0",
+      "version": "v4.2.1",
       "license": "Other",
       "icon_url": "https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/icon-32x32.png",
       "release_url": "https://github.com/RigleGit/3dslibris/releases",
@@ -2848,38 +2848,38 @@
         {
           "format": "3dsx",
           "filename": "3dslibris-debug.3dsx",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris-debug.3dsx",
-          "size": 16304556
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.1/3dslibris-debug.3dsx",
+          "size": 16300880
         },
         {
           "format": "cia",
           "filename": "3dslibris-debug.cia",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris-debug.cia",
-          "size": 14701504
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.1/3dslibris-debug.cia",
+          "size": 14697408
         },
         {
           "format": "zip",
           "filename": "3dslibris-sdmc.zip",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris-sdmc.zip",
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.1/3dslibris-sdmc.zip",
           "size": 5328592
         },
         {
           "format": "3dsx",
           "filename": "3dslibris.3dsx",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris.3dsx",
-          "size": 16594972
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.1/3dslibris.3dsx",
+          "size": 16594012
         },
         {
           "format": "cia",
           "filename": "3dslibris.cia",
-          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris.cia",
+          "url": "https://github.com/RigleGit/3dslibris/releases/download/v4.2.1/3dslibris.cia",
           "size": 14963648
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-27T14:05:17Z"
+      "updated_at": "2026-12-28T02:39:47Z"
     },
     {
       "id": "universal-db:s4ammy/3DSLink",
@@ -49338,7 +49338,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-27T20:32:06+00:00"
+      "updated_at": "2026-12-24T00:00:00+00:00"
     },
     {
       "id": "open-shop-channel-wii:fceugx-channel-installer",
@@ -57041,7 +57041,7 @@
       "name": "garlic-savemgr",
       "summary": "A Local Save Manager for your PS5",
       "author": "",
-      "version": "v2.0.8-sdk-src",
+      "version": "v2.0.12",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/earthonion/garlic-savemgr",
@@ -57049,15 +57049,15 @@
         {
           "format": "elf",
           "filename": "garlic-savemgr.elf",
-          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
-          "sha256": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2"
+          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.12/garlic-savemgr.elf",
+          "sha256": "5a85e5a2fa78b0bc8663d9c228fdd8274d6b49220b21c8439c1e124c2e4ac3cc"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-25T10:31:53+08:00"
+      "updated_at": "2026-12-28T10:38:57+08:00"
     },
     {
       "id": "ps5-payloads-atlas:garlic-worker-ps5.elf",
@@ -72579,7 +72579,7 @@
       "name": "Jazz² Resurrection",
       "summary": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "author": "deathkiller",
-      "version": "Nightly 2026-12-21 (38149ab)",
+      "version": "Nightly 2026-12-27 (3088c00)",
       "title_id": "JAZZ20000",
       "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -72592,8 +72592,8 @@
           "format": "vpk",
           "filename": "jazz2-resurrection.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
-          "size": 9774398,
-          "md5": "f36f951dfdc91a6d4bc61d3cf4e050f4"
+          "size": 10358541,
+          "md5": "501fb8b1b9fe9705c5792399f6637e89"
         }
       ],
       "popularity": 0,
@@ -79547,8 +79547,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7255171,
-          "md5": "cf115fb82257a8a1ca516e05ec3b8302"
+          "size": 7255439,
+          "md5": "0d70028e0f77dffa590be99808036903"
         }
       ],
       "popularity": 0,
@@ -104612,7 +104612,7 @@
       "name": "Ocarina of Time PSP",
       "summary": "Port of the Ocarina of Time decompilation for PSP.",
       "author": "z2442",
-      "version": "Nightly 2026-12-27",
+      "version": "Nightly 2026-12-28",
       "title_id": "UCJS10041",
       "description": "Port of the Ocarina of Time decompilation for PSP.",
       "requirements": "- Game Data Files: your own Ocarina of Time NTSC 1.0 ROM",
@@ -104625,8 +104625,8 @@
           "format": "zip",
           "filename": "oot-psp-ntsc-1.0.zip",
           "url": "https://github.com/z2442/oot-PSP/releases/download/latest/oot-psp-ntsc-1.0.zip",
-          "size": 2802312,
-          "md5": "402ab47468f2e1d1e49a051eb9894827"
+          "size": 2804209,
+          "md5": "f51f5185e654a24e381ba50a5c0a5cb8"
         }
       ],
       "popularity": 0,
@@ -120754,7 +120754,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 6968,
+      "popularity": 7009,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -120781,7 +120781,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 406,
+      "popularity": 412,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -121346,7 +121346,7 @@
       "name": "ps5-linux-loader",
       "summary": "Linux payload implementing HV exploits to run a custom bootloader",
       "author": "",
-      "version": "v2.5",
+      "version": "v2.6",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/ps5-linux/ps5-linux-loader",
@@ -121354,15 +121354,15 @@
         {
           "format": "elf",
           "filename": "ps5-linux-loader.elf",
-          "url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf",
-          "sha256": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49"
+          "url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf",
+          "sha256": "914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-09-05T16:40:09+08:00"
+      "updated_at": "2026-12-28T11:54:51+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5_litejb_v1.0.3.elf",
@@ -121968,30 +121968,30 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-14.0.12.elf",
+      "id": "ps5-payloads-atlas:ps5upload-14.0.14.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v14.0.12",
+      "version": "v14.0.14",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-14.0.12.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/ps5upload-14.0.12.elf",
-          "sha256": "34c3b4b24d40cd1c860e084beec76d2823a8bd8798f58f95ce3eeb631661931b"
+          "filename": "ps5upload-14.0.14.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
+          "sha256": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-28T01:25:14+08:00"
+      "updated_at": "2026-12-28T12:30:04+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -141193,7 +141193,7 @@
       "name": "RecompStore",
       "summary": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
       "author": "",
-      "version": "v4.0.2",
+      "version": "v4.0.3",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/elripalda/recompstore",
@@ -141201,15 +141201,15 @@
         {
           "format": "elf",
           "filename": "recompstore-installer.elf",
-          "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.2/RecompStore-Installer.elf",
-          "sha256": "51e4b18cd0f1de0cb9466484c1254b73b4070dca1866a7e36338632ddf006756"
+          "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.3/RecompStore-Installer.elf",
+          "sha256": "4180618c2e6e360cb20d09be7902ef5c01cf4690e1ec0ea3e56b27bbd9cee230"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-27T02:57:12+08:00"
+      "updated_at": "2026-12-28T07:21:12+08:00"
     },
     {
       "id": "vitadbtoo-psp:4452",
@@ -156986,7 +156986,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-27T20:25:39+00:00"
+      "updated_at": "2026-12-24T00:00:00+00:00"
     },
     {
       "id": "open-shop-channel-wii:snes9xgx-channel-installer",
@@ -181033,7 +181033,7 @@
       ],
       "requirements": "wii · Wii Remote · Classic Controller · GameCube Controller · USB Keyboard · SDHC",
       "author": "tobais200",
-      "version": "1.8.3",
+      "version": "1.8.5",
       "title_id": "000100014E371748",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/TwitchWii/icon.png",
@@ -181043,14 +181043,14 @@
           "format": "zip",
           "filename": "TwitchWii.zip",
           "url": "https://hbb1.oscwii.org/api/contents/TwitchWii/TwitchWii.zip",
-          "size": 3723437
+          "size": 3854663
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-19T00:00:00+00:00"
+      "updated_at": "2026-12-28T02:44:27+00:00"
     },
     {
       "id": "universal-db:MechanicalDragon0687/TWLFix-CFW",
@@ -185783,8 +185783,8 @@
           "format": "vpk",
           "filename": "VegPlayer.vpk",
           "url": "https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk",
-          "size": 1326078,
-          "md5": "2ec4c6bd0c2c06fc0b4bc43fa6a4f376"
+          "size": 1331318,
+          "md5": "9ed4b8c175d5845d67b01f059726fd3e"
         }
       ],
       "popularity": 0,
@@ -187112,7 +187112,7 @@
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-27T20:27:13+00:00"
+      "updated_at": "2026-12-24T00:00:00+00:00"
     },
     {
       "id": "open-shop-channel-wii:VC_Test",
@@ -192999,8 +192999,8 @@
           "format": "vpk",
           "filename": "VitaWoW.vpk",
           "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
-          "size": 25878479,
-          "md5": "c1e324f6ca36450b67d40dba6202c832"
+          "size": 25895342,
+          "md5": "5383c2dc07c0b02d0bc218b53b5285a9"
         }
       ],
       "popularity": 0,
