@@ -9493,6 +9493,32 @@
       "updated_at": "2026-10-15T03:05:40+08:00"
     },
     {
+      "id": "ps5-payloads-atlas:anyace-ps5-0.9.3-beta.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "AnyACE-PS5",
+      "summary": "Any controller on a jailbroken PS5: DualShock 4, Xbox, Switch Pro, 8BitDo, 2.4G dongles and any Bluetooth/USB gamepad as virtual DualSense pads (firmware 4.XX to 13.60, tested on 11.60 and 13.60)",
+      "author": "",
+      "version": "v0.9.3-beta",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/blitzaceking-ux/anyace-ps5",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "anyace-ps5-0.9.3-beta.elf",
+          "url": "https://github.com/blitzaceking-ux/AnyACE-PS5/releases/download/v0.9.3-beta/AnyACE-PS5-0.9.3-beta.elf",
+          "sha256": "bdfe6133be9bba4d85d5ed4763874fa1a6b7c1982c6f6379919be3e29b6c6207"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-17T08:13:20+08:00"
+    },
+    {
       "id": "open-shop-channel-wii:AnyGlobe_Changer",
       "platforms": [
         "wii"
@@ -9929,6 +9955,32 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2019-01-06"
+    },
+    {
+      "id": "ps5-payloads-atlas:app_title_v0.2.17.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "App-Title",
+      "summary": "Standalone PS5 ELF payload for game and application title IDs, configurable placement and colours, and a Media settings shortcut.",
+      "author": "",
+      "version": "v0.2.17",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/porhe911/app-title",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "app_title_v0.2.17.elf",
+          "url": "https://github.com/porhe911/App-Title/releases/download/v0.2.17/App_Title_v0.2.17.elf",
+          "sha256": "b16392c6f53398f053bddf01026bde723aff46fe285e7ca616a819de4dc2f7cf"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-26T03:14:11+08:00"
     },
     {
       "id": "vitadbtoo-psp:3562",
@@ -18612,6 +18664,32 @@
       "updated_at": "2026-11-14T00:00:00+00:00"
     },
     {
+      "id": "ps5-payloads-atlas:bluebird.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "BlueBird",
+      "summary": "Bluetooth audio for your PS5, simple and light. Plug a USB adapter, pair your speaker or headphones, and play.",
+      "author": "",
+      "version": "v1.0.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/jpemendonca/bluebird",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "bluebird.elf",
+          "url": "https://github.com/jpemendonca/BlueBird/releases/download/v1.0.0/BlueBird.elf",
+          "sha256": "bcedf725dc07f28f7195d197f01723f54ac6b329e6a0e39872b61b136a20a13f"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-13T21:44:49+08:00"
+    },
+    {
       "id": "vitadbtoo-psp:2919",
       "platforms": [
         "psp"
@@ -18705,6 +18783,32 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2019-03-28T00:00:00+00:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:bluev.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "BlueV",
+      "summary": "Bluetooth audio for PS5: stream the console's sound to Bluetooth speakers and headphones",
+      "author": "",
+      "version": "v0.5.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/0xz3n0x/bluev",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "bluev.elf",
+          "url": "https://github.com/0xZ3n0x/BlueV/releases/download/v0.5.0/bluev.elf",
+          "sha256": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-10T04:20:32+08:00"
     },
     {
       "id": "vitadbtoo-vita:5754",
@@ -42799,6 +42903,32 @@
       "updated_at": "2026-08-22T12:13:42Z"
     },
     {
+      "id": "ps5-payloads-atlas:dualsense_turbo_1.0.0.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "dualsense-turbo",
+      "summary": "Turbo and macros for the real DualSense on jailbroken PS5, configured from a web page.",
+      "author": "",
+      "version": "1.0.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/x-f1reball-x/dualsense-turbo",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "dualsense_turbo_1.0.0.elf",
+          "url": "https://github.com/X-F1REBALL-X/dualsense-turbo/releases/download/1.0.0/DualSense_Turbo_1.0.0.elf",
+          "sha256": "aa230372fabf735f3e707ef1144ec67d775c5717fd79c0b2fb075f6b54af31c4"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-06T17:30:06+08:00"
+    },
+    {
       "id": "vitadbtoo-psp:4587",
       "platforms": [
         "psp"
@@ -54230,6 +54360,32 @@
       "updated_at": "2026-02-06T02:00:50Z"
     },
     {
+      "id": "ps5-payloads-atlas:fps-monitor-1.0.0.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "fps-monitor-panel",
+      "summary": "",
+      "author": "",
+      "version": "v1.0.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/rawalakshay/fps-monitor-panel",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "fps-monitor-1.0.0.elf",
+          "url": "https://github.com/rawalakshay/fps-monitor-panel/releases/download/v1.0.0/fps-monitor-1.0.0.elf",
+          "sha256": "f8b0e972926ffff408e0ebe0fb9e61195c3fdf6a8bd1370fc635cdf5aa3d757f"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-11T02:04:34+08:00"
+    },
+    {
       "id": "vitadbtoo-psp:4282",
       "platforms": [
         "psp"
@@ -59421,6 +59577,32 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2006-11-27"
+    },
+    {
+      "id": "ps5-payloads-atlas:gc_v0.8.1_8bitdo.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ghostcontrol-8bitdo",
+      "summary": "Xbox controllers on a jailbroken PS5 via the 8BitDo USB Adapter 2 or by wire, as virtual DualSense pads. Lightweight GhostControl rework.",
+      "author": "",
+      "version": "v0.8.1",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/kh-mitya/ghostcontrol-8bitdo",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "gc_v0.8.1_8bitdo.elf",
+          "url": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/download/v0.8.1/GC_v0.8.1_8bitdo.elf",
+          "sha256": "5909824650b0d2c056751fba254c4abbe5a7f90ec61b5bb93f0216fe7553e30e"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-29T11:27:44+08:00"
     },
     {
       "id": "vitadbtoo-vita:1387",
@@ -73220,7 +73402,7 @@
       "name": "Jazz² Resurrection",
       "summary": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "author": "deathkiller",
-      "version": "Nightly 2026-12-28 (8056525)",
+      "version": "Nightly 2026-12-28 (1544138)",
       "title_id": "JAZZ20000",
       "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
       "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -73233,8 +73415,8 @@
           "format": "vpk",
           "filename": "jazz2-resurrection.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
-          "size": 10357530,
-          "md5": "88cae5f7e533fb02cd78f1a2ea64b03b"
+          "size": 10367175,
+          "md5": "487fb250dff9fd4d95c9ab457164f931"
         }
       ],
       "popularity": 0,
@@ -80246,19 +80428,19 @@
           "format": "3dsx",
           "filename": "isle.3dsx",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-          "size": 3123212
+          "size": 3124640
         },
         {
           "format": "cia",
           "filename": "isle.cia",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-          "size": 2238400
+          "size": 2239424
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-27T21:49:54Z"
+      "updated_at": "2026-12-28T22:59:49Z"
     },
     {
       "id": "vitadbtoo-vita:1452",
@@ -80281,8 +80463,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7255439,
-          "md5": "0d70028e0f77dffa590be99808036903"
+          "size": 7256994,
+          "md5": "77ff035fa35d254e6546361f383fd1d9"
         }
       ],
       "popularity": 0,
@@ -108859,6 +109041,32 @@
       "updated_at": "2007-09-05"
     },
     {
+      "id": "ps5-payloads-atlas:orangehud.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "orangehud",
+      "summary": "MangoHud-style in-game performance HUD for jailbroken PlayStation 5 consoles.",
+      "author": "",
+      "version": "v1.2.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/0xz3n0x/orangehud",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "orangehud.elf",
+          "url": "https://github.com/0xZ3n0x/orangehud/releases/download/v1.2.0/OrangeHUD.elf",
+          "sha256": "d88b6ee16fc81dad6432dca1928b325128c4851601303978c65d332dbaa209b2"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-07T04:22:55+08:00"
+    },
+    {
       "id": "vitadbtoo-vita:1664",
       "platforms": [
         "psvita"
@@ -121736,7 +121944,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 7149,
+      "popularity": 7196,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -121763,7 +121971,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 425,
+      "popularity": 428,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -121957,6 +122165,32 @@
       "updated_at": "2026-10-05T22:00:24+08:00"
     },
     {
+      "id": "ps5-payloads-atlas:ps5-backup-center-3.3.0-engine.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-backup-center",
+      "summary": "Back up, compare and sync PS5 games, saves, apps and DLC between two PS5s, USB drives, a NAS, and Switch / Switch 2 emulators — from the TV or any browser. Free, GPL-3.0, 19 languages.",
+      "author": "",
+      "version": "v3.3.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/consolecenterstudio/ps5-backup-center",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5-backup-center-3.3.0-engine.elf",
+          "url": "https://github.com/consolecenterstudio/ps5-backup-center/releases/download/v3.3.0/ps5-backup-center-3.3.0-engine.elf",
+          "sha256": "2d7b3e66f0fb05dc0ac36c743bf5cecbcf2164e175d1aafa3c59f4a82cc7826f"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-05T10:57:45+08:00"
+    },
+    {
       "id": "ps5-payloads-atlas:ps5cleanup_v1.9.elf",
       "platforms": [
         "ps5"
@@ -122059,6 +122293,32 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2026-12-04T09:44:33+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5-dualsense-deadzone.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-dualsense-deadzone",
+      "summary": "Deadzone filter for a drifting DualSense on a jailbroken PS5",
+      "author": "",
+      "version": "v0.1",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/iziman127/ps5-dualsense-deadzone",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5-dualsense-deadzone.elf",
+          "url": "https://github.com/Iziman127/ps5-dualsense-deadzone/releases/download/v0.1/ps5-dualsense-deadzone.elf",
+          "sha256": "a9ea11297b58f66d1ba693c53c4a4e4bbad37ec455fc9bb0b56dc16e2c6ddbfa"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-10-14T05:20:00+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-dualsense-overlay-v1.0.1.elf",
@@ -122269,6 +122529,110 @@
       "updated_at": "2026-12-12T16:47:41+08:00"
     },
     {
+      "id": "ps5-payloads-atlas:ps5-hass.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-hass-payload",
+      "summary": "PS5 payload (jailbroken consoles) that connects the console to Home Assistant: state, apps with covers, launch, play time, notifications, keep awake, rest mode, power off, fan threshold, SoC power, start and stop payloads",
+      "author": "",
+      "version": "v0.4.2",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/phynix88/ps5-hass-payload",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5-hass.elf",
+          "url": "https://github.com/Phynix88/ps5-hass-payload/releases/download/v0.4.2/ps5-hass.elf",
+          "sha256": "a4ded58303157abe15b33fb27c351b4c2737922a8ff8bb74cb9bfc70bafc5131"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-07T22:00:16+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:heatline.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-heatline",
+      "summary": "Live hardware and game-performance monitor for jailbroken PS5: temperatures, fan, power, clocks, CPU/RAM/storage and FPS metrics in a web dashboard on your local network.",
+      "author": "",
+      "version": "v0.1.1",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/junmoxiaoqiu/ps5-heatline",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "heatline.elf",
+          "url": "https://github.com/JunMoXiaoQiu/ps5-heatline/releases/download/v0.1.1/heatline.elf",
+          "sha256": "200c215e28ac98e544d81032fbb31b3717762abc9691cc9f12067412ae461d09"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-19T06:18:01+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:hltb.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-hltb",
+      "summary": "PS5 native home-screen HowLongToBeat Main Story completion times",
+      "author": "",
+      "version": "v0.2.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/heydemoura/ps5-hltb",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "hltb.elf",
+          "url": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.2.0/hltb.elf",
+          "sha256": "198d92545f24219448e98e7dbece5264a4927b6d4349e4b0fcdaed1957a0f44d"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-10-18T02:09:11+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5-hltb.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "PS5-HLTB",
+      "summary": "A PS5 ELF payload that tracks and edits console play time, displays interactive stats, and automatically syncs game completion times with HowLongToBeat.",
+      "author": "",
+      "version": "v1.3.1",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/natkokrasevac/ps5-hltb",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5-hltb.elf",
+          "url": "https://github.com/natkokrasevac/PS5-HLTB/releases/download/v1.3.1/PS5-HLTB.elf",
+          "sha256": "33d738ab8f3e935e2bb35d90ba80bd7952323492d5d3682381b84fa90f6f9219"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-06T07:34:48+08:00"
+    },
+    {
       "id": "ps5-payloads-atlas:ps5-homeassistant.elf",
       "platforms": [
         "ps5"
@@ -122293,6 +122657,32 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2026-10-23T18:00:14+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5-hud-dualsense-overlay-v1.0.0.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-hud-dualsense-overlay",
+      "summary": "PS5 HUD and DualSense Controller Overlay: on-screen performance HUD and DualSense controller overlay for PS5 homebrew (educational)",
+      "author": "",
+      "version": "v1.0.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/erickdavestech/ps5-hud-dualsense-overlay",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5-hud-dualsense-overlay-v1.0.0.elf",
+          "url": "https://github.com/erickdavestech/ps5-hud-dualsense-overlay/releases/download/v1.0.0/ps5-hud-dualsense-overlay-v1.0.0.elf",
+          "sha256": "616f67eb96b560992689658cd68d10316ff49f68ec246014a487b545869d9e3e"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-10-05T11:14:43+08:00"
     },
     {
       "id": "ps5-payloads-atlas:lapy_jb_daemon-v1.2.elf",
@@ -122399,6 +122789,162 @@
       "updated_at": "2026-12-28T00:43:48+08:00"
     },
     {
+      "id": "ps5-payloads-atlas:avcap.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-mcp",
+      "summary": "Let Claude (or any MCP client) see a jailbroken PS5's screen and press its buttons: virtual-controller payload + MCP server",
+      "author": "",
+      "version": "v0.5.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/darkatek7/ps5-mcp",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "avcap.elf",
+          "url": "https://github.com/Darkatek7/ps5-mcp/releases/download/v0.5.0/avcap.elf",
+          "sha256": "4e52424adc6c9468db8a5178d4666031227222b199997e8510642d8acb3368b6"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-25T18:47:35+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5-media-gallery.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "PS5-Media-Gallery-Payload",
+      "summary": "Your PS5 Screenshots & Clips Browse your console's captured moments, organized by game.",
+      "author": "",
+      "version": "v0.1.3",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/yahballon/ps5-media-gallery-payload",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5-media-gallery.elf",
+          "url": "https://github.com/Yahballon/PS5-Media-Gallery-Payload/releases/download/v0.1.3/ps5-media-gallery.elf",
+          "sha256": "6caa76171fd8c50bcb6d98f44b4e3b065910700d171afa4e045f991cb5e56686"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-10-14T05:20:47+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5medic-launcher.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-medic-ui-tool",
+      "summary": "PS5 Medic: check-up, plain-language diagnosis and safe repair for jailbroken PS5 consoles",
+      "author": "",
+      "version": "v0.7.1",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/strongt1me/ps5-medic-ui-tool",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5medic-launcher.elf",
+          "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.7.1/ps5medic-launcher.elf",
+          "sha256": "18be2dba91eeb1b3fea331913fe267069941b67e373b03a8509ea3f99a56ffd0"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-25T09:00:10+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5-memcard.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-memcard",
+      "summary": "PS5 payload that mirrors every save to a USB drive under /memcard and imports them into any profile from a web page",
+      "author": "",
+      "version": "v0.5.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/heydemoura/ps5-memcard",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5-memcard.elf",
+          "url": "https://github.com/heydemoura/ps5-memcard/releases/download/v0.5.0/ps5-memcard.elf",
+          "sha256": "7670f2cca93b8416d2475cee0357ad8f612cf006e531e6690d020ebe48636b9b"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-29T12:39:43+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:netdis.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "PS5-NetDis",
+      "summary": "",
+      "author": "",
+      "version": "v1.0.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/eladharels/ps5-netdis",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "netdis.elf",
+          "url": "https://github.com/eladharels/PS5-NetDis/releases/download/v1.0.0/NetDis.elf",
+          "sha256": "9b635ff7aacd785ff79c09d17c3734fd0427d0a7c644abb7f8bea4093420c534"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-10-16T13:38:04+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ntfs-browser.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "PS5-NTFS-BROWSER",
+      "summary": "PS5-NTFS-BROWSER",
+      "author": "",
+      "version": "v1.4.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/abcde6543/ps5-ntfs-browser",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ntfs-browser.elf",
+          "url": "https://github.com/abcde6543/PS5-NTFS-BROWSER/releases/download/v1.4.0/ntfs-browser.elf",
+          "sha256": "e2e0b1f6b3501edf703a25fdafb0b08b3e1b9568de11c581a42b1fc953d35fb0"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-23T06:59:16+08:00"
+    },
+    {
       "id": "ps5-payloads-atlas:patchdl_0.3.20.elf",
       "platforms": [
         "ps5"
@@ -122451,56 +122997,56 @@
       "updated_at": "2026-12-12T05:54:24+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:pldmgr_v0.6.6.elf",
+      "id": "ps5-payloads-atlas:pldmgr_v0.6.7.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-payload-manager",
       "summary": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
       "author": "",
-      "version": "v0.6.6",
+      "version": "v0.6.7",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/itsplk/ps5-payload-manager",
       "downloads": [
         {
           "format": "elf",
-          "filename": "pldmgr_v0.6.6.elf",
-          "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf",
-          "sha256": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43"
+          "filename": "pldmgr_v0.6.7.elf",
+          "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.7/pldmgr_v0.6.7.elf",
+          "sha256": "08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-05T08:31:07+08:00"
+      "updated_at": "2026-12-29T07:28:38+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:pkg-manager_v1.5.1.elf",
+      "id": "ps5-payloads-atlas:pkg-manager_v1.5.2.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-pkg-manager",
       "summary": "A clean and intuitive package manager for PS5",
       "author": "",
-      "version": "v1.5.1",
+      "version": "v1.5.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/itsplk/ps5-pkg-manager",
       "downloads": [
         {
           "format": "elf",
-          "filename": "pkg-manager_v1.5.1.elf",
-          "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.1/pkg-manager_v1.5.1.elf",
-          "sha256": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca"
+          "filename": "pkg-manager_v1.5.2.elf",
+          "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.2/pkg-manager_v1.5.2.elf",
+          "sha256": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-10-10T23:38:10+08:00"
+      "updated_at": "2026-12-29T07:31:13+08:00"
     },
     {
       "id": "ps5-payloads-atlas:gowithme.club_v1.6.1.elf",
@@ -122588,7 +123134,7 @@
       "name": "ps5-spotify-card",
       "summary": "Spotify in the PS5's own music card on jailbroken consoles, no PSN needed",
       "author": "",
-      "version": "v0.6.1",
+      "version": "v0.6.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/maksio2019/ps5-spotify-card",
@@ -122596,15 +123142,15 @@
         {
           "format": "elf",
           "filename": "spotify-card.elf",
-          "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.1/spotify-card.elf",
-          "sha256": "5add39882a44af389c73dee564af7b2d64dc18105773e3c931c380020bbe713c"
+          "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.2/spotify-card.elf",
+          "sha256": "e09f5d784657d3c7bec504daa5eced5b624edc08bbb5d79f204f1491c8a15996"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-29T01:35:05+08:00"
+      "updated_at": "2026-12-29T09:14:18+08:00"
     },
     {
       "id": "ps5-payloads-atlas:syslang-zh-hans-v0.3.elf",
@@ -122711,6 +123257,84 @@
       "updated_at": "2026-10-10T01:12:13+08:00"
     },
     {
+      "id": "ps5-payloads-atlas:ps5-theme.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-theme",
+      "summary": "Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, icons, sounds, fonts and home music as read-only overlays.",
+      "author": "",
+      "version": "v2.05",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/blaze414/ps5-theme",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5-theme.elf",
+          "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme.elf",
+          "sha256": "954a9df6543a95e64cab7e18c8d5820a94b88700d5b0681a7b917fffc87b7a66"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-17T11:56:49+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5-thermal-doctor.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "PS5-Thermal-Doctor",
+      "summary": "",
+      "author": "",
+      "version": "v0.2.3",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/jlozde/ps5-thermal-doctor",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5-thermal-doctor.elf",
+          "url": "https://github.com/Jlozde/PS5-Thermal-Doctor/releases/download/v0.2.3/ps5-thermal-doctor.elf",
+          "sha256": "85515c794acd32258fcfbeeef55519043f9834fce048497b957a4a6697616210"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-08T05:28:29+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:unicontroller.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-unicontroller",
+      "summary": "Universal Controller Support for PS5",
+      "author": "",
+      "version": "v0.2.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/tiancheng91/ps5-unicontroller",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "unicontroller.elf",
+          "url": "https://github.com/tiancheng91/ps5-unicontroller/releases/download/v0.2.0/unicontroller.elf",
+          "sha256": "433d9073dbb6ebbe4203fcef970cc00195ead6977db47450256b2cfb5e603f4f"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-22T23:42:58+08:00"
+    },
+    {
       "id": "ps5-payloads-atlas:ps5-vicefx-1.1.2.elf",
       "platforms": [
         "ps5"
@@ -122789,30 +123413,30 @@
       "updated_at": "2026-12-23T01:27:12+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:webkit-autoloader-installer_v0.9.0.elf",
+      "id": "ps5-payloads-atlas:webkit-autoloader-installer_v0.9.1.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-webkit-autoloader",
       "summary": "An automated payload loader for exploited PS5 consoles",
       "author": "",
-      "version": "v0.9.0",
+      "version": "v0.9.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/itsplk/ps5-webkit-autoloader",
       "downloads": [
         {
           "format": "elf",
-          "filename": "webkit-autoloader-installer_v0.9.0.elf",
-          "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
-          "sha256": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe"
+          "filename": "webkit-autoloader-installer_v0.9.1.elf",
+          "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1/webkit-autoloader-installer_v0.9.1.elf",
+          "sha256": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-08T01:53:09+08:00"
+      "updated_at": "2026-12-29T08:12:14+08:00"
     },
     {
       "id": "ps5-payloads-atlas:browser_appcache_remove.elf",
@@ -122839,6 +123463,32 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2026-12-23T05:59:34+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5devtools.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "PS5_DevTools",
+      "summary": "Crash reports and memory graphs for homebrew on a jailbroken PS5: a resident payload that records every crash with backtraces and graphs each title's memory, with a dashboard on your network.",
+      "author": "",
+      "version": "v0.1.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/griches/ps5_devtools",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5devtools.elf",
+          "url": "https://github.com/griches/PS5_DevTools/releases/download/v0.1.0/ps5devtools.elf",
+          "sha256": "f5289ed268a0549d593ffcdca41ce86312ccaf76995ceea3dd48b076a6c8fc0b"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-10-14T22:51:14+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5_console.elf",
@@ -123002,30 +123652,56 @@
       "updated_at": "2026-11-29T22:59:46+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-14.0.14.elf",
+      "id": "ps5-payloads-atlas:ps5tailscale-v1.0.3.elf",
       "platforms": [
         "ps5"
       ],
-      "name": "ps5upload",
-      "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "name": "ps5tailscale",
+      "summary": "PS5 instance of tailscale",
       "author": "",
-      "version": "v14.0.14",
+      "version": "v1.0.3-beta",
       "license": null,
       "icon_url": null,
-      "release_url": "https://github.com/phantomptr/ps5upload",
+      "release_url": "https://github.com/atreus04-gg/ps5tailscale",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-14.0.14.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
-          "sha256": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f"
+          "filename": "ps5tailscale-v1.0.3.elf",
+          "url": "https://github.com/atreus04-GG/ps5tailscale/releases/download/v1.0.3-beta/ps5tailscale-v1.0.3.elf",
+          "sha256": "ecfbb8fb8bdc0047f196753e3562d249087f8fcdeaa283a778c56ef75ca3a956"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-28T12:30:04+08:00"
+      "updated_at": "2026-10-08T09:26:07+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5upload-14.0.15.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5upload",
+      "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+      "author": "",
+      "version": "v14.0.15",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/phantomptr/ps5upload",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5upload-14.0.15.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/ps5upload-14.0.15.elf",
+          "sha256": "2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-29T12:19:10+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -171015,6 +171691,32 @@
       "updated_at": "2026-11-24"
     },
     {
+      "id": "ps5-payloads-atlas:hello.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "tailscale-ps5",
+      "summary": "Tailscale on a jailbroken PS5: a native tsnet node via a patched Go runtime, plus elfldr over your tailnet",
+      "author": "",
+      "version": "v0.1.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/icepuente/tailscale-ps5",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "hello.elf",
+          "url": "https://github.com/icepuente/tailscale-ps5/releases/download/v0.1.0/hello.elf",
+          "sha256": "8e6fd4548a3a2324955554e3eb39812ac3415b010a8782c114072454c3a453b6"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-04T16:45:56+08:00"
+    },
+    {
       "id": "vitadbtoo-vita:5347",
       "platforms": [
         "psvita"
@@ -187357,7 +188059,7 @@
       "name": "VegPlayer",
       "summary": "Plays VEGAS Pro project files in real time.",
       "author": "HarommelRabbid",
-      "version": "Nightly 2026-12-27",
+      "version": "Nightly 2026-12-28",
       "title_id": "VEGP00001",
       "description": "Plays VEGAS Pro project files in real time.",
       "requirements": "- libshacccg.suprx",
@@ -187370,8 +188072,8 @@
           "format": "vpk",
           "filename": "VegPlayer.vpk",
           "url": "https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk",
-          "size": 1331318,
-          "md5": "9ed4b8c175d5845d67b01f059726fd3e"
+          "size": 1331486,
+          "md5": "65a30e5038e8afdb3c556639cceeddc1"
         }
       ],
       "popularity": 0,
@@ -194865,8 +195567,8 @@
           "format": "vpk",
           "filename": "VitaWoW.vpk",
           "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
-          "size": 26025970,
-          "md5": "0cf4595fd0dc8ba5a2d5b879cb38e15d"
+          "size": 26028859,
+          "md5": "21bcef3adca315eae44ea1ea6f3f71ad"
         }
       ],
       "popularity": 0,
