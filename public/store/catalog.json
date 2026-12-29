@@ -1303,6 +1303,37 @@
       "updated_at": "2026-09-27"
     },
     {
+      "id": "vitadbtoo-vita:5807",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "3 on 3 NHL Arcade",
+      "summary": "Port of 3 on 3 NHL Arcade for PSVita.",
+      "author": "CBOC-Vita",
+      "version": "v.1.0",
+      "title_id": "NHL300001",
+      "description": "An unofficial fan port of the Xbox 360 Arcade game 3 on 3 NHL Arcade (XBLA title 58410975) to PlayStation Vita (NHL300001).",
+      "requirements": "- Game Data Files: Xbox 360",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/72bc220cd710cfc5cd9a5b5cdfe40536182456942cb2084e842cc83dfe378c13.png",
+      "screenshots": [],
+      "release_url": "https://github.com/CBOC-Vita-Lab/nhl3on3-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "NHL3on3-Vita.vpk",
+          "url": "https://github.com/CBOC-Vita-Lab/nhl3on3-vita/releases/download/v1.0/NHL3on3-Vita.vpk",
+          "size": 26208943,
+          "md5": "880962af5bc255b92a3f6ec913a5daa2"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-vita:1305",
       "platforms": [
         "psvita"
@@ -2193,28 +2224,28 @@
       "name": "3DS UA Hub",
       "summary": "Українізатори ігор для Nintendo 3DS в одному застосунку.",
       "author": "Max Bolhar",
-      "version": "v1.3.0",
+      "version": "v1.4.0",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/BolgarMaxym97/3ds-ua-hub/main/assets/icon.png",
       "release_url": "https://github.com/BolgarMaxym97/3ds-ua-hub/releases",
       "downloads": [
         {
           "format": "cia",
-          "filename": "3ds-ua-hub-1.3.0.cia",
-          "url": "https://github.com/BolgarMaxym97/3ds-ua-hub/releases/download/v1.3.0/3ds-ua-hub-1.3.0.cia",
-          "size": 1483712
+          "filename": "3ds-ua-hub-1.4.0.cia",
+          "url": "https://github.com/BolgarMaxym97/3ds-ua-hub/releases/download/v1.4.0/3ds-ua-hub-1.4.0.cia",
+          "size": 1491904
         },
         {
           "format": "3dsx",
           "filename": "3ds-ua-hub.3dsx",
-          "url": "https://github.com/BolgarMaxym97/3ds-ua-hub/releases/download/v1.3.0/3ds-ua-hub.3dsx",
-          "size": 1545424
+          "url": "https://github.com/BolgarMaxym97/3ds-ua-hub/releases/download/v1.4.0/3ds-ua-hub.3dsx",
+          "size": 1553616
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-25T06:38:44Z"
+      "updated_at": "2026-12-29T11:18:58Z"
     },
     {
       "id": "universal-db:StringJan/3ds-vJoy-controller",
@@ -12931,6 +12962,37 @@
       "updated_at": "2020-07-22"
     },
     {
+      "id": "vitadbtoo-vita:5810",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "AVPEE",
+      "summary": "Port of AvP Evolution for PSVita.",
+      "author": "Zeusthenen",
+      "version": "v.1.0",
+      "title_id": "SLDR00773",
+      "description": "AVPEE allows you to play on PS Vita to the Android version of AVP: Evolution.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/915acd775001bf097d4a6e530a95fb86244b3d57e152fb20ed02c9f267e956d2.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Zeusthenen/AVPE-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "AVPEE_By_Zeus_v1.0.vpk",
+          "url": "https://github.com/Zeusthenen/AVPE-Vita/releases/download/v1.0/AVPEE_By_Zeus_v1.0.vpk",
+          "size": 3081339,
+          "md5": "59d6d31cb9b9b86c6396ce3c74f9355e"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "open-shop-channel-wii:Avuari",
       "platforms": [
         "wii"
@@ -20812,6 +20874,37 @@
       "updated_at": "2012-01-01"
     },
     {
+      "id": "vitadbtoo-vita:5784",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "BreakOut",
+      "summary": "Breakout clone for PSVita.",
+      "author": "kion-dgl",
+      "version": "v.0.4.0",
+      "title_id": "BRKOUT001",
+      "description": "A classic Breakout game built in C with SDL2, targeting PS Vita, Linux, Windows, WebAssembly, and PortMaster (Anbernic/handheld devices).",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/18746b487153dc1ca3d728ce57b841b6e8faeca65a0900aa46864f73d07642c8.png",
+      "screenshots": [],
+      "release_url": "https://github.com/kion-dgl/VitaBreak/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "BreakOut.vpk",
+          "url": "https://github.com/kion-dgl/VitaBreak/releases/download/v0.4.0/BreakOut.vpk",
+          "size": 1048241,
+          "md5": "720973bd95339bf09ea04a41e0548cd4"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-psp:2165",
       "platforms": [
         "psp"
@@ -21485,6 +21578,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2007-09-24"
+    },
+    {
+      "id": "vitadbtoo-vita:5802",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Broforce",
+      "summary": "Port of Broforce for PSVita.",
+      "author": "kygol304",
+      "version": "v.1.0",
+      "title_id": "BROF00001",
+      "description": "Broforce for PS Vita and PS TV.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/f411c9a01649da35a531b46ccd70cd52ccdcffd9c0380ceb00d7e3baa738bd7e.png",
+      "screenshots": [],
+      "release_url": "https://github.com/kygol304/broforce-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "broforce.vpk",
+          "url": "https://github.com/kygol304/broforce-vita/releases/download/v1.0/broforce.vpk",
+          "size": 4125635,
+          "md5": "ebf68c9a122ed3eaba22817433512bb7"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "hbas-switch:BrogueCE",
@@ -24925,7 +25049,7 @@
       "name": "cart-flasher",
       "summary": "A DS/DSi homebrew application to backup and restore raw flash images to/from Slot-1 flashcarts",
       "author": "Tasken/Nimbo",
-      "version": "v0.8-tinkatuff",
+      "version": "v0.8.1-tinkatuff",
       "license": "GNU General Public License v3.0",
       "icon_url": "https://raw.githubusercontent.com/tasken/Cart-Flasher/refs/heads/main/resources/icon.png",
       "release_url": "https://github.com/tasken/Cart-Flasher/releases",
@@ -24933,14 +25057,14 @@
         {
           "format": "nds",
           "filename": "cart_flasher.nds",
-          "url": "https://github.com/tasken/cart-flasher/releases/download/v0.8-tinkatuff/cart_flasher.nds",
-          "size": 255488
+          "url": "https://github.com/tasken/cart-flasher/releases/download/v0.8.1-tinkatuff/cart_flasher.nds",
+          "size": 260608
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-09-12T01:55:03Z"
+      "updated_at": "2026-12-29T04:53:38Z"
     },
     {
       "id": "vitadbtoo-vita:1159",
@@ -30388,6 +30512,37 @@
       "updated_at": "2025-07-28"
     },
     {
+      "id": "vitadbtoo-vita:5782",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Conociendo Hokkaido",
+      "summary": "Visual novel for PSVita.",
+      "author": "Bunkai9448",
+      "version": "v.1.0",
+      "title_id": "BUNKAI008",
+      "description": "A Visual Novel Demo for PS Vita made with Ren'Py and the Ren'Py PSVita Distribution Tool",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/c2ac0419dfbb9750f5cd16cb3e4bdf7ca43a7b0eb9fb3482aad04a9ace0bb604.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Bunkai9448/ConociendoHokkaido_renpyVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Conociendo.Hokkaido-00.00.vpk",
+          "url": "https://github.com/Bunkai9448/ConociendoHokkaido_renpyVita/releases/download/RenPy_Vita/Conociendo.Hokkaido-00.00.vpk",
+          "size": 18023160,
+          "md5": "adf5853e6baa1b72091d552ea8b47779"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-psp:3353",
       "platforms": [
         "psp"
@@ -32535,6 +32690,37 @@
       "updated_at": "2011-11-26"
     },
     {
+      "id": "vitadbtoo-vita:5788",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "crb",
+      "summary": "Reimplementation of C.R.B. - Cuerpo Rompe Bolas for PSVita.",
+      "author": "enriquesomolinos",
+      "version": "v.1.0.0",
+      "title_id": "CRB000001",
+      "description": "Portable re-implementation in C99 + SDL2 of \"C.R.B. - Body Breaks Balls\" (Kronos, 1993), from the reverse engineering documented in GRF_FORMAT.mdand GAME_LOGIC.md. All art comes from CRB.GRForiginal: There is not a single pixel drawn by code.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/855507431e60e7cfc6ec133fd27f97860a670d69c5114a4318e6d28529c8e29b.png",
+      "screenshots": [],
+      "release_url": "https://github.com/enriquesomolinos/crb/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "crb.vpk",
+          "url": "https://github.com/enriquesomolinos/crb/releases/download/v1.0.0/crb.vpk",
+          "size": 1658994,
+          "md5": "6936dd77f2809fbaab9eb1bd91d0a474"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-psp:4043",
       "platforms": [
         "psp"
@@ -34256,6 +34442,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2013-05-27"
+    },
+    {
+      "id": "vitadbtoo-vita:5803",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "CubeDash",
+      "summary": "3D arcade game for PSVita.",
+      "author": "DarthZephyrus",
+      "version": "v.1.2",
+      "title_id": "CDSH00007",
+      "description": "CubeDash is a lightweight 3D arcade game for the PlayStation Vita,\nOriginally developed from one of my older repos in Unity in 2021, The game has been rebuilt with C/C++ to make it easy to run on the vita, and has been expanded way beyond the original game",
+      "requirements": "- libshacccg.suprx",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/ee5fadb3e2f0d0584469051ad11118bde3aaeda6535c1c18c38614857620c9c9.png",
+      "screenshots": [],
+      "release_url": "https://github.com/DarthZephyrus/Cube-Dash-VITA/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "CubeDash-1.20.vpk",
+          "url": "https://github.com/DarthZephyrus/Cube-Dash-VITA/releases/download/v1.2/CubeDash-1.20.vpk",
+          "size": 902492,
+          "md5": "4150e5877e0fcc743508b8a419d32c8c"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "vitadbtoo-psp:4189",
@@ -41387,6 +41604,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2013-09-02"
+    },
+    {
+      "id": "vitadbtoo-vita:5812",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Downhill Revived",
+      "summary": "Port of Downhill Domination for PSVita.",
+      "author": "josephinoo",
+      "version": "v.0.1.2",
+      "title_id": "DHDV00003",
+      "description": "A work-in-progress PS Vita port of Downhill Domination (PlayStation 2, Incognito Entertainment / SCEA, 2003), drawn straight with the console's own graphics library, sceGxm.\nIt is built on Downhill Revived, the PC port made from a matching decompilation: the game's own code, compiled for the Vita's ARM processor, with the PS2 hardware replaced by native code. It is not an emulator.",
+      "requirements": "- Game Data Files: PS2",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/afab8b818be50ad3ac55ff2f390c5322ab009547a121cdda1ea7c7397a020585.png",
+      "screenshots": [],
+      "release_url": "https://github.com/josephinoo/downhill-revived-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "DownhillRevived-vita-0.1.2.vpk",
+          "url": "https://github.com/josephinoo/downhill-revived-vita/releases/download/v0.1.2/DownhillRevived-vita-0.1.2.vpk",
+          "size": 8671985,
+          "md5": "5875a288416c55457d4138ecd4b9029a"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "vitadbtoo-psp:3255",
@@ -52714,6 +52962,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2011-08-09"
+    },
+    {
+      "id": "vitadbtoo-vita:5804",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Flat Zombies",
+      "summary": "Port of Flat Zombies: Cleanup & Defense for PSVita.",
+      "author": "tinchosalvatore",
+      "version": "v.1.0",
+      "title_id": "FLZV00001",
+      "description": "Unofficial port of Flat Zombies: Cleanup & Defense 2.0.8, the Android game by PaVolDev, with buttons, sticks and trophies.",
+      "requirements": "- libshacccg.suprx\n- kubridge.skprx\n- Game Data Files: Android",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/a9a4df7ab073809cdbd8d48b9f9bb433537a82d41e89aaa231b3ef66c7a8dc06.png",
+      "screenshots": [],
+      "release_url": "https://github.com/tinchosalvatore/flat-zombies-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "flatzombies.vpk",
+          "url": "https://github.com/tinchosalvatore/flat-zombies-vita/releases/download/v1.0/flatzombies.vpk",
+          "size": 4889717,
+          "md5": "dc065545e2dc013297f69990ab588c60"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "vitadbtoo-psp:3915",
@@ -66324,6 +66603,37 @@
       "updated_at": "2017-07-29"
     },
     {
+      "id": "vitadbtoo-vita:5797",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "HermesVita",
+      "summary": "Voice panel for Hermes Agent.",
+      "author": "forgoneops",
+      "version": "v.1.0.0",
+      "title_id": "HERM00002",
+      "description": "Turn a PS Vita into a little voice panel for Hermes Agent.\nHold SELECT, say what you want, let go. Hermes does the work on your PC and the answer shows up on the Vita, in text and, if you like, out loud. A small animated portrait shows what Hermes is up to: listening, thinking, using a tool, speaking, or stuck.\nEverything runs on your own network. No cloud in the middle, and Hermes' API key never leaves your PC.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/d7e109f41658231d04ca827d71e7ec1ab12d89a0332c365ff7c8afec10fac0ca.png",
+      "screenshots": [],
+      "release_url": "https://github.com/forgoneops/hermes-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "HermesVita.vpk",
+          "url": "https://github.com/forgoneops/hermes-vita/releases/download/v1.0.0/HermesVita.vpk",
+          "size": 1500630,
+          "md5": "96109432109c0c033afd06a39cfd1014"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-psp:2147",
       "platforms": [
         "psp"
@@ -77781,6 +78091,37 @@
       "updated_at": "2026-12-22"
     },
     {
+      "id": "vitadbtoo-vita:5801",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Kodi SPDW",
+      "summary": "Kodi client for PSVita.",
+      "author": "SilverCrow2323",
+      "version": "v.11",
+      "title_id": "SPDWKODI1",
+      "description": "Codi on Vita is built from Kodi's own source, it is not a lookalike: Kodi's core, its Python add-on system and its video player, compiled for the console and running as a homebrew app. Around it there is what a Vita needs: a skin made for a 5-inch screen and its buttons, a menu under SELECT to adjust speed and video, and a page that installs add-ons with one button.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/0118083abd39b739c7dae9d329560f9bc23e012056c6e57382416c08c2b2a3a0.png",
+      "screenshots": [],
+      "release_url": "https://github.com/SilverCrow2323/kodi-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Kodi_SPDW_build11_public.vpk",
+          "url": "https://github.com/SilverCrow2323/kodi-vita/releases/download/build-11/Kodi_SPDW_build11_public.vpk",
+          "size": 51974817,
+          "md5": "d50f0eafdf8cc2e7ce9ac737ba666528"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-psp:4459",
       "platforms": [
         "psp"
@@ -80463,8 +80804,8 @@
           "format": "vpk",
           "filename": "isle.vpk",
           "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-          "size": 7256994,
-          "md5": "77ff035fa35d254e6546361f383fd1d9"
+          "size": 7256874,
+          "md5": "4c86f263ba1a34887f63d6361a5bba71"
         }
       ],
       "popularity": 0,
@@ -87724,6 +88065,68 @@
       "updated_at": "2008-07-18"
     },
     {
+      "id": "vitadbtoo-vita:5805",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Mario Party 4",
+      "summary": "Port of Mario Party 4 for PSVita.",
+      "author": "CBOC-Vita",
+      "version": "v.1.0",
+      "title_id": "MP4V00001",
+      "description": "The GameCube party, now in your hands. Mario Party 4 runs natively on your PS Vita and PS TV, with a sharp 960Ã—544 widescreen picture, PlayStation buttons and room for four players. No emulator and no streaming: this is the game's own code, rebuilt for the Vita.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Gamecube",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/1a6f1ce326e9df978651bdb7866b60ec848ba40836e25a773f2e972385ae1cf4.png",
+      "screenshots": [],
+      "release_url": "https://github.com/CBOC-Vita-Lab/mario-party-4-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Mario-Party-4-Vita.vpk",
+          "url": "https://github.com/CBOC-Vita-Lab/mario-party-4-vita/releases/download/v1.0/Mario-Party-4-Vita.vpk",
+          "size": 6223728,
+          "md5": "038cb10e27644763a162b10176fc73ae"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
+      "id": "vitadbtoo-vita:5806",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Mario Party 5",
+      "summary": "Port of Mario Party 5 for PSVita.",
+      "author": "CBOC-Vita",
+      "version": "v.1.0",
+      "title_id": "MP5V00001",
+      "description": "The party fits in your pocket. Every board, every minigame and every mode of the GameCube classic, running natively on your PS Vita and PS TV in real widescreen.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Gamecube",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/341eb4bb1ac479bb40b62b427cd1c0c54b1a5640d271f84450a3d18f0e36d423.png",
+      "screenshots": [],
+      "release_url": "https://github.com/CBOC-Vita-Lab/mario-party-5-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Mario-Party-5-Vita.vpk",
+          "url": "https://github.com/CBOC-Vita-Lab/mario-party-5-vita/releases/download/v1.0/Mario-Party-5-Vita.vpk",
+          "size": 8628200,
+          "md5": "0014762a65c793ab73bfaadf5016d3cb"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-psp:2736",
       "platforms": [
         "psp"
@@ -87941,6 +88344,37 @@
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
       "updated_at": "2019-09-18"
+    },
+    {
+      "id": "vitadbtoo-vita:5780",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "MarioKartVita",
+      "summary": "Super Mario Kart clone for PSVita.",
+      "author": "Comet-Games",
+      "version": "v.00.03",
+      "title_id": "SMKV54321",
+      "description": "A Super Mario Kart style game for the PS Vita.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/6ff2ceb7d9a17487b6adbf7a774b37121cc7cb2d5660c2c6c9abadd2e377a78b.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Comet-Games/SuperMarioKartPSVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Build9.vpk",
+          "url": "https://github.com/Comet-Games/SuperMarioKartPSVita/releases/download/00.03/Build9.vpk",
+          "size": 52232846,
+          "md5": "5b32190342d77edc6de005078f0bc004"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "vitadbtoo-vita:1109",
@@ -90690,6 +91124,37 @@
       "updated_at": "2014-01-01"
     },
     {
+      "id": "vitadbtoo-vita:5813",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Metroid Fusion",
+      "summary": "Port of Metroid Fusion for PSVita with enhancements.",
+      "author": "martir5913",
+      "version": "v.1.0.0",
+      "title_id": "MFSREU001",
+      "description": "Metroid Fusion Recomp is a native PlayStation Vita port of the C11 decompilation/recompilation of Metroid Fusion (Game Boy Advance), based on kalasyan's metroid-fs-recomp project.\nInstead of running through an emulator, the game is compiled natively for the PlayStation Vita ARMv7 Cortex-A9 CPU using VitaSDK and libvita2d, utilizing 3-core parallel scanline rendering and native audio output.\nFeatures include native 16:9 widescreen (400x240) and classic 4:3 (240x160) aspect ratios, integer and full-screen scaling, point and bilinear texture filtering, 60 FPS gameplay, SRAM save persistence, sleep/resume clock recovery, an in-game settings menu, PlayStation Vita button prompt glyphs, and both European (multi-language) and North American builds.",
+      "requirements": "- Game Data Files: GBA",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/4717cf2a5101190a873f609b582fbbeddafecaa0475eb0c2da0ac646f6bbf643.png",
+      "screenshots": [],
+      "release_url": "https://github.com/martir5913/metroid-fs-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "MetroidFusion-Vita-v1.0.0-EU.vpk",
+          "url": "https://github.com/martir5913/metroid-fs-vita/releases/download/v1.0.0/MetroidFusion-Vita-v1.0.0-EU.vpk",
+          "size": 1414405,
+          "md5": "179eb4d121e3a5cca0b1fbe76f48a58e"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-psp:2459",
       "platforms": [
         "psp"
@@ -92351,6 +92816,37 @@
       "source_url": "https://hb-app.store/switch",
       "license_url": null,
       "updated_at": "2018-09-09"
+    },
+    {
+      "id": "vitadbtoo-vita:5779",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "MinFWVer",
+      "summary": "Check your Vita's factory firmware.",
+      "author": "Electric1447",
+      "version": "v.2.1",
+      "title_id": "MINFW0000",
+      "description": "Check your Vita's factory firmware.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/cad2a5a0f1b55cde853afdd54fb30ac6bb5549f5ec905d86216768de5905df20.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Electric1447/MinFWVer/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "minfwver.vpk",
+          "url": "https://github.com/Electric1447/MinFWVer/releases/download/v2.1/minfwver.vpk",
+          "size": 119681,
+          "md5": "d0094f081e81ea885c3dca5150382ae8"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "vitadbtoo-psp:2008",
@@ -98101,6 +98597,37 @@
       "updated_at": "2026-12-28"
     },
     {
+      "id": "vitadbtoo-vita:5814",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "NBA Street Vol. 2",
+      "summary": "Port of NBA Street Vol. 2 for PSVita.",
+      "author": "vitarchy",
+      "version": "v.1.0",
+      "title_id": "NBAV00002",
+      "description": "A native PS Vita port of NBA Street Vol. 2 (2003), made by statically recompiling the original Xbox version to ARM with xboxrecomp. It is not an emulator: the game's code runs natively on the Vita, with its graphics, sound, movies and saves rebuilt for the console.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Xbox",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/489d9b2273bef92306694069460295e2320b81e2097aa119c1d5d82828ebf63b.png",
+      "screenshots": [],
+      "release_url": "https://github.com/vitarchy/nba-street-v2-xbox-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "nba-street-v2-xbox-vita-1.0.vpk",
+          "url": "https://github.com/vitarchy/nba-street-v2-xbox-vita/releases/download/v1.0/nba-street-v2-xbox-vita-1.0.vpk",
+          "size": 5781866,
+          "md5": "fc3a92d0ff5036ff3961aa04a910ac60"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-vita:4878",
       "platforms": [
         "psvita"
@@ -98416,6 +98943,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2009-01-01"
+    },
+    {
+      "id": "vitadbtoo-vita:5798",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Neato Saltreach",
+      "summary": "Superhero open-world game for PSVita.",
+      "author": "joeyv24-collab",
+      "version": "v.23",
+      "title_id": "NEAT00001",
+      "description": "A PS Vita homebrew open-world superhero game. Neato survives an accident in the flooded, quarantined island district of Saltreach and comes out able to absorb kinetic energy: every fall, sprint and hit charges her up.",
+      "requirements": "- libshacccg.suprx",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/a9007925b062e1cae72a24815cac4244288744298da346ce169f64d9c9e152f9.png",
+      "screenshots": [],
+      "release_url": "https://github.com/joeyv24-collab/neato.veta/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "neato.vpk",
+          "url": "https://github.com/joeyv24-collab/neato.veta/releases/download/build-23/neato.vpk",
+          "size": 799078,
+          "md5": "a11504ef79b270b0575b09707ff8874d"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "vitadbtoo-vita:5138",
@@ -98829,7 +99387,7 @@
       "name": "NeoEnabler",
       "summary": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
       "author": "",
-      "version": "v0.8.1",
+      "version": "v0.9.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/gasb07/neoenabler",
@@ -98837,15 +99395,15 @@
         {
           "format": "elf",
           "filename": "neo-manager.elf",
-          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf",
-          "sha256": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d"
+          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
+          "sha256": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-28T01:52:35+08:00"
+      "updated_at": "2026-12-30T03:53:43+08:00"
     },
     {
       "id": "vitadbtoo-psp:2584",
@@ -106194,6 +106752,37 @@
       "updated_at": "2026-08-30"
     },
     {
+      "id": "vitadbtoo-vita:5783",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "OmniBus DEMO",
+      "summary": "Remake of Omnibus Demo for PSVita.",
+      "author": "MaloneCZSD",
+      "version": "v.1.0",
+      "title_id": "DEMO20242",
+      "description": "Remake of Omnibus Demo for PSVita.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/b58e3f56fd8cf9cbb1300dfc27e924d0117febf676167829a933da0f2bc707d7.png",
+      "screenshots": [],
+      "release_url": "https://github.com/MaloneCZSD/OmnibusVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "OmnibusDemoBuild.vpk",
+          "url": "https://github.com/MaloneCZSD/OmnibusVita/releases/download/Abandonned/OmnibusDemoBuild.vpk",
+          "size": 36169909,
+          "md5": "51e853a75f0e8d04f4b177112fc4eeaa"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "ps5-payloads-atlas:omnipad-ps5-1.0.4.elf",
       "platforms": [
         "ps5"
@@ -106400,6 +106989,37 @@
       "updated_at": "2026-12-22"
     },
     {
+      "id": "vitadbtoo-vita:5800",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Oni",
+      "summary": "Port of Oni for PSVita.",
+      "author": "eggplantredrage",
+      "version": "v.1.0",
+      "title_id": "ONIV00001",
+      "description": "A work in progress port of Oni to the PS Vita, based on Oni-Linux.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/01f0c3801432bcc54dd97e62758784dccfa933a6277c01478417536378ab9c7f.png",
+      "screenshots": [],
+      "release_url": "https://github.com/eggplantredrage/Oni-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Oni-build8.vpk",
+          "url": "https://github.com/eggplantredrage/Oni-Vita/releases/download/Konoko/Oni-build8.vpk",
+          "size": 1229050,
+          "md5": "6a132773cde4c556695726e76b2d662d"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "ps5-payloads-atlas:onionhen.elf",
       "platforms": [
         "ps5"
@@ -106407,7 +107027,7 @@
       "name": "onionHEN",
       "summary": "Yet another toolbox for jailbroken PS5",
       "author": "",
-      "version": "v1.0.0-beta9",
+      "version": "v1.1.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/aydencharles/onionhen",
@@ -106415,15 +107035,15 @@
         {
           "format": "elf",
           "filename": "onionhen.elf",
-          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
-          "sha256": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515"
+          "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.1.0/OnionHEN.elf",
+          "sha256": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-17T13:01:09+08:00"
+      "updated_at": "2026-12-29T21:34:09+08:00"
     },
     {
       "id": "vitadbtoo-psp:4033",
@@ -116385,6 +117005,37 @@
       "updated_at": "2021-04-08"
     },
     {
+      "id": "vitadbtoo-vita:5794",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Plex Client",
+      "summary": "Plex client for PSVita.",
+      "author": "stevenjc2009-byte",
+      "version": "v.01.42",
+      "title_id": "PLEX00001",
+      "description": "Plex client for PSVita.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/dd9743615da3a2c1d8d58df1e536bce182086b1612764c313b542df750427cbe.png",
+      "screenshots": [],
+      "release_url": "https://github.com/stevenjc2009-byte/vita-plex-client/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vita-plex-client-01.42.vpk",
+          "url": "https://github.com/stevenjc2009-byte/vita-plex-client/releases/download/v01.42/vita-plex-client-01.42.vpk",
+          "size": 877079,
+          "md5": "99ffe2190bcac9c1ee59bff5211eeacc"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "ps5-payloads-atlas:plinux5-ng.elf",
       "platforms": [
         "ps5"
@@ -121319,6 +121970,37 @@
       "updated_at": "2026-12-13"
     },
     {
+      "id": "vitadbtoo-vita:5815",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Project Zomboid",
+      "summary": "Port of Project Zomboid for PSVita.",
+      "author": "soymarc351-wq",
+      "version": "v.1.0",
+      "title_id": "PZMB00001",
+      "description": "Port of Project Zomboid for PSVita based on the original Nintendo 3DS project.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/e2b0887f3e49722661d957b9d148aae4a90e97970a5ec9dcb53e5fe46f9b0e65.png",
+      "screenshots": [],
+      "release_url": "https://github.com/soymarc351-wq/Project-Zomboid-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "zomboidvita.vpk",
+          "url": "https://github.com/soymarc351-wq/Project-Zomboid-Vita/releases/download/proyect_zomboitvita/zomboidvita.vpk",
+          "size": 737395,
+          "md5": "2967882cc3fe5db0e0bcc24c575a2370"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-psp:1884",
       "platforms": [
         "psp"
@@ -121383,7 +122065,7 @@
       "name": "ProsperoSunshine",
       "summary": "Native Sunshine-compatible Moonlight game-stream host for the PS5",
       "author": "",
-      "version": "v0.9.4",
+      "version": "v1.0.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/darkatek7/prosperosunshine",
@@ -121391,15 +122073,15 @@
         {
           "format": "elf",
           "filename": "prospero_sunshine.elf",
-          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/prospero_sunshine.elf",
-          "sha256": "03e2de13b59fb7f845e3344e90757a96df6dc851b7261eb952dfcb0166807bfa"
+          "url": "https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0/prospero_sunshine.elf",
+          "sha256": "b0a50ad7f43cb6d19ac2c11f7990c24b22f5a4bc0df274310991351f490cac00"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-13T04:25:43+08:00"
+      "updated_at": "2026-12-30T02:24:38+08:00"
     },
     {
       "id": "vitadbtoo-vita:781",
@@ -121924,60 +122606,6 @@
       "updated_at": "2011-02-06"
     },
     {
-      "id": "ps4-store:806548872",
-      "platforms": [
-        "ps4"
-      ],
-      "name": "PS4 Homebrew Store — homebrew.elf",
-      "summary": "* Overhaul Modern Approach\r\n\r\n* Fixed Crashes, Bypass CDN update, Stable 60 fps base PS4\r\n\r\n* Re-enable the CDN self-update, add release signing script\r\n\r\nStore-Loader again always runs the CDN's /update/homebrew.elf after the\r\nrevocation and RSA checks; the pkg's own elf no longer bypasses them.\r\nOffline start reuses only the last Store.self that passed those checks.\r\n\r\ntools/sign-elf.py signs homebrew.elf with the mbedtls key in keys/ and\r\nwrites homebrew.elf.sig and remote.md5, checking against the shipped\r\nrsa.pub. keys/, release/ and the signing outputs are git-ignored.\r\n\r\n* Grid view, music, settings, extra sources and offline loader\r\n\r\nStore UI\r\n- Grid view next to the carousel (touchpad switches, choice is kept)\r\n- Generative lo-fi background music (R3 toggles); libSceAudioOut is\r\n  loaded at runtime so a missing library can't stop the Store starting\r\n- Settings screen on Options: music, layout, sources, version, exit\r\n- Extra store sources: PKG-Zone style hosts (store.db) and FPKGi lists\r\n  (GAMES.json etc.), merged into one catalog, added with the system\r\n  keyboard; the catalog reloads when the source list changes\r\n- Primary fonts linked into homebrew.elf, since the CDN update replaces\r\n  only the elf and older pkgs lack them\r\n- Cover budget raised to 32 for the grid\r\n\r\nLoader\r\n- Offline mode at every CDN step: last verified Store.self, or the\r\n  pkg's own build on a first launch without a connection\r\n- make SKIP_UPDATE=1 builds a test loader that runs the pkg's elf",
-      "author": "LightningMods",
-      "version": "4.7",
-      "license": null,
-      "icon_url": null,
-      "release_url": "https://github.com/LightningMods/PS4-Store/releases/tag/4.7",
-      "downloads": [
-        {
-          "format": "elf",
-          "filename": "homebrew.elf",
-          "url": "https://github.com/LightningMods/PS4-Store/releases/download/4.7/homebrew.elf",
-          "size": 4312016,
-          "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
-        }
-      ],
-      "popularity": 7196,
-      "source": "PS4 Homebrew Store",
-      "source_url": "https://github.com/LightningMods/PS4-Store",
-      "license_url": null,
-      "updated_at": "2026-11-29T00:46:15Z"
-    },
-    {
-      "id": "ps4-hen:893637776",
-      "platforms": [
-        "ps4"
-      ],
-      "name": "PS4HEN — hen.bin",
-      "summary": "**Full Changelog**: https://github.com/Scene-Collective/ps4-hen/compare/pre-release-main-189...pre-release-main-190",
-      "author": "Scene-Collective",
-      "version": "pre-release-main-190",
-      "license": null,
-      "icon_url": null,
-      "release_url": "https://github.com/Scene-Collective/ps4-hen/releases/tag/pre-release-main-190",
-      "downloads": [
-        {
-          "format": "bin",
-          "filename": "hen.bin",
-          "url": "https://github.com/Scene-Collective/ps4-hen/releases/download/pre-release-main-190/hen.bin",
-          "size": 502656,
-          "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
-        }
-      ],
-      "popularity": 428,
-      "source": "PS4HEN",
-      "source_url": "https://github.com/Scene-Collective/ps4-hen",
-      "license_url": null,
-      "updated_at": "2026-12-17T02:43:44Z"
-    },
-    {
       "id": "vitadbtoo-vita:560",
       "platforms": [
         "psvita"
@@ -122250,7 +122878,7 @@
       "name": "ps5-date-time-sync",
       "summary": "Standalone PS5 payload that automatically restores the system date and time using public NTP servers.",
       "author": "",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/kerrdec97/ps5-date-time-sync",
@@ -122258,15 +122886,15 @@
         {
           "format": "elf",
           "filename": "ps5-date-time-sync.elf",
-          "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf",
-          "sha256": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849"
+          "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.1.0/ps5-date-time-sync.elf",
+          "sha256": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-08-24T22:44:14+08:00"
+      "updated_at": "2026-12-29T22:22:36+08:00"
     },
     {
       "id": "ps5-payloads-atlas:disk-space-analyzer-v1.6.2.elf",
@@ -122874,7 +123502,7 @@
       "name": "ps5-memcard",
       "summary": "PS5 payload that mirrors every save to a USB drive under /memcard and imports them into any profile from a web page",
       "author": "",
-      "version": "v0.5.0",
+      "version": "v0.6.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/heydemoura/ps5-memcard",
@@ -122882,15 +123510,15 @@
         {
           "format": "elf",
           "filename": "ps5-memcard.elf",
-          "url": "https://github.com/heydemoura/ps5-memcard/releases/download/v0.5.0/ps5-memcard.elf",
-          "sha256": "7670f2cca93b8416d2475cee0357ad8f612cf006e531e6690d020ebe48636b9b"
+          "url": "https://github.com/heydemoura/ps5-memcard/releases/download/v0.6.0/ps5-memcard.elf",
+          "sha256": "0bdad040c6b4bd2303863601d932a6583b6ef84360a7f520567ac5b410be912b"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-29T12:39:43+08:00"
+      "updated_at": "2026-12-29T20:33:56+08:00"
     },
     {
       "id": "ps5-payloads-atlas:netdis.elf",
@@ -123134,7 +123762,7 @@
       "name": "ps5-spotify-card",
       "summary": "Spotify in the PS5's own music card on jailbroken consoles, no PSN needed",
       "author": "",
-      "version": "v0.6.2",
+      "version": "v0.6.3",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/maksio2019/ps5-spotify-card",
@@ -123142,15 +123770,15 @@
         {
           "format": "elf",
           "filename": "spotify-card.elf",
-          "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.2/spotify-card.elf",
-          "sha256": "e09f5d784657d3c7bec504daa5eced5b624edc08bbb5d79f204f1491c8a15996"
+          "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.3/spotify-card.elf",
+          "sha256": "1043a1e7cc259de00e858bb0a519cb29c6f8d666296dc1625911f4047fd39961"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-29T09:14:18+08:00"
+      "updated_at": "2026-12-30T00:49:46+08:00"
     },
     {
       "id": "ps5-payloads-atlas:syslang-zh-hans-v0.3.elf",
@@ -142242,6 +142870,37 @@
       "updated_at": "2010-08-13"
     },
     {
+      "id": "vitadbtoo-vita:5808",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "RBO - Vita",
+      "summary": "Port of Ragnarok Battle Offline Expansion 3 for PSVita.",
+      "author": "syah96-my",
+      "version": "v.1.0.2",
+      "title_id": "RBOEX3001",
+      "description": "An unofficial, single-player PS Vita port for Ragnarok Battle Offline Expansion 3, English v9. Version 1.0.2 uses a newly generated launcher icon, LiveArea banner, launch tile and splash screen.",
+      "requirements": "- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/71c238e3f51d3c212f1249c9e5c7df2928b3cf8639e68752b11a7c9446c98b01.png",
+      "screenshots": [],
+      "release_url": "https://github.com/syah96-my/RBO-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "RBO-Vita-1.0.2.vpk",
+          "url": "https://github.com/syah96-my/RBO-Vita/releases/download/v1.0.2/RBO-Vita-1.0.2.vpk",
+          "size": 3743993,
+          "md5": "40806ceae84540707bc24468d784bf1f"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "hbas-switch:RCMReboot",
       "platforms": [
         "switch"
@@ -142425,6 +143084,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-10-09"
+    },
+    {
+      "id": "vitadbtoo-vita:5785",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "reAct",
+      "summary": "App to reactivate a devkit/testkit unit.",
+      "author": "Freakler",
+      "version": "v.0.80",
+      "title_id": "REACT0000",
+      "description": "Re-Activate Vita Dev/Testkits by tricking the clock-",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/bea7d15a1c524d480ab51902480bf9c699da67588a2887addad700a60e54cacb.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Freakler/vita-reAct/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "reAct_v080.vpk",
+          "url": "https://github.com/Freakler/vita-reAct/releases/download/v0.80/reAct_v080.vpk",
+          "size": 189217,
+          "md5": "54ee75fca93a11ef5794e029a09832b1"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "vitadbtoo-vita:1333",
@@ -152654,6 +153344,37 @@
       "updated_at": "2008-05-21"
     },
     {
+      "id": "vitadbtoo-vita:5781",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Self Launcher",
+      "summary": "SELF launcher for PSVita.",
+      "author": "Ibrahim778",
+      "version": "v.1.1",
+      "title_id": "SELF00001",
+      "description": "PAF application to browse the vita and launch self files directly with optional arguments",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/3dadb19fd7555bf89c2d9e142e06092bef354fc791457a020a89c18c979d334b.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Ibrahim778/SelfLauncher/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "SelfLauncher.vpk",
+          "url": "https://github.com/Ibrahim778/SelfLauncher/releases/download/V1.1/SelfLauncher.vpk",
+          "size": 59001,
+          "md5": "48b5d394d7f96b42198bb7c1188c4b9a"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-psp:4600",
       "platforms": [
         "psp"
@@ -154175,6 +154896,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2022-02-21"
+    },
+    {
+      "id": "vitadbtoo-vita:5809",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Shogun Showdown",
+      "summary": "Port of Shogun Showdown for PSVita.",
+      "author": "Botarguirix",
+      "version": "v.1.0.2",
+      "title_id": "SHGN00001",
+      "description": "Port of Shogun Showdown for PSVita.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/b1ea32b35646dd337d69dffde9deb73bc1c3cf16245a20edd8f48e74ec099611.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Botarguirix/ShogunShowdownVita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "ShogunShowdownVita-1.0.2.vpk",
+          "url": "https://github.com/Botarguirix/ShogunShowdownVita/releases/download/v1.0.2/ShogunShowdownVita-1.0.2.vpk",
+          "size": 2137141,
+          "md5": "f10c79ae2f4eb2d23f7a5c110a93c9d6"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "vitadbtoo-psp:2304",
@@ -159788,6 +160540,37 @@
       "updated_at": "2026-11-11"
     },
     {
+      "id": "vitadbtoo-vita:5791",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "SOLATRO",
+      "summary": "Solitare game based on Balatro",
+      "author": "Digital33Studios",
+      "version": "v.0.5.0-Alpha",
+      "title_id": "D33S00SOL",
+      "description": "Solitaire, with a score-chasing problem. Solatro is a fast, arcade-style take on Klondike Solitaire inspired by the presentation, momentum, and ridiculous-number energy of Balatro. (I love Balatro!) At its core, it is still real Solitaire: build descending alternating-color tableau stacks, reveal hidden cards, manage the stock and waste, and complete all four foundations.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/3281d1ad2b408b4ea6d042cee23ac2aece58730896d38986371948caa49117fc.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Digital33Studios/Solatro/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Solatro.VPK",
+          "url": "https://github.com/Digital33Studios/Solatro/releases/download/v0.5.0-Alpha/Solatro.VPK",
+          "size": 6062051,
+          "md5": "c5396f86326840cd03acb53a4b9cf334"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-vita:5704",
       "platforms": [
         "psvita"
@@ -162751,6 +163534,37 @@
       "updated_at": "2026-05-07"
     },
     {
+      "id": "vitadbtoo-vita:5789",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Spanfall",
+      "summary": "Falling-sand block puzzler for PSVita.",
+      "author": "stevenjc2009-byte",
+      "version": "v.1.0.0",
+      "title_id": "SPNF00001",
+      "description": "A falling-sand block puzzler for the PlayStation Vita. Blocks land and crumble into sand. Join one colour of sand from the left wall to the right wall and that whole region clears.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/434c62dd4078913eb9e32bbef2295612b577f5af977d71afa4593911a75a1cef.png",
+      "screenshots": [],
+      "release_url": "https://github.com/stevenjc2009-byte/spanfall/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "spanfall.vpk",
+          "url": "https://github.com/stevenjc2009-byte/spanfall/releases/download/v1.0.0/spanfall.vpk",
+          "size": 1870878,
+          "md5": "8bcefc7cb256ab1aa16cdd05bdfdeba3"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-psp:3282",
       "platforms": [
         "psp"
@@ -163701,6 +164515,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-11"
+    },
+    {
+      "id": "vitadbtoo-vita:5811",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Spyro: A Hero's Tail",
+      "summary": "Port of Spyro: A Hero's Tail for PSVita.",
+      "author": "positiveoctopus",
+      "version": "v.1.0",
+      "title_id": "SPYA00001",
+      "description": "Port of Spyro: A Hero's Tail for PSVita.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Xbox",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/7ef55cbdba82b3425e2ea503c854ccf3b8f3ddadb0c3d4b015a6bfa8325175a2.png",
+      "screenshots": [],
+      "release_url": "https://github.com/positiveoctopus/Spyro-A-Hero-s-Tail---Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "spyroaht.vpk",
+          "url": "https://github.com/positiveoctopus/Spyro-A-Hero-s-Tail---Vita/releases/download/v1.0/spyroaht.vpk",
+          "size": 6457089,
+          "md5": "8e5c1f3aaff7f7cae99b470dda1056e8"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "vitadbtoo-psp:1107",
@@ -166013,7 +166858,7 @@
           "format": "elf",
           "filename": "store_autoloader_v0.9.1.elf",
           "url": "https://github.com/natkokrasevac/store-autoloader/releases/download/v0.9.1/Store_Autoloader_v0.9.1.elf",
-          "sha256": "4ae2d9f450039deadea888d30ca34f893c32618019a08b4ebceb61a51af8fb78"
+          "sha256": "0c7ac61594ae3f9fb161d137b38c04e3be7669fca0ecb89566ccee74b74fe4aa"
         }
       ],
       "source": "PS5 Payloads Atlas",
@@ -173110,6 +173955,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2006-01-07"
+    },
+    {
+      "id": "vitadbtoo-vita:5799",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Tensy",
+      "summary": "Number based puzzle game for PSVita.",
+      "author": "rollerozxa",
+      "version": "v.1.0",
+      "title_id": "OZXA00010",
+      "description": "A simple but addictive puzzle game. Your mission is to match numbers such that they add up to 10. Simply click and drag with your mouse or tap and drag on mobile to make a selection and make sure the numbers add up to 10!",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/a142c4a41352dd3dc9745f63371504b398bd12206460f1491a7c300a028d8eaf.png",
+      "screenshots": [],
+      "release_url": "https://github.com/rollerozxa/tensy/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "tensy-vita.vpk",
+          "url": "https://github.com/rollerozxa/tensy/releases/download/rolling/tensy-vita.vpk",
+          "size": 1508685,
+          "md5": "215828f3b89447701dd82942dcc7b6a6"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "universal-db:PyJulian/termiclicker3ds",
@@ -188059,7 +188935,7 @@
       "name": "VegPlayer",
       "summary": "Plays VEGAS Pro project files in real time.",
       "author": "HarommelRabbid",
-      "version": "Nightly 2026-12-28",
+      "version": "Nightly 2026-12-29",
       "title_id": "VEGP00001",
       "description": "Plays VEGAS Pro project files in real time.",
       "requirements": "- libshacccg.suprx",
@@ -188072,8 +188948,8 @@
           "format": "vpk",
           "filename": "VegPlayer.vpk",
           "url": "https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk",
-          "size": 1331486,
-          "md5": "65a30e5038e8afdb3c556639cceeddc1"
+          "size": 1453714,
+          "md5": "4266254c8d4f4374a1f21f455ad95bb3"
         }
       ],
       "popularity": 0,
@@ -188143,6 +189019,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2008-05-12"
+    },
+    {
+      "id": "vitadbtoo-vita:5792",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Verdant Desktop",
+      "summary": "Verdant Desktop runtime for PSVita.",
+      "author": "stevenjc2009-byte",
+      "version": "v.0.4.0",
+      "title_id": "VRDT00001",
+      "description": "Experimental Verdant desktop and Linux runtime for vita with built-in GitHub updates",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/382a077fe2646452fb40f6114aea1c3d7c4861987f44e268f3ebe22004bb8284.png",
+      "screenshots": [],
+      "release_url": "https://github.com/stevenjc2009-byte/verdant-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "verdant.vpk",
+          "url": "https://github.com/stevenjc2009-byte/verdant-vita/releases/download/v0.4.0/verdant.vpk",
+          "size": 58546337,
+          "md5": "08f9c82e7aa7497881257e27a408c0a4"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "vitadbtoo-psp:3708",
@@ -188654,7 +189561,7 @@
       "name": "ViceHUD-Native",
       "summary": "Offline PS5 native 4K HUD & supplementary subtitles for GTA VI: Police Radio, NPC (bar/overhead), Radio DJ & scrolling lyrics, bilingual mode, 4K menu & multi-lang.",
       "author": "",
-      "version": "v0.12.0",
+      "version": "v0.13.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/vyouweiyou/vicehud-native",
@@ -188662,15 +189569,15 @@
         {
           "format": "elf",
           "filename": "vicehud-native.elf",
-          "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.12.0/ViceHUD-Native.elf",
-          "sha256": "666bb93d190359515337a05294cad9a701af366fcbb2166d3fa426f9e2e51806"
+          "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.13.0/ViceHUD-Native.elf",
+          "sha256": "c9411d5949255682df510a18b0f6a0407c84cf84d5f26d292418bd939bfeba95"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-28T16:42:36+08:00"
+      "updated_at": "2026-12-29T19:39:26+08:00"
     },
     {
       "id": "ps5-payloads-atlas:vicetuner_v2.4.4.elf",
@@ -191048,6 +191955,37 @@
       "updated_at": "2026-11-11"
     },
     {
+      "id": "vitadbtoo-vita:5795",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Vita Storage Health",
+      "summary": "Storage diagnostic tool for PSVita.",
+      "author": "HoloFlix",
+      "version": "v.1.0.0",
+      "title_id": "VSHL00001",
+      "description": "Vita Storage Health is an all-in-one storage diagnostic, benchmarking, maintenance, and TaiHEN plugin management suite for the PlayStation Vita (PCH-1000 / PCH-2000 / PS TV).\nDeveloped in native C using Vita2D, it provides deep hardware inspection, real-time read/write throughput benchmarks, sector surface health scanning, fake MicroSD card capacity detection, system maintenance tools, and a protected TaiHEN plugin manager.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/7cab5d883b727848115fc19499fed5071db34f18472742b6ff587c9611efeda9.png",
+      "screenshots": [],
+      "release_url": "https://github.com/HoloFlix/VitaStorageHealth/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "VitaStorageHealth.vpk",
+          "url": "https://github.com/HoloFlix/VitaStorageHealth/releases/download/v1.0.0/VitaStorageHealth.vpk",
+          "size": 1238088,
+          "md5": "530cc113768e6eed4a18ee63eacd2876"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-vita:5366",
       "platforms": [
         "psvita"
@@ -191823,6 +192761,37 @@
       "updated_at": "2026-12-18"
     },
     {
+      "id": "vitadbtoo-vita:5787",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "VitaABS",
+      "summary": "Audiobookshelf client for PSVita.",
+      "author": "Breezyslasher",
+      "version": "v.0.4.2",
+      "title_id": "VABS00001",
+      "description": "A native Audiobookshelf client for PlayStation Vita enabling audiobook and podcast playback from your Audiobookshelf server with full controller support.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/c6feab0a398d87d65512d477a20ca53334cbe3ded06b42c69c4d9ea23f115eea.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Breezyslasher/Vita_abs/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "VitaABS.Beta-0.4.2.vpk",
+          "url": "https://github.com/Breezyslasher/Vita_abs/releases/download/Beta-0.4.2/VitaABS.Beta-0.4.2.vpk",
+          "size": 9952081,
+          "md5": "bcb085b48e6ff178048039bc7350fda3"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-vita:30",
       "platforms": [
         "psvita"
@@ -192164,6 +193133,37 @@
       "updated_at": "2026-12-28"
     },
     {
+      "id": "vitadbtoo-vita:5786",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "VitaCam",
+      "summary": "Turn your PSVita into a wireless webcam.",
+      "author": "Gustavo3211",
+      "version": "v.0.1",
+      "title_id": "VCAM00001",
+      "description": "VitaCam turns your PlayStation Vita into a wireless webcam for your PC (OBS Studio, Discord, web browsers).",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/2436c6143f9bc4a9507d842f4708b75aa997337fb8e2d3f168c66eaa9ac9e9e3.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Gustavo3211/VitaCam/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "VitaCam.vpk",
+          "url": "https://github.com/Gustavo3211/VitaCam/releases/download/0.1/VitaCam.vpk",
+          "size": 73265,
+          "md5": "0ef48af5094b2dfe3cd80cbc07ba761f"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-vita:1625",
       "platforms": [
         "psvita"
@@ -192348,6 +193348,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-24"
+    },
+    {
+      "id": "vitadbtoo-vita:5790",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "VitaCybiko 01.19",
+      "summary": "Cybiko Classic and Xtreme emulator for PS Vita.",
+      "author": "TheGh0stShip",
+      "version": "v.0.1.19-preview",
+      "title_id": "VCYB00001",
+      "description": "Cybiko handheld emulation for PlayStation Vita/PSTV, with selectable Classic V1, Classic V2 and Xtreme profiles.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/3657ff9d47249bc3db3f07a1608a84799781de703df31667bca50af7dcadc182.png",
+      "screenshots": [],
+      "release_url": "https://github.com/TheGh0stShip/VitaCybiko/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "VitaCybiko.vpk",
+          "url": "https://github.com/TheGh0stShip/VitaCybiko/releases/download/v0.1.19-preview/VitaCybiko.vpk",
+          "size": 1024204,
+          "md5": "f6e5a004074a096823f45517c22f4860"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "vitadbtoo-vita:1621",
@@ -192663,6 +193694,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2017-09-08"
+    },
+    {
+      "id": "vitadbtoo-vita:5796",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "VitaFin",
+      "summary": "Jellyfin client for PSVita.",
+      "author": "watchmakerers",
+      "version": "v.1.0.0",
+      "title_id": "VFIN00001",
+      "description": "A native homebrew Jellyfin client styled after the PS Vita Settings app (firmware 3.x).",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/3dbd5f2365c8410231f0e164eae2766da80d885e306a092177aa191876f4968a.png",
+      "screenshots": [],
+      "release_url": "https://github.com/watchmakerers/VitaFin/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "VitaFin.vpk",
+          "url": "https://github.com/watchmakerers/VitaFin/releases/download/v1.0.0/VitaFin.vpk",
+          "size": 2266930,
+          "md5": "3c48d714e50b8802cf31f64a92098bda"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "vitadbtoo-vita:5225",
@@ -195567,8 +196629,8 @@
           "format": "vpk",
           "filename": "VitaWoW.vpk",
           "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
-          "size": 26028859,
-          "md5": "21bcef3adca315eae44ea1ea6f3f71ad"
+          "size": 26046792,
+          "md5": "667e94cc03e8af32416e4914f44dc42d"
         }
       ],
       "popularity": 0,
@@ -206405,6 +207467,37 @@
       "updated_at": "2026-11-24"
     },
     {
+      "id": "vitadbtoo-vita:5817",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "YouVita",
+      "summary": "YouTube client for PSVita.",
+      "author": "vitaenterprise",
+      "version": "v.1.0.3",
+      "title_id": "YOUV00001",
+      "description": "YouVita is an unofficial YouTube client built for the PS Vita: it looks like part of the system and works with buttons only or touch only.\nIt plays video at up to 720p and 60 fps with the console's hardware decoder, next to the list it came from or in full screen. It has Home, search with its own keyboard and suggestions, channels, comments, saved videos, history, subtitles, speed and quality options.\nNo Google account and no companion server: subscriptions are stored on the console and can be imported from Google Takeout or NewPipe. Plugins add colours, Home rows, languages and small scripts such as SponsorBlock. In English, Spanish and Portuguese.\nNo live streams, Shorts or Google sign-in. Tested on a PS Vita 2000 with firmware 3.60; PS TV is untested. Its video engine is based on VivoTube (MIT).",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/551217416ca628cd9e97a1aee798b05974656ba84430d55276e11c5ac2192650.png",
+      "screenshots": [],
+      "release_url": "https://github.com/vitaenterprise/youvita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "youvita-1.0.3.vpk",
+          "url": "https://github.com/vitaenterprise/youvita/releases/download/v1.0.3/youvita-1.0.3.vpk",
+          "size": 7574990,
+          "md5": "bc666af7c299a4a6075c1d2077595eb7"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "vitadbtoo-vita:4949",
       "platforms": [
         "psvita"
@@ -208738,6 +209831,37 @@
       "updated_at": "2010-08-05"
     },
     {
+      "id": "vitadbtoo-vita:5816",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Čeština pro PS Vita",
+      "summary": "Czech translation of the PS Vita system software.",
+      "author": "radimovotajemno",
+      "version": "v.1.1",
+      "title_id": "VCZE00001",
+      "description": "Cestina pro PS Vita is a Czech translation of the PS Vita system software, which has no official Czech language option. It covers LiveArea, Settings, system dialogs, built-in applications and the names of system applications (4,420 strings in 111 system files).\n\nThe application reads the system files from the user's own console, replaces the English (United Kingdom) strings with Czech ones and stores the modified copies in ux0:vshPatch, where the bundled vshPatch plugin loads them. Nothing is written to vs0: and no Sony files are included. Other system languages are not changed and games continue to run in English. The translation can be updated and removed from within the application.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/860b8a532fbfa746c79c94d6de26506e8fc4e467deca5568059ee4fc7b373e51.png",
+      "screenshots": [],
+      "release_url": "https://github.com/radimovotajemno/cestina-ps-vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "cestina-vita.vpk",
+          "url": "https://github.com/radimovotajemno/cestina-ps-vita/releases/download/v1.1/cestina-vita.vpk",
+          "size": 782827,
+          "md5": "e0d85ab31b7ababaa7bd08ef1c76383e"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
+    },
+    {
       "id": "universal-db:TehFridge/Zappka3DS",
       "platforms": [
         "3ds"
@@ -208853,6 +209977,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-08-05"
+    },
+    {
+      "id": "vitadbtoo-vita:5793",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "云音",
+      "summary": "Music player with NetEase cloud support.",
+      "author": "ATSPwang618 & Sprite Lisen",
+      "version": "v.1.10",
+      "title_id": "PF2A47F97",
+      "description": "A music player that supports local music library/ NetEase Cloud online playback",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/5494dbd5126250993d946d58ea96bbc8e56023929e49c3c010da39e07385d1d9.png",
+      "screenshots": [],
+      "release_url": "https://github.com/ATSPwang618/YUNYIN/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "yunyin-main.vpk",
+          "url": "https://github.com/ATSPwang618/YUNYIN/releases/download/v1.10/yunyin-main.vpk",
+          "size": 20023735,
+          "md5": "d3023be4eab3dcb7b2cbccabd99ea8ca"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2026-12-29"
     },
     {
       "id": "vitadbtoo-psp:4136",
@@ -209158,5 +210313,18 @@
       "homepage": "https://github.com/Scene-Collective/ps4-hen"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "ps4-goldhen",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "source": "ps4-store",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "source": "ps4-hen",
+      "error": "HTTP Error 403: rate limit exceeded"
+    }
+  ]
 }
