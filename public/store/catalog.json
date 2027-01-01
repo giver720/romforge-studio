@@ -8710,6 +8710,32 @@
       "updated_at": "2026-12-12T22:26:13Z"
     },
     {
+      "id": "ps5-payloads-atlas:aniketoshen.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "AniketosHEN_2.0",
+      "summary": "AniketosHEN 2.1 — Discord: https://discord.gg/xFGK9vnve6",
+      "author": "",
+      "version": "v2.1.3",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/andrew-dll/aniketoshen_2.0",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "aniketoshen.elf",
+          "url": "https://github.com/Andrew-dll/AniketosHEN_2.0/releases/download/v2.1.3/AniketosHEN.elf",
+          "sha256": "109dcf096d64789ba963259ffae987e2fe6ff29e661e8889f86aac35f821c9a1"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-25T08:38:56+08:00"
+    },
+    {
       "id": "vitadbtoo-vita:5716",
       "platforms": [
         "psvita"
@@ -57512,6 +57538,37 @@
       "updated_at": "2006-06-22"
     },
     {
+      "id": "vitadbtoo-vita:5856",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Futurama Vita",
+      "summary": "Port of Futurama: The Game for PSVita.",
+      "author": "joaopedr00000",
+      "version": "v.00.55-beta",
+      "title_id": "FUTU00001",
+      "description": "Port of Futurama: The Game for PSVita. I rebuilt the whole game in C++, one function at a time, straight from the original Xbox code. Graphics go through Direct3D 11 (translated to Vulkan on Linux). Window management, audio and input are handled via SDL3, so you can bring your keyboard or Xbox / DualShock / Switch controller.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Xbox",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/18746b487153dc1ca3d728ce57b841b6e8faeca65a0900aa46864f73d07642c8.png",
+      "screenshots": [],
+      "release_url": "https://github.com/joaopedr00000/Futurama-The-Game-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Futurama-Vita-00.55-Normal.vpk",
+          "url": "https://github.com/joaopedr00000/Futurama-The-Game-Vita/releases/download/v00.55-beta/Futurama-Vita-00.55-Normal.vpk",
+          "size": 3177272,
+          "md5": "0e663e66de3cd31422682826c15d9d08"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2027-01-01"
+    },
+    {
       "id": "vitadbtoo-psp:3848",
       "platforms": [
         "psp"
@@ -58821,7 +58878,7 @@
       "name": "garlic-savemgr",
       "summary": "A Local Save Manager for your PS5",
       "author": "",
-      "version": "v2.0.20",
+      "version": "v2.0.21",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/earthonion/garlic-savemgr",
@@ -58829,15 +58886,15 @@
         {
           "format": "elf",
           "filename": "garlic-savemgr.elf",
-          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.20/garlic-savemgr.elf",
-          "sha256": "6d1679fd066813ef9d5defb1621b9fe57b311445efa66eafcd9fd8c695357a34"
+          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.21/garlic-savemgr.elf",
+          "sha256": "4cb5cd6b8f186c99cd5f6bfbdacdd1b33d09d80e8ccdd199c3c565b3b295c41a"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2027-01-01T11:15:04+08:00"
+      "updated_at": "2027-01-01T16:21:31+08:00"
     },
     {
       "id": "ps5-payloads-atlas:garlic-worker-ps5.elf",
@@ -63769,6 +63826,32 @@
       "updated_at": "2026-11-25"
     },
     {
+      "id": "ps5-payloads-atlas:gt7-ee.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "gt7-enhanced-edition",
+      "summary": "Gran Turismo 7 offline on a jailbroken PS5: online to offline career converter, fairer prizes, automatic backups. PS5 payload for GT7 1.71.",
+      "author": "",
+      "version": "v1.2.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/lowbit/gt7-enhanced-edition",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "gt7-ee.elf",
+          "url": "https://github.com/lowbit/gt7-enhanced-edition/releases/download/v1.2.0/gt7-ee.elf",
+          "sha256": "1056cbaaad3ae434330343c205b9cdc8f0d245de98599b85ba577a23fc25f977"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-30T02:19:44+08:00"
+    },
+    {
       "id": "vitadbtoo-psp:4347",
       "platforms": [
         "psp"
@@ -63953,6 +64036,32 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2025-11-07"
+    },
+    {
+      "id": "ps5-payloads-atlas:guardian.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "Guardian-PS5",
+      "summary": "On-console PS5 family dashboard with daily playtime limits, game approvals and optional suspension.",
+      "author": "",
+      "version": "v2.2.2",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/p1c4ss0/guardian-ps5",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "guardian.elf",
+          "url": "https://github.com/p1c4ss0/Guardian-PS5/releases/download/v2.2.2/Guardian.elf",
+          "sha256": "b1f16e4550ca89a81498062f01ab8b97ca2e8655c312e684cd6e94291b912889"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2027-01-01T01:15:16+08:00"
     },
     {
       "id": "vitadbtoo-vita:688",
@@ -64451,6 +64560,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-01-11"
+    },
+    {
+      "id": "vitadbtoo-vita:5851",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Gunman Clive HD Collection",
+      "summary": "PS Vita port of Gunman Clive HD Collection.",
+      "author": "usineur",
+      "version": "v.0.1",
+      "title_id": "GUNMANHD1",
+      "description": "PS Vita port of Gunman Clive HD Collection (Nintendo Switch; released in Japan as Gunman Story HD Collection), built from your own copy of the game.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: Switch",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/5d6e8166f445cd9648faafae2aded147b2fc18268074440c1c4cf7224cf8adf3.png",
+      "screenshots": [],
+      "release_url": "https://github.com/usineur/gchd/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "gunman.vpk",
+          "url": "https://github.com/usineur/gchd/releases/download/v0.1/gunman.vpk",
+          "size": 1462988,
+          "md5": "eee84271c8bdc8835d3dfa46de244a77"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2027-01-01"
     },
     {
       "id": "vitadbtoo-psp:3355",
@@ -79583,30 +79723,56 @@
       "updated_at": "2026-12-27T06:21:05+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:kstuff-ng-p2k-1.06.4.elf",
+      "id": "ps5-payloads-atlas:kstuff-ng-14.xx.elf",
       "platforms": [
         "ps5"
       ],
-      "name": "kstuff-ng-p2k",
-      "summary": "",
+      "name": "kstuff-ng-14.xx",
+      "summary": "PS5 14.xx kstuff-ng (history from mja00/kstuff-ng feat/14.00-no-tf)",
       "author": "",
-      "version": "v1.06-p2k.4",
+      "version": "v0.2.0",
       "license": null,
       "icon_url": null,
-      "release_url": "https://github.com/pharaoh2k/kstuff-ng-p2k",
+      "release_url": "https://github.com/fenix46/kstuff-ng-14.xx",
       "downloads": [
         {
           "format": "elf",
-          "filename": "kstuff-ng-p2k-1.06.4.elf",
-          "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
-          "sha256": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838"
+          "filename": "kstuff-ng-14.xx.elf",
+          "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf",
+          "sha256": "07805360bf759b0761520ba1f90ba7e32347a8776b5739edc49318e1af162e68"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-31T11:48:14+08:00"
+      "updated_at": "2027-01-01T07:52:03+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:kstuff-ng-p2k-1.06.5.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "kstuff-ng-p2k",
+      "summary": "",
+      "author": "",
+      "version": "v1.06-p2k.5",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/pharaoh2k/kstuff-ng-p2k",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "kstuff-ng-p2k-1.06.5.elf",
+          "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.5/kstuff-ng-p2k-1.06.5.elf",
+          "sha256": "525a4442100db8cf5ff9b1b32470554d205b5510a7243d945cffb85f3282281b"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2027-01-01T18:00:36+08:00"
     },
     {
       "id": "vitadbtoo-psp:3347",
@@ -81967,6 +82133,32 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2007-02-07"
+    },
+    {
+      "id": "ps5-payloads-atlas:leonida-ee.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "leonida-enhanced-edition",
+      "summary": "GTA VI fixes and quality of life payload for jailbroken PS5. Only tested, working features.",
+      "author": "",
+      "version": "v3.4.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/lowbit/leonida-enhanced-edition",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "leonida-ee.elf",
+          "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.4.0/leonida-ee.elf",
+          "sha256": "5994fbde04a2a5e1a50f6e4f4d50e375d262ebe34827c6572c6fc8f7f4e029d1"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-30T23:52:27+08:00"
     },
     {
       "id": "vitadbtoo-psp:3635",
@@ -99551,7 +99743,7 @@
       "name": "Nazi Zombies Portable: Reboot",
       "summary": "3D shooter game for PSP. Created by: Blubswillrule: Coding, Models, GFX, Sounds, Music Ju[s]tice: Maps, Models, GFX Jukki: Coding Biodude: Sounds Dr_Mabuse1981: Sounds Naievil: Coding, NX Maintaining MotoLegacy: Coding, GFX, Music Derped_Crusader: Models, GFX",
       "author": "NZP Team",
-      "version": "Nightly 2026-12-24",
+      "version": "Nightly 2027-01-01",
       "title_id": "NZPO01089",
       "description": "",
       "requirements": "",
@@ -99564,8 +99756,8 @@
           "format": "zip",
           "filename": "nzportable-psp.zip",
           "url": "https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-psp.zip",
-          "size": 73167111,
-          "md5": "5f4b0fd716dfed7682083c1ed9f07b9e"
+          "size": 73169780,
+          "md5": "116ad90f673b1fe0745564287aa1838b"
         }
       ],
       "popularity": 0,
@@ -99597,7 +99789,7 @@
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2027-01-01T02:09:28Z"
+      "updated_at": "2027-01-01T15:45:35Z"
     },
     {
       "id": "hbas-switch:NaziZombiesPortable",
@@ -99640,7 +99832,7 @@
       "name": "Nazi Zombies: Portable",
       "summary": "Nazi Zombies: Portable, a fan-made zombies game on a Quake engine, for PSVITA.",
       "author": "NZP Team",
-      "version": "Nightly 2026-12-24",
+      "version": "Nightly 2027-01-01",
       "title_id": "NZZMBSPTB",
       "description": "Nazi Zombies: Portable, a fan-made zombies game on a Quake engine, for PSVITA.",
       "requirements": "- Data files: extract the data archive to ux0:data/",
@@ -99653,8 +99845,8 @@
           "format": "vpk",
           "filename": "nzportable-vita.vpk",
           "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita.vpk",
-          "size": 2934127,
-          "md5": "74f771b925200dd3afd0e70a3d6e6d83"
+          "size": 2942615,
+          "md5": "00782084a391bf8a1794120d94ed27fc"
         },
         {
           "format": "data",
@@ -100552,7 +100744,7 @@
       "name": "NeoEnabler",
       "summary": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
       "author": "",
-      "version": "v0.9.1",
+      "version": "v0.9.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/gasb07/neoenabler",
@@ -100560,15 +100752,15 @@
         {
           "format": "elf",
           "filename": "neo-manager.elf",
-          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf",
-          "sha256": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300"
+          "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.2/neo-manager.elf",
+          "sha256": "b64936443fa23fa46c49022affb6bd91a793dad033967496c9c630a86529d7e2"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-31T05:27:09+08:00"
+      "updated_at": "2027-01-01T16:10:11+08:00"
     },
     {
       "id": "vitadbtoo-psp:2584",
@@ -108104,6 +108296,32 @@
       "updated_at": "2026-12-29"
     },
     {
+      "id": "ps5-payloads-atlas:omnipad-ce.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "OmniPad-CE",
+      "summary": "Play with Xbox, 8BitDo, Switch Pro and many other controllers on a jailbroken PS5. USB, 2.4 GHz dongles and Bluetooth via a USB adapter, as DualSense controllers.",
+      "author": "",
+      "version": "v1.7.7",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/jpemendonca/omnipad-ce",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "omnipad-ce.elf",
+          "url": "https://github.com/jpemendonca/OmniPad-CE/releases/download/v1.7.7/OmniPad-CE.elf",
+          "sha256": "188b5b1581e18fe88b6c48114d329c63439f5d64a86d4439b1cd2bb1a7b48f1d"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-28T04:41:44+08:00"
+    },
+    {
       "id": "ps5-payloads-atlas:omnipad-ps5-1.0.4.elf",
       "platforms": [
         "ps5"
@@ -109179,6 +109397,37 @@
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
       "updated_at": "2022-08-24T21:57:13Z"
+    },
+    {
+      "id": "vitadbtoo-vita:5857",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "OpenBOTW Vita",
+      "summary": "Engine rewrite of The Legend of Zelda: Breath of the Wild.",
+      "author": "j-w-i",
+      "version": "v.0.1.0",
+      "title_id": "OBWV00001",
+      "description": "A game engine for the PlayStation Vita, written from scratch, that plays the opening of The Legend of Zelda: Breath of the Wild from your own Wii U copy of the game. The engine draws with the Vita's own GPU (SceGxm). It is not an emulator and does not run the Wii U program. A converter on your computer reads your game files and turns them into files the Vita can load. The engine then plays the game's own world, models, animations, text, sound and scenes from those files.",
+      "requirements": "- Game Data Files: Wii U",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/18746b487153dc1ca3d728ce57b841b6e8faeca65a0900aa46864f73d07642c8.png",
+      "screenshots": [],
+      "release_url": "https://github.com/j-w-i/OpenBOTW-Vita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "OpenBOTWVita.vpk",
+          "url": "https://github.com/j-w-i/OpenBOTW-Vita/releases/download/v0.1.0/OpenBOTWVita.vpk",
+          "size": 1944450,
+          "md5": "dbc10e27a9c6700687ff57fdfe832295"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2027-01-01"
     },
     {
       "id": "vitadbtoo-psp:3023",
@@ -114028,6 +114277,32 @@
       "updated_at": "2008-03-16"
     },
     {
+      "id": "ps5-payloads-atlas:pbz-fg-v0.4.3.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "pbz-fg",
+      "summary": "Frame Generation for Phantom Blade Zero on PS5 (built on ps5-fgng).",
+      "author": "",
+      "version": "v0.4.3",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/newheath/pbz-fg",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "pbz-fg-v0.4.3.elf",
+          "url": "https://github.com/newHeath/pbz-fg/releases/download/v0.4.3/pbz-fg-v0.4.3.elf",
+          "sha256": "40de52337b11b109c8469f0e1dd82028498c4a4d27a7837d3d2fdf658f143a05"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-31T02:11:37+08:00"
+    },
+    {
       "id": "vitadbtoo-vita:358",
       "platforms": [
         "psvita"
@@ -117822,30 +118097,30 @@
       "updated_at": "2026-11-11"
     },
     {
-      "id": "ps5-payloads-atlas:plancia_v0.21.elf",
+      "id": "ps5-payloads-atlas:plancia_v0.22.elf",
       "platforms": [
         "ps5"
       ],
       "name": "plancia",
       "summary": "Your PS5's bridge: space, files, homebrew catalogue, versions and crash diagnostics in one page (homebrew payload)",
       "author": "",
-      "version": "v0.21",
+      "version": "v0.22",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/nakashiko/plancia",
       "downloads": [
         {
           "format": "elf",
-          "filename": "plancia_v0.21.elf",
-          "url": "https://github.com/Nakashiko/plancia/releases/download/v0.21/plancia_v0.21.elf",
-          "sha256": "04f5d99a9119de20324d04dc8f0109358eb39e07c5e5face98edc5f14d499b9b"
+          "filename": "plancia_v0.22.elf",
+          "url": "https://github.com/Nakashiko/plancia/releases/download/v0.22/plancia_v0.22.elf",
+          "sha256": "9bebcc401186b401c205de061ed808824f3bcc7ab06e1f18d8b9c4ec5485766f"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-31T03:22:07+08:00"
+      "updated_at": "2027-01-01T23:09:41+08:00"
     },
     {
       "id": "vitadbtoo-psp:2125",
@@ -119943,6 +120218,37 @@
       "updated_at": "2026-11-11"
     },
     {
+      "id": "vitadbtoo-vita:5853",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Pokemon HeartGold",
+      "summary": "Port of Pokemon Sacred Gold Plus for PSVita.",
+      "author": "Arfatnaik0",
+      "version": "v.2.0.0",
+      "title_id": "PKMNHG001",
+      "description": "Native-speed single-screen 16:9 widescreen (960×544) PlayStation Vita port of Pokemon Sacred Gold Plus, powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: NDS",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/808001f784b442c5db59a71e7c793d45c0828a1223d418209451cadc306c9685.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Pokemon-HeartGold-v2.0.0.vpk",
+          "url": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v2.0.0/Pokemon-HeartGold-v2.0.0.vpk",
+          "size": 70840555,
+          "md5": "ed13bdaf3f2a7a7f19e32fdd17811542"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2027-01-01"
+    },
+    {
       "id": "vitadbtoo-vita:5222",
       "platforms": [
         "psvita"
@@ -120065,6 +120371,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2014-04-17"
+    },
+    {
+      "id": "vitadbtoo-vita:5852",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Pokemon Platinum",
+      "summary": "Port of Pokemon Platinum for PSVita.",
+      "author": "Arfatnaik0",
+      "version": "v.2.0.0",
+      "title_id": "PKMNPT001",
+      "description": "Native-speed single-screen 16:9 widescreen (960Ãƒâ€”544) PlayStation Vita port of PokÃƒÂ©mon Platinum (PKMNPT001), powered by static AOT ARMv5->ARMv7-A recompilation, native ARM7 HLE, and hardware-accelerated vitaGL (SGX543MP4+) 3D rendering across all 4 Vita CPU cores.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: NDS",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/da70f6faa6876f86f8d49dbc4d2517f75d07d13bf13b54c12f69a73a2017e579.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "Pokemon-Platinum-v1.0.0.vpk",
+          "url": "https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita/releases/download/v2.0.0/Pokemon-Platinum-v1.0.0.vpk",
+          "size": 107975375,
+          "md5": "c8b8cf7af8289d52d42913e5f7b9f18a"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2027-01-01"
     },
     {
       "id": "vitadbtoo-vita:5235",
@@ -123307,6 +123644,37 @@
       "updated_at": "2011-12-09"
     },
     {
+      "id": "vitadbtoo-vita:5861",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Project VITAnum",
+      "summary": "Port of Pokemon Platinum for PSVita.",
+      "author": "hypnomalice",
+      "version": "v.1.0",
+      "title_id": "VITANUM01",
+      "description": "A native PlayStation Vita (ARMv7 / VitaGL) port of PokÃ©mon Platinum with widescreen presentation, quality-of-life options, and a built-in data-driven modding framework, based on xgcModding/platinum.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: NDS",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/60455c7bbff955951b3733e692076efc91643d97f55448868739b373376cc13c.png",
+      "screenshots": [],
+      "release_url": "https://github.com/hypnomalice/Project-VITAnum/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "VITAnum.vpk",
+          "url": "https://github.com/hypnomalice/Project-VITAnum/releases/download/v1.0/VITAnum.vpk",
+          "size": 6503010,
+          "md5": "9379afd8bd672a164891195f7ed009b5"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2027-01-01"
+    },
+    {
       "id": "vitadbtoo-vita:95",
       "platforms": [
         "psvita"
@@ -124087,7 +124455,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 7729,
+      "popularity": 7825,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -124114,7 +124482,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 484,
+      "popularity": 498,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -124490,30 +124858,30 @@
       "updated_at": "2026-10-04T22:53:02+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5-dump-forge-0.7.3-ps5.elf",
+      "id": "ps5-payloads-atlas:ps5-dump-forge-0.7.4-ps5.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-dump-forge",
       "summary": "A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself.",
       "author": "",
-      "version": "v0.7.3",
+      "version": "v0.7.4",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/quer3q/ps5-dump-forge",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5-dump-forge-0.7.3-ps5.elf",
-          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf",
-          "sha256": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8"
+          "filename": "ps5-dump-forge-0.7.4-ps5.elf",
+          "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.4/ps5-dump-forge-0.7.4-ps5.elf",
+          "sha256": "fd1e790fe693349f082da0985e7df93c4ab446002007ecebde8cc577967cfc88"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-27T23:38:16+08:00"
+      "updated_at": "2027-01-01T23:38:03+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-exporter.elf",
@@ -124618,6 +124986,58 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2026-06-19T20:34:09+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:120hz-force.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-force-120hz",
+      "summary": "Payload ELF independiente para PS5 (jailbreak) que solo fuerza 120Hz en juegos. Fork reducido de ps-patch-system (Apache-2.0).",
+      "author": "",
+      "version": "v2.2.1",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/dsancalm/ps5-force-120hz",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "120hz-force.elf",
+          "url": "https://github.com/dsancalm/ps5-force-120hz/releases/download/v2.2.1/120hz-force.elf",
+          "sha256": "afaf6a814bb2a2c352ebf88af2064c559a64d5b2a16c4ff3fe5db4381c77d37f"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-31T15:24:56+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:vrr-on.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-freesync-vrr-unlock",
+      "summary": "Unlocks PS5 VRR for FreeSync monitors over HDMI 2.0(b) + VRR on FW 5.00 and older.",
+      "author": "",
+      "version": "v1.3.9",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "vrr-on.elf",
+          "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/download/v1.3.9/vrr-on.elf",
+          "sha256": "a18dd334050eabc896860fbd40d8dd841ce79e17f542339af77b948811efe592"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-26T05:30:20+08:00"
     },
     {
       "id": "ps5-payloads-atlas:game-compressor.elf",
@@ -124774,6 +125194,58 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2026-12-06T07:34:48+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5-home-v0.2.0.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-home",
+      "summary": "Automatically finds the web pages running on a jailbroken PS5 and lists them in one page, with icons and favorites, on your phone, PC or the console.",
+      "author": "",
+      "version": "v0.2.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/eduruiz/ps5-home",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5-home-v0.2.0.elf",
+          "url": "https://github.com/Eduruiz/ps5-home/releases/download/v0.2.0/ps5-home-v0.2.0.elf",
+          "sha256": "bcfbd471ddb7100462e3eaee7b7cb96106c4347449260da1eb9bd26480f5ae12"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-18T08:31:16+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5-home-recorder.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-home-recorder",
+      "summary": "Full-screen PS5 recording from a payload - 15-60 fps with audio.",
+      "author": "",
+      "version": "v1.0.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/make-it-goddamn-work/ps5-home-recorder",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5-home-recorder.elf",
+          "url": "https://github.com/Make-It-Goddamn-Work/ps5-home-recorder/releases/download/v1.0.0/ps5-home-recorder.elf",
+          "sha256": "f2c8023de100b22daa15778a2d17281354e611909ec58c53996995495ab6dec6"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-11-18T02:33:22+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-homeassistant.elf",
@@ -125088,30 +125560,30 @@
       "updated_at": "2026-11-23T06:59:16+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:patchdl_0.3.21.elf",
+      "id": "ps5-payloads-atlas:patchdl_0.3.22.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-patchdl",
       "summary": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
       "author": "",
-      "version": "v0.3.21",
+      "version": "v0.3.22",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/knutwurst/ps5-patchdl",
       "downloads": [
         {
           "format": "elf",
-          "filename": "patchdl_0.3.21.elf",
-          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/patchdl_0.3.21.elf",
-          "sha256": "8a1d995a10119e8832abff99a115b5024a0dda89e3d907e0eee9fae5e8513c97"
+          "filename": "patchdl_0.3.22.elf",
+          "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.22/patchdl_0.3.22.elf",
+          "sha256": "a5948b62e618e790a1dfa50ee8d2cc11f9922ade5d1d5570549c15157c47b22b"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2027-01-01T00:19:39+08:00"
+      "updated_at": "2027-01-01T17:23:21+08:00"
     },
     {
       "id": "ps5-payloads-atlas:pldmgr-ng_v0.7.8.elf",
@@ -125244,6 +125716,32 @@
       "updated_at": "2027-01-01T10:11:29+08:00"
     },
     {
+      "id": "ps5-payloads-atlas:seqmgr.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-seqmgr",
+      "summary": "Web-based payload sequencer, config editor, and game launcher for jailbroken PS5 consoles",
+      "author": "",
+      "version": "v1.0.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/natedogg118/ps5-seqmgr",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "seqmgr.elf",
+          "url": "https://github.com/natedogg118/ps5-seqmgr/releases/download/v1.0.0/seqmgr.elf",
+          "sha256": "139341a0c60e2cdcab6802e25ecf71d1c27116cfc99b0ff63f5f289a1a8e5127"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-28T14:55:14+08:00"
+    },
+    {
       "id": "ps5-payloads-atlas:ps5-signal.elf",
       "platforms": [
         "ps5"
@@ -125320,6 +125818,32 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2026-12-30T10:13:52+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:ps5_suite_server.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "PS5-Suite",
+      "summary": "All-in-one companion for a jailbroken PS5: files, games, PKG install, Remote Play (Windows and Android), trophies, saves and monitoring. For Windows, Linux, macOS and Android. In 10 languages.",
+      "author": "",
+      "version": "v8.3.4",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/manos555555/ps5-suite",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "ps5_suite_server.elf",
+          "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/ps5_suite_server.elf",
+          "sha256": "5d9bdb857e1fb1575351c6067b1a0b0e67c1b5870d7573fb6b03f5438e4b1c0c"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-31T21:00:43+08:00"
     },
     {
       "id": "ps5-payloads-atlas:syslang-zh-hans-v0.3.elf",
@@ -125504,6 +126028,32 @@
       "updated_at": "2026-11-22T23:42:58+08:00"
     },
     {
+      "id": "ps5-payloads-atlas:usb_vol_max.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-usb-vol-max",
+      "summary": "PS5 payload that fixes quiet USB headsets and UAC1 DACs by raising FreeBSD /dev/mixer* playback channels from 75% to 100% (0 dB).",
+      "author": "",
+      "version": "v1.0.0",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/fiqiri-arifi/ps5-usb-vol-max",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "usb_vol_max.elf",
+          "url": "https://github.com/Fiqiri-Arifi/ps5-usb-vol-max/releases/download/v1.0.0/usb_vol_max.elf",
+          "sha256": "f7045fc32080c8c2d96b2b85d51daa10984ddba5fdde4799c51e6c84812c2a06"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-21T09:04:01+08:00"
+    },
+    {
       "id": "ps5-payloads-atlas:ps5-vicefx-1.1.2.elf",
       "platforms": [
         "ps5"
@@ -125608,6 +126158,32 @@
       "updated_at": "2026-12-29T08:12:14+08:00"
     },
     {
+      "id": "ps5-payloads-atlas:wledambient-1.0.1-ps5.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-wled-ambient",
+      "summary": "Ambient light (ambilight) for a jailbroken PS5: captures the screen on the console and drives WLED over DDP — no PC in the loop",
+      "author": "",
+      "version": "v1.0.1",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/mjasadi72/ps5-wled-ambient",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "wledambient-1.0.1-ps5.elf",
+          "url": "https://github.com/MJAsadi72/ps5-wled-ambient/releases/download/v1.0.1/WledAmbient-1.0.1-ps5.elf",
+          "sha256": "179ca05ae15c62b71e7f02ccb5d98c75a03b3fed11e853ae999dc1ce73e7e45b"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-19T01:11:43+08:00"
+    },
+    {
       "id": "ps5-payloads-atlas:browser_appcache_remove.elf",
       "platforms": [
         "ps5"
@@ -125658,6 +126234,32 @@
       "license_url": null,
       "popularity": null,
       "updated_at": "2026-10-14T22:51:14+08:00"
+    },
+    {
+      "id": "ps5-payloads-atlas:dlmgr_v0.1.1.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5_download_manager",
+      "summary": "Web-based download manager payload for jailbroken PS5: queues, resume, multi-connection downloads and a link grabber.",
+      "author": "",
+      "version": "v0.1.1",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/techsociology/ps5_download_manager",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "dlmgr_v0.1.1.elf",
+          "url": "https://github.com/Techsociology/ps5_download_manager/releases/download/v0.1.1/dlmgr_v0.1.1.elf",
+          "sha256": "237923948c3874fbafa347c6b2cdd0c0917352f698df9c258363b232d17ae397"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2026-12-23T06:35:26+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5_console.elf",
@@ -125847,30 +126449,30 @@
       "updated_at": "2026-10-08T09:26:07+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-14.0.23.elf",
+      "id": "ps5-payloads-atlas:ps5upload-14.0.25.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v14.0.23",
+      "version": "v14.0.25",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-14.0.23.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/ps5upload-14.0.23.elf",
-          "sha256": "2cc487c0492fe9c7d3a7ec2a248316f24e576c56d82c7159fcd8e1c21bcf0fae"
+          "filename": "ps5upload-14.0.25.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/ps5upload-14.0.25.elf",
+          "sha256": "a44529c230d455c837d1d706c5f3f2ea48ad5a2265906343bb185c9c41b9ec78"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2027-01-01T10:50:35+08:00"
+      "updated_at": "2027-01-01T22:29:35+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -146946,6 +147548,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-11-11"
+    },
+    {
+      "id": "vitadbtoo-vita:5858",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Resident Evil 3",
+      "summary": "Port of Resident Evil 3: Nemesis for PSVita.",
+      "author": "yui2yuis",
+      "version": "v.1.0.0",
+      "title_id": "RE3V00001",
+      "description": "1999 Resident Evil 3: Nemesis (GOG version) Win32 x86 static recuperpcrecomp) and vitaGLAn unofficial fan port port ported to the PlayStation Vita native ARMv7 code with hardware acceleration.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/5026c48a7886007fe4363c95ee14d69c464cc19b7c4c80813e3809f5ffc891b5.png",
+      "screenshots": [],
+      "release_url": "https://github.com/yui2yuis/re3-recomp/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "re3_vita.vpk",
+          "url": "https://github.com/yui2yuis/re3-recomp/releases/download/v1.0.0/re3_vita.vpk",
+          "size": 12749074,
+          "md5": "cd3431e20d3935996689a9f2d89880b7"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2027-01-01"
     },
     {
       "id": "vitadbtoo-vita:1768",
@@ -174572,6 +175205,37 @@
       "updated_at": "2008-02-11"
     },
     {
+      "id": "vitadbtoo-vita:5859",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "Tales of the Abyss",
+      "summary": "Port of Tales of the Abuss for PSVita.",
+      "author": "YoGfsBf",
+      "version": "v.1.0.1",
+      "title_id": "TOAP00001",
+      "description": "A native PS Vita static recompilation port of Tales of the Abyss (US PS2, SLUS-21386), built with VitaSDK and a custom PS2 HLE/GXM graphics, audio, and input runtime.",
+      "requirements": "- Game Data Files: PS2",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/e606db93f8f5b4006ad5d06ada84a00c8783cb278996db9f5b79256abf37b8c7.png",
+      "screenshots": [],
+      "release_url": "https://github.com/YoGfsBf/ToA-Release-v1.0/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "TalesOfTheAbyss_v1.0.1.vpk",
+          "url": "https://github.com/YoGfsBf/ToA-Release-v1.0/releases/download/v1.0.1/TalesOfTheAbyss_v1.0.1.vpk",
+          "size": 11568363,
+          "md5": "258a56ff652754fccefb98c120e61f47"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2027-01-01"
+    },
+    {
       "id": "vitadbtoo-psp:2778",
       "platforms": [
         "psp"
@@ -191408,7 +192072,7 @@
       "name": "vibe-machine",
       "summary": "Vibe Machine: a loud 90s pocket synth & groovebox for the Nintendo 3DS (homebrew), powered by AMY",
       "author": "Ronald Noble",
-      "version": "v0.6.0",
+      "version": "v0.6.1",
       "license": "MIT License",
       "icon_url": "https://raw.githubusercontent.com/noble1911/vibe-machine/main/cia/icon.png",
       "release_url": "https://github.com/noble1911/vibe-machine/releases",
@@ -191416,20 +192080,20 @@
         {
           "format": "3dsx",
           "filename": "vibe-machine.3dsx",
-          "url": "https://github.com/noble1911/vibe-machine/releases/download/v0.6.0/vibe-machine.3dsx",
-          "size": 5415388
+          "url": "https://github.com/noble1911/vibe-machine/releases/download/v0.6.1/vibe-machine.3dsx",
+          "size": 5427080
         },
         {
           "format": "cia",
           "filename": "vibe-machine.cia",
-          "url": "https://github.com/noble1911/vibe-machine/releases/download/v0.6.0/vibe-machine.cia",
-          "size": 5436352
+          "url": "https://github.com/noble1911/vibe-machine/releases/download/v0.6.1/vibe-machine.cia",
+          "size": 5444544
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-31T15:36:52Z"
+      "updated_at": "2027-01-01T15:51:31Z"
     },
     {
       "id": "vitadbtoo-psp:3996",
@@ -191735,30 +192399,30 @@
       "updated_at": "2007-09-30"
     },
     {
-      "id": "ps5-payloads-atlas:vimodloader-beta-0.36.elf",
+      "id": "ps5-payloads-atlas:vimodloader-beta-0.36.2.elf",
       "platforms": [
         "ps5"
       ],
       "name": "VIModLoader",
       "summary": "Runs PC mods for GTA VI on PS5, as they are. Beta.",
       "author": "",
-      "version": "beta-0.36",
+      "version": "beta-0.36.2",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/flashierpeak/vimodloader",
       "downloads": [
         {
           "format": "elf",
-          "filename": "vimodloader-beta-0.36.elf",
-          "url": "https://github.com/flashierpeak/VIModLoader/releases/download/beta-0.36/VImodloader-beta-0.36.elf",
-          "sha256": "ddf057bb7f48d49d3444daa68f3492b673565fd86933444975a87b6e5fb100a7"
+          "filename": "vimodloader-beta-0.36.2.elf",
+          "url": "https://github.com/flashierpeak/VIModLoader/releases/download/beta-0.36.2/VImodloader-beta-0.36.2.elf",
+          "sha256": "9135b03522f1319fb97c388929bf99c18083e0bcf8aa1e764b5a7ed93b1e77ad"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-30T23:09:09+08:00"
+      "updated_at": "2027-01-01T18:51:41+08:00"
     },
     {
       "id": "vitadbtoo-vita:5434",
@@ -195285,6 +195949,37 @@
       "updated_at": "2016-08-18"
     },
     {
+      "id": "vitadbtoo-vita:5860",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "VitaColors",
+      "summary": "Tool to change colors for the home screen.",
+      "author": "starsworldxp",
+      "version": "v.1.0",
+      "title_id": "VCOL00001",
+      "description": "Give your PS Vita's home screen new colors, from an app on the Vita itself!",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/874c11d22f4ad80f28fa978fb7e372b2e44a6939a31a9775296670071cca6ad9.png",
+      "screenshots": [],
+      "release_url": "https://github.com/starsworldxp/VitaColors",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "vitadb2424-VitaColors.vpk",
+          "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2424-VitaColors.vpk",
+          "size": 508394,
+          "md5": "28ae87de346b62d10f121014489efe0e"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2027-01-01"
+    },
+    {
       "id": "vitadbtoo-vita:266",
       "platforms": [
         "psvita"
@@ -197635,6 +198330,37 @@
       "updated_at": "2016-09-02"
     },
     {
+      "id": "vitadbtoo-vita:5855",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "VitaSiege",
+      "summary": "Engine rewrite of Dungeon Siege.",
+      "author": "Paxrisen",
+      "version": "v.1.0",
+      "title_id": "DSVT00001",
+      "description": "VitaSiege is a newly written engine in C that reads the data files of your own copy of Dungeon Siege. It is not an emulator and contains no game files and no original game code.",
+      "requirements": "- libshacccg.suprx\n- Game Data Files: PC",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/e6ca531dde9514bc79061ed345b03cc522bb3fe7af365ead7d215ea64e8ac4b9.png",
+      "screenshots": [],
+      "release_url": "https://github.com/Paxrisen/VitaSiege/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "VitaSiege_1.0.vpk",
+          "url": "https://github.com/Paxrisen/VitaSiege/releases/download/1.0/VitaSiege_1.0.vpk",
+          "size": 1653593,
+          "md5": "860784e2076a35dcca8722a4678ab846"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2027-01-01"
+    },
+    {
       "id": "vitadbtoo-vita:4824",
       "platforms": [
         "psvita"
@@ -197943,6 +198669,37 @@
       "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
       "license_url": null,
       "updated_at": "2026-12-22"
+    },
+    {
+      "id": "vitadbtoo-vita:5854",
+      "platforms": [
+        "psvita"
+      ],
+      "name": "VitaSwap",
+      "summary": "Shared Livearea layout for shared SD2Vita between consoles.",
+      "author": "AirAlarm",
+      "version": "v.0.20",
+      "title_id": "VSWP00002",
+      "description": "VitaSwap is a utility for PS Vita on firmware 3.65 with Enso/taiHEN that keeps one shared LiveArea home-screen layout when an SD2Vita card is moved between a PCH-1000 (Fat) and a PCH-2000 (Slim). It stores icon and folder positions, including nested folder contents and hidden duplicate IDs, in a portable text layout on the card. On restore it copies the home-screen database into memory, applies the saved layout through the system SQLite in one transaction, builds a matching iconlayout.ini, and stages a replacement database for an early-boot plugin to install before SceShell opens it. An optional background worker can request automatic restore after a card swap updates the database and can save a stable layout snapshot to the card after ordinary home-screen changes. Wallpapers, page colours and per-console system-app positions are not synchronized; games, saves, licences, account data and game folders are not modified.",
+      "requirements": "",
+      "license": null,
+      "icon_url": "https://raw.githubusercontent.com/DrDecki/VitaDBtoo-db/main/icons/f38e25267234981b1df12532c4e2b4f8ae1d86d2fcd030ee01956b3c5c3bd4bd.png",
+      "screenshots": [],
+      "release_url": "https://github.com/AirAlarm/vita-swap/releases",
+      "downloads": [
+        {
+          "format": "vpk",
+          "filename": "VitaSwap-0.20.vpk",
+          "url": "https://github.com/AirAlarm/vita-swap/releases/download/v0.20/VitaSwap-0.20.vpk",
+          "size": 193044,
+          "md5": "b2ff50d6579222d1d25f8d38897266f1"
+        }
+      ],
+      "popularity": 0,
+      "source": "VitaDBtoo",
+      "source_url": "https://github.com/DrDecki/VitaDBtoo-db",
+      "license_url": null,
+      "updated_at": "2027-01-01"
     },
     {
       "id": "vitadbtoo-vita:5394",
@@ -198626,8 +199383,8 @@
           "format": "vpk",
           "filename": "VitaWoW.vpk",
           "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
-          "size": 26051410,
-          "md5": "ee6d72653abd48f8614495a063800e75"
+          "size": 26237803,
+          "md5": "af3b657ab16cac410266e7cbe5d31a1a"
         }
       ],
       "popularity": 0,
