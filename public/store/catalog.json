@@ -10949,8 +10949,8 @@
           "format": "zip",
           "filename": "ARK-5.zip",
           "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
-          "size": 354206,
-          "md5": "3699292c9cdcad61a59e2037ede122dd"
+          "size": 354202,
+          "md5": "7e9587cd365dd7e38ea05ca658874f9e"
         }
       ],
       "popularity": 0,
@@ -27041,7 +27041,7 @@
       "name": "ChatNow",
       "summary": "Nintendo 3DS chatting app with Miis, images, voice and video calls.",
       "author": "jamesrhg",
-      "version": "v1.0.4",
+      "version": "v1.0.5",
       "license": null,
       "icon_url": "https://raw.githubusercontent.com/jamesrhg/chatnow/refs/heads/main/meta/icon.png",
       "release_url": "https://github.com/jamesrhg/chatnow/releases",
@@ -27049,14 +27049,14 @@
         {
           "format": "cia",
           "filename": "ChatNow.cia",
-          "url": "https://github.com/jamesrhg/chatnow/releases/download/v1.0.4/ChatNow.cia",
-          "size": 58651584
+          "url": "https://github.com/jamesrhg/chatnow/releases/download/v1.0.5/ChatNow.cia",
+          "size": 64730048
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-13T05:53:55Z"
+      "updated_at": "2026-12-31T20:25:15Z"
     },
     {
       "id": "hbas-switch:ChatNX",
@@ -29030,7 +29030,7 @@
       "name": "Cinnamon",
       "summary": "A GameMaker: Studio game runner that runs games like UNDERTALE and DELTARUNE",
       "author": "Project Sunshine",
-      "version": "v1.08",
+      "version": "v1.09",
       "license": "GNU Affero General Public License v3.0",
       "icon_url": "https://raw.githubusercontent.com/Project-Sunshine-Native/cinnamon-runner/refs/heads/main/resources/3ds/meta/icon.png",
       "release_url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/releases",
@@ -29038,14 +29038,14 @@
         {
           "format": "cia",
           "filename": "cinnamon.cia",
-          "url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/releases/download/v1.08/cinnamon.cia",
-          "size": 6185920
+          "url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/releases/download/v1.09/cinnamon.cia",
+          "size": 6276032
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-07T00:45:00Z"
+      "updated_at": "2026-12-31T23:52:51Z"
     },
     {
       "id": "vitadbtoo-psp:2193",
@@ -58821,7 +58821,7 @@
       "name": "garlic-savemgr",
       "summary": "A Local Save Manager for your PS5",
       "author": "",
-      "version": "v2.0.16",
+      "version": "v2.0.20",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/earthonion/garlic-savemgr",
@@ -58829,15 +58829,15 @@
         {
           "format": "elf",
           "filename": "garlic-savemgr.elf",
-          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.16/garlic-savemgr.elf",
-          "sha256": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24"
+          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.20/garlic-savemgr.elf",
+          "sha256": "6d1679fd066813ef9d5defb1621b9fe57b311445efa66eafcd9fd8c695357a34"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-31T07:35:50+08:00"
+      "updated_at": "2027-01-01T11:15:04+08:00"
     },
     {
       "id": "ps5-payloads-atlas:garlic-worker-ps5.elf",
@@ -99591,13 +99591,13 @@
           "format": "zip",
           "filename": "nzportable-3ds.zip",
           "url": "https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-3ds.zip",
-          "size": 73315772
+          "size": 73304210
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-24T14:47:20Z"
+      "updated_at": "2027-01-01T02:09:28Z"
     },
     {
       "id": "hbas-switch:NaziZombiesPortable",
@@ -105583,14 +105583,14 @@
         "wii"
       ],
       "name": "nReader",
-      "summary": "Wii NAND Report Tool",
-      "description": "Generates a detailed report of your Wii NAND history on a public database.",
+      "summary": "Wii report tool",
+      "description": "\nCreates a detailed report of your Wii and sends it to local drives as well as our online database at https://nreader.eu.\nOnline reports are public and include non-sensitive yet personal data. To keep yours private, disconnect your Wii from the Internet first.\n\nNot compatible with the Wii U's vWii (yet) or Dolphin Emulator.\n    ",
       "categories": [
         "utilities"
       ],
       "requirements": "wii · wii_mini · Wii Remote",
       "author": "hediibl",
-      "version": "2.5",
+      "version": "3.0.0",
       "title_id": "000100014E64C2F0",
       "license": null,
       "icon_url": "https://hbb1.oscwii.org/api/contents/nReader/icon.png",
@@ -105600,14 +105600,14 @@
           "format": "zip",
           "filename": "nReader.zip",
           "url": "https://hbb1.oscwii.org/api/contents/nReader/nReader.zip",
-          "size": 861184
+          "size": 238511
         }
       ],
       "source": "Open Shop Channel",
       "source_url": "https://oscwii.org/",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-01-03T00:00:00+00:00"
+      "updated_at": "2026-12-29T00:00:00+00:00"
     },
     {
       "id": "vitadbtoo-vita:436",
@@ -105653,28 +105653,28 @@
       "name": "NSA",
       "summary": "Open source title manager for the Nintendo 3DS: install CIAs, manage titles and files, and send games to another 3DS. Based on FBI.",
       "author": "tinaut1986",
-      "version": "v1.1.17",
+      "version": "v1.1.18",
       "license": "MIT License",
       "icon_url": "https://raw.githubusercontent.com/tinaut1986/NSA/master/meta/icon_3ds.png",
       "release_url": "https://github.com/tinaut1986/NSA/releases",
       "downloads": [
         {
           "format": "3dsx",
-          "filename": "NSA-v1.1.17.3dsx",
-          "url": "https://github.com/tinaut1986/NSA/releases/download/v1.1.17/NSA-v1.1.17.3dsx",
-          "size": 5151908
+          "filename": "NSA-v1.1.18.3dsx",
+          "url": "https://github.com/tinaut1986/NSA/releases/download/v1.1.18/NSA-v1.1.18.3dsx",
+          "size": 5163624
         },
         {
           "format": "cia",
-          "filename": "NSA-v1.1.17.cia",
-          "url": "https://github.com/tinaut1986/NSA/releases/download/v1.1.17/NSA-v1.1.17.cia",
-          "size": 3990464
+          "filename": "NSA-v1.1.18.cia",
+          "url": "https://github.com/tinaut1986/NSA/releases/download/v1.1.18/NSA-v1.1.18.cia",
+          "size": 3998656
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-31T14:29:25Z"
+      "updated_at": "2026-12-31T18:25:48Z"
     },
     {
       "id": "vitadbtoo-vita:5675",
@@ -109658,30 +109658,30 @@
       "updated_at": "2018-05-24"
     },
     {
-      "id": "ps5-payloads-atlas:openleonidamenu-v0.8.0-7f296527.elf",
+      "id": "ps5-payloads-atlas:openleonidamenu-v0.8.1-f03d22a82.elf",
       "platforms": [
         "ps5"
       ],
       "name": "OpenLeonidaMenu",
       "summary": "",
       "author": "",
-      "version": "v0.8.0-menu",
+      "version": "v0.8.1-menu",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/jamesst20/openleonidamenu",
       "downloads": [
         {
           "format": "elf",
-          "filename": "openleonidamenu-v0.8.0-7f296527.elf",
-          "url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.0-menu/OpenLeonidaMenu-v0.8.0-7f296527.elf",
-          "sha256": "7aea0b4f12e81556925fbd241cbe481cd59e29ee269b42af9479e0d4bdf4e483"
+          "filename": "openleonidamenu-v0.8.1-f03d22a82.elf",
+          "url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.1-menu/OpenLeonidaMenu-v0.8.1-f03d22a82.elf",
+          "sha256": "8162cce0c0c7d6e8f9bb1ab5b58c80441ddc3098c2b109f1feacadf328d121b1"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-31T03:59:38+08:00"
+      "updated_at": "2027-01-01T02:36:25+08:00"
     },
     {
       "id": "vitadbtoo-vita:5231",
@@ -124087,7 +124087,7 @@
           "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
         }
       ],
-      "popularity": 7672,
+      "popularity": 7729,
       "source": "PS4 Homebrew Store",
       "source_url": "https://github.com/LightningMods/PS4-Store",
       "license_url": null,
@@ -124114,7 +124114,7 @@
           "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
         }
       ],
-      "popularity": 479,
+      "popularity": 484,
       "source": "PS4HEN",
       "source_url": "https://github.com/Scene-Collective/ps4-hen",
       "license_url": null,
@@ -124568,30 +124568,30 @@
       "updated_at": "2026-08-09T00:39:00+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5-fg-ng-1.0.0.elf",
+      "id": "ps5-payloads-atlas:ps5-fg-ng-1.0.1.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-fgng",
       "summary": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.",
       "author": "",
-      "version": "v1.0.0",
+      "version": "v1.0.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/swordpdf/ps5-fgng",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5-fg-ng-1.0.0.elf",
-          "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
-          "sha256": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156"
+          "filename": "ps5-fg-ng-1.0.1.elf",
+          "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
+          "sha256": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-20T03:50:48+08:00"
+      "updated_at": "2027-01-01T06:06:31+08:00"
     },
     {
       "id": "ps5-payloads-atlas:file-explorer.elf",
@@ -124731,7 +124731,7 @@
       "name": "ps5-hltb",
       "summary": "PS5 native home-screen HowLongToBeat Main Story completion times",
       "author": "",
-      "version": "v0.3.0",
+      "version": "v0.3.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/heydemoura/ps5-hltb",
@@ -124739,15 +124739,15 @@
         {
           "format": "elf",
           "filename": "hltb.elf",
-          "url": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.0/hltb.elf",
-          "sha256": "42130381e5e9c82c2a924bf8b819810f9cd10c750b65d778b20951ff1ae30264"
+          "url": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.1/hltb.elf",
+          "sha256": "3d5f09d8cb5fd0e5282398f4c2dc2c26f8203e5aebce62450ab1548b7c0c0252"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-30T09:40:43+08:00"
+      "updated_at": "2027-01-01T04:07:25+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-hltb.elf",
@@ -125218,30 +125218,30 @@
       "updated_at": "2026-12-31T20:22:22+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:questlamp-v1.00.elf",
+      "id": "ps5-payloads-atlas:questlamp_v0.3.4.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-questLamp",
       "summary": "A native PlayStation 5 game information and statistics overlay",
       "author": "",
-      "version": "questLamp-stable",
+      "version": "v0.3.4",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/rdx-sci01/ps5-questlamp",
       "downloads": [
         {
           "format": "elf",
-          "filename": "questlamp-v1.00.elf",
-          "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/questLamp-stable/questLamp-v1.00.elf",
-          "sha256": "1fde4bfe2cba7282cb29e911aa86b58d223d887635f04491b9237235b297ee48"
+          "filename": "questlamp_v0.3.4.elf",
+          "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.3.4/questlamp_v0.3.4.elf",
+          "sha256": "53641f8252d5afb511e5a78868b65a3505aa7f2f7311a9cbf6ab890e973d2dc9"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-31T21:25:43+08:00"
+      "updated_at": "2027-01-01T10:11:29+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-signal.elf",
@@ -125847,30 +125847,30 @@
       "updated_at": "2026-10-08T09:26:07+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-14.0.21.elf",
+      "id": "ps5-payloads-atlas:ps5upload-14.0.23.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v14.0.21",
+      "version": "v14.0.23",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-14.0.21.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
-          "sha256": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4"
+          "filename": "ps5upload-14.0.23.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/ps5upload-14.0.23.elf",
+          "sha256": "2cc487c0492fe9c7d3a7ec2a248316f24e576c56d82c7159fcd8e1c21bcf0fae"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-31T12:07:58+08:00"
+      "updated_at": "2027-01-01T10:50:35+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -198626,8 +198626,8 @@
           "format": "vpk",
           "filename": "VitaWoW.vpk",
           "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
-          "size": 25935582,
-          "md5": "ca806bd2f297a402cce2aa1b1d10ef5b"
+          "size": 26051410,
+          "md5": "ee6d72653abd48f8614495a063800e75"
         }
       ],
       "popularity": 0,
