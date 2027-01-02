@@ -186,30 +186,30 @@
       "updated_at": "2025-10-18"
     },
     {
-      "id": "ps5-payloads-atlas:bond-server-0.4.1.elf",
+      "id": "ps5-payloads-atlas:bond-server-0.5.0.elf",
       "platforms": [
         "ps5"
       ],
       "name": "007-First-Light-PS5",
       "summary": "007 First Light online on a jailbroken PS5, with the whole backend inside the payload. No PC needed.",
       "author": "",
-      "version": "v0.4.2",
+      "version": "v0.5.0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/theghostonline1/007-first-light-ps5",
       "downloads": [
         {
           "format": "elf",
-          "filename": "bond-server-0.4.1.elf",
-          "url": "https://github.com/theghostonline1/007-First-Light-PS5/releases/download/v0.4.2/bond-server-0.4.1.elf",
-          "sha256": "0bc2ba558cc7adfb2d0bd69e268c12125bacb3d2cfe9c7722e01d54da5eca60a"
+          "filename": "bond-server-0.5.0.elf",
+          "url": "https://github.com/theghostonline1/007-First-Light-PS5/releases/download/v0.5.0/bond-server-0.5.0.elf",
+          "sha256": "4e7de9e1f796dd1bdf45b7d845722e685519160a4678d0bd79a1b1b7678b2eb8"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-28T01:00:18+08:00"
+      "updated_at": "2027-01-02T12:44:01+08:00"
     },
     {
       "id": "vitadbtoo-psp:4457",
@@ -1803,7 +1803,7 @@
       "summary": "Turn your Nintendo 3DS into a wireless control deck for Windows and macOS.",
       "author": "Romuald",
       "version": "v1.1.0",
-      "license": "Other",
+      "license": "GPL 3.0 or later",
       "icon_url": "https://raw.githubusercontent.com/RomualdYT/3Decks/main/apps/console/packaging/icon.png",
       "release_url": "https://github.com/RomualdYT/3Decks/releases",
       "downloads": [
@@ -2025,22 +2025,22 @@
       "name": "3DS Achievements",
       "summary": "Unlock achievements on real 3DS hardware",
       "author": "LiamTrader",
-      "version": "v2.10.0",
-      "license": "GNU General Public License v3.0",
+      "version": "v2.10.1",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/LiamTrader43/3ds-Achievements/main/app/cia/icon.png",
       "release_url": "https://github.com/LiamTrader43/3ds-Achievements/releases",
       "downloads": [
         {
           "format": "zip",
           "filename": "3ds-achievements.zip",
-          "url": "https://github.com/LiamTrader43/3ds-Achievements/releases/download/v2.10.0/3ds-achievements.zip",
-          "size": 8806288
+          "url": "https://github.com/LiamTrader43/3ds-Achievements/releases/download/v2.10.1/3ds-achievements.zip",
+          "size": 8824551
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-31T03:58:55Z"
+      "updated_at": "2027-01-01T23:52:38Z"
     },
     {
       "id": "universal-db:mgeuddlyii/3ds-ai-agent-tool",
@@ -2051,7 +2051,7 @@
       "summary": "Chat client for New 3DS that talks to LLM providers directly (DeepSeek, Zhipu, Kimi, Qwen, Doubao). Voice input, on-console key management, .3gx plugin toggles. Beta.",
       "author": "mgeuddlyii",
       "version": "v0.99.11",
-      "license": "MIT License",
+      "license": "MIT",
       "icon_url": "https://raw.githubusercontent.com/mgeuddlyii/3ds-ai-agent-tool/main/icon.png",
       "release_url": "https://github.com/mgeuddlyii/3ds-ai-agent-tool/releases",
       "downloads": [
@@ -2200,7 +2200,7 @@
       "summary": "Record games, the HOME Menu and apps on your 3DS",
       "author": "Max Bolhar",
       "version": "v2.3.0",
-      "license": "MIT License",
+      "license": "MIT",
       "icon_url": "https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/icon.png",
       "release_url": "https://github.com/BolgarMaxym97/3ds-recorder/releases",
       "downloads": [
@@ -2312,7 +2312,7 @@
       "summary": "Українізатори ігор для Nintendo 3DS в одному застосунку.",
       "author": "Max Bolhar",
       "version": "v1.6.0",
-      "license": null,
+      "license": "All Rights Reserved",
       "icon_url": "https://raw.githubusercontent.com/BolgarMaxym97/3ds-ua-hub/main/assets/icon.png",
       "release_url": "https://github.com/BolgarMaxym97/3ds-ua-hub/releases",
       "downloads": [
@@ -2368,7 +2368,7 @@
       "summary": "Run full RISCV Linux on many game consoles",
       "author": "cmdada",
       "version": "5.3.3",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/cmdada/3DS-CLI/main/icon.png",
       "release_url": "https://github.com/cmdada/3DS-CLI/releases",
       "downloads": [
@@ -2455,7 +2455,7 @@
       "summary": "A fastfetch-style system info tool for the Nintendo 3DS",
       "author": "xPsycho999",
       "version": "v1.1.0",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/xPsycho999/3ds-fastfetch/main/icons/iconA_device.png",
       "release_url": "https://github.com/xPsycho999/3ds-fastfetch/releases",
       "downloads": [
@@ -2866,7 +2866,7 @@
       "summary": "Download files straight onto your Nintendo 3DS from a URL or QR code",
       "author": "Ankush Singh",
       "version": "v0.10.1",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/ankushKun/3dsDL/main/resources/icon-3dsdl.png",
       "release_url": "https://github.com/ankushKun/3dsDL/releases",
       "downloads": [
@@ -2959,7 +2959,7 @@
       "summary": "An ebook and manga reader for Nintendo 3DS",
       "author": "Rodrigo Iglesias",
       "version": "v4.2.2",
-      "license": "Other",
+      "license": "GPL 2.0 or later, AGPL 3.0 or later",
       "icon_url": "https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/icon-32x32.png",
       "release_url": "https://github.com/RigleGit/3dslibris/releases",
       "downloads": [
@@ -3095,7 +3095,7 @@
       "summary": "Native Spotify client for Nintendo 3DS",
       "author": "David Abejón",
       "version": "v1.5.0",
-      "license": "Apache License 2.0",
+      "license": "Apache 2.0",
       "icon_url": "https://raw.githubusercontent.com/davidabejon/3DSpotify/refs/heads/main/assets/icon.png",
       "release_url": "https://github.com/davidabejon/3DSpotify/releases",
       "downloads": [
@@ -4242,7 +4242,7 @@
       "summary": "Atari 5200DS - Emulator for the DSi and above based on Alekmaul's work",
       "author": "AlekMaul / wavemotion-dave",
       "version": "4.0",
-      "license": null,
+      "license": "Custom noncommercial",
       "icon_url": "https://db.universal-team.net/assets/images/icons/a5200ds.png",
       "release_url": "https://github.com/wavemotion-dave/A5200DS/releases",
       "downloads": [
@@ -8693,7 +8693,7 @@
       "summary": "a web scraper app for the new 3ds and new 2ds that allows you to stream anime directly on the console",
       "author": "affemitwaffe091",
       "version": "v0.4.0",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/affemitwaffe091/ani3ds/main/3ds/icon.png",
       "release_url": "https://github.com/affemitwaffe091/ani3ds/releases",
       "downloads": [
@@ -12791,7 +12791,7 @@
       "summary": "Aurorachat 3DS Client",
       "author": "googtendo",
       "version": "v7.4.1",
-      "license": null,
+      "license": "All Rights Reserved",
       "icon_url": "https://raw.githubusercontent.com/googtendo/aurorachat-3ds/main/meta/icon.png",
       "release_url": "https://github.com/googtendo/aurorachat-3ds/releases",
       "downloads": [
@@ -13907,7 +13907,7 @@
       "summary": "A fanmade Balatro clone for the 3DS",
       "author": "Gazpacho",
       "version": "v2.0.8-base",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/idkhan/Balatro3DS/refs/heads/main/resources/textures/1x/icon.png",
       "release_url": "https://github.com/idkhan/Balatro3DS/releases",
       "downloads": [
@@ -14397,7 +14397,7 @@
       "summary": "3DS Port of Banjo-Tooie made using rt64-3ds",
       "author": "oneup03",
       "version": "rolling",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/oneup03/Tooie3D/main/platform/3ds/icon.png",
       "release_url": "https://github.com/oneup03/Tooie3D/releases",
       "downloads": [
@@ -14428,7 +14428,7 @@
       "summary": "3DS Port of Banjo-Kazooie made using rt64-3ds",
       "author": "oneup03",
       "version": "rolling",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/oneup03/BanjoRecomp3D/main/platform/3ds/icon.png",
       "release_url": "https://github.com/oneup03/BanjoRecomp3D/releases",
       "downloads": [
@@ -21026,7 +21026,7 @@
       "summary": "Multi-system emulator for the Nintendo 3DS: PlayStation, Game Boy Advance, Game Boy / Color and NES",
       "author": "Tony",
       "version": "v0.9.6.1",
-      "license": "GNU General Public License v2.0",
+      "license": "GPL 2.0",
       "icon_url": "https://raw.githubusercontent.com/BreadChaser/BreadBox/v0.9.1/apps/breadbox/icon.png",
       "release_url": "https://github.com/BreadChaser/BreadBox/releases",
       "downloads": [
@@ -25312,7 +25312,7 @@
       "summary": "A DS/DSi homebrew application to backup and restore raw flash images to/from Slot-1 flashcarts",
       "author": "Tasken/Nimbo",
       "version": "v0.8.1-tinkatuff",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/tasken/Cart-Flasher/refs/heads/main/resources/icon.png",
       "release_url": "https://github.com/tasken/Cart-Flasher/releases",
       "downloads": [
@@ -27068,7 +27068,7 @@
       "summary": "Nintendo 3DS chatting app with Miis, images, voice and video calls.",
       "author": "jamesrhg",
       "version": "v1.0.5",
-      "license": null,
+      "license": "All Rights Reserved",
       "icon_url": "https://raw.githubusercontent.com/jamesrhg/chatnow/refs/heads/main/meta/icon.png",
       "release_url": "https://github.com/jamesrhg/chatnow/releases",
       "downloads": [
@@ -29057,7 +29057,7 @@
       "summary": "A GameMaker: Studio game runner that runs games like UNDERTALE and DELTARUNE",
       "author": "Project Sunshine",
       "version": "v1.09",
-      "license": "GNU Affero General Public License v3.0",
+      "license": "AGPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/Project-Sunshine-Native/cinnamon-runner/refs/heads/main/resources/3ds/meta/icon.png",
       "release_url": "https://github.com/Project-Sunshine-Native/cinnamon-runner/releases",
       "downloads": [
@@ -30123,7 +30123,7 @@
       "summary": "An Emulator for the DS/DSi with support for Colecovision, ADAM, MSX1, Sord-M5, Memotech MTX, Spectravision SVI, Hanimex Pencil II, Tatung Einstein, SG-1000/SC-3000, PV-1000, PV-2000 and the Creativision.",
       "author": "AlekMaul / wavemotion-dave",
       "version": "11.2",
-      "license": null,
+      "license": "Custom noncommercial",
       "icon_url": "https://db.universal-team.net/assets/images/icons/colecods.png",
       "release_url": "https://github.com/wavemotion-dave/ColecoDS/releases",
       "downloads": [
@@ -30747,7 +30747,7 @@
       "summary": "A Recompilation of Conker's Bad Fur Day for 3DS",
       "author": "Raihwy3",
       "version": "v0.3.2-r3",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/Raihwy3/Conker3DSRecomp/main/game/platform/3ds/icon-c-logo.png",
       "release_url": "https://github.com/Raihwy3/Conker3DSRecomp/releases",
       "downloads": [
@@ -39365,7 +39365,7 @@
       "summary": "Diablo build for modern operating systems",
       "author": "diasurgical",
       "version": "1.5.6",
-      "license": "Other",
+      "license": "Sustainable Use",
       "icon_url": "https://raw.githubusercontent.com/diasurgical/devilutionX/master/Packaging/ctr/icon.png",
       "release_url": "https://github.com/diasurgical/devilutionX/releases",
       "downloads": [
@@ -41332,7 +41332,7 @@
       "summary": "3DS Port of Donkey Kong 64 made using rt64-3ds",
       "author": "oneup03",
       "version": "rolling",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/oneup03/Donkey-Kong-64-3D/main/platform/3ds/icon.png",
       "release_url": "https://github.com/oneup03/Donkey-Kong-64-3D/releases",
       "downloads": [
@@ -41521,7 +41521,7 @@
       "summary": "Doom 64 port to the 3DS",
       "author": "Computer-Freak-2004",
       "version": "v1.1.1",
-      "license": "GNU General Public License v2.0",
+      "license": "GPL 2.0",
       "icon_url": "https://raw.githubusercontent.com/Computer-Freak-2004/doom64-3ds/refs/heads/main/assets/icon.png",
       "release_url": "https://github.com/Computer-Freak-2004/doom64-3ds/releases",
       "downloads": [
@@ -54080,7 +54080,7 @@
       "summary": "Flow Free clone for the Nintendo 3DS",
       "author": "xpxc",
       "version": "v1.1.0",
-      "license": "MIT License",
+      "license": "MIT",
       "icon_url": "https://raw.githubusercontent.com/xpxcd-14/flow3ds/main/resources/icon.png",
       "release_url": "https://github.com/xpxcd-14/flow3ds/releases",
       "downloads": [
@@ -55719,7 +55719,7 @@
       "summary": "",
       "author": "xPsycho999",
       "version": "v0.6.0",
-      "license": "GNU General Public License v2.0",
+      "license": "GPL 2.0",
       "icon_url": "https://raw.githubusercontent.com/xPsycho999/freeciv3ds/main/icons/icon.png",
       "release_url": "https://github.com/xPsycho999/freeciv3ds/releases",
       "downloads": [
@@ -56184,7 +56184,7 @@
       "summary": "Додає в друзі всіх учасників спільної бази кодів друзів (Pretendo).",
       "author": "Max Bolhar",
       "version": "v1.1.0",
-      "license": null,
+      "license": "All Rights Reserved",
       "icon_url": "https://raw.githubusercontent.com/BolgarMaxym97/friend-auto-add-tool-3ds/main/app/art/icon.png",
       "release_url": "https://github.com/BolgarMaxym97/friend-auto-add-tool-3ds/releases",
       "downloads": [
@@ -58878,7 +58878,7 @@
       "name": "garlic-savemgr",
       "summary": "A Local Save Manager for your PS5",
       "author": "",
-      "version": "v2.0.21",
+      "version": "v2.0.24",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/earthonion/garlic-savemgr",
@@ -58886,15 +58886,15 @@
         {
           "format": "elf",
           "filename": "garlic-savemgr.elf",
-          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.21/garlic-savemgr.elf",
-          "sha256": "4cb5cd6b8f186c99cd5f6bfbdacdd1b33d09d80e8ccdd199c3c565b3b295c41a"
+          "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.24/garlic-savemgr.elf",
+          "sha256": "6a181249d904797ace50d6dc28d01043637118f670309bdaf086242ef8c09b39"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2027-01-01T16:21:31+08:00"
+      "updated_at": "2027-01-02T09:14:46+08:00"
     },
     {
       "id": "ps5-payloads-atlas:garlic-worker-ps5.elf",
@@ -61897,7 +61897,7 @@
       "summary": "3DS Port of Mystical Ninja Starring Goemon made using rt64-3ds",
       "author": "oneup03",
       "version": "rolling",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/oneup03/Goemon64Recomp3D/dev/platform/3ds/icon.png",
       "release_url": "https://github.com/oneup03/Goemon64Recomp3D/releases",
       "downloads": [
@@ -74247,7 +74247,7 @@
       "summary": "Scientific calculator, interactive Desmos-style grapher, and numerical methods suite for Nintendo 3DS",
       "author": "Jaludex",
       "version": "v1.1.0",
-      "license": "MIT License",
+      "license": "MIT",
       "icon_url": "https://raw.githubusercontent.com/Jaludex/3ds-Jnumcalc/main/assets/icon.png",
       "release_url": "https://github.com/Jaludex/3ds-Jnumcalc/releases",
       "downloads": [
@@ -81344,7 +81344,7 @@
       "summary": "A mod menu inside Animal Crossing: New Leaf - Welcome amiibo (3DS)",
       "author": "RedShyGuy",
       "version": "v1.1.1",
-      "license": "PolyForm Noncommercial License 1.0.0",
+      "license": "PolyForm Noncommercial 1.0.0",
       "icon_url": "https://raw.githubusercontent.com/RedShyGuy/leaf-menu/refs/heads/main/images/no_text.png",
       "release_url": "https://github.com/RedShyGuy/leaf-menu/releases",
       "downloads": [
@@ -81773,7 +81773,7 @@
       "summary": "Legend of Doom, the GZDoom take on the first Zelda, for every 3DS and 2DS: GPU-drawn, stereoscopic 3D, NES-style bottom screen",
       "author": "tinaut1986",
       "version": "v0.4.0",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/tinaut1986/legend-of-doom-3ds/main/platform/3ds/assets/icon-48.png",
       "release_url": "https://github.com/tinaut1986/legend-of-doom-3ds/releases",
       "downloads": [
@@ -81893,7 +81893,7 @@
       "summary": "A portable version of LEGO Island (1997)",
       "author": "isledecomp",
       "version": "continuous",
-      "license": "GNU Lesser General Public License v3.0",
+      "license": "LGPL 3.0",
       "icon_url": "https://github.com/isledecomp/isle-portable/raw/master/packaging/3ds/icon.png",
       "release_url": "https://github.com/isledecomp/isle-portable/releases",
       "downloads": [
@@ -83309,7 +83309,7 @@
       "summary": "Fork of 3ds linux kernel with wifi support",
       "author": "Kris The Dog",
       "version": "v1.0.0",
-      "license": "GNU General Public License v2.0",
+      "license": "GPL 2.0",
       "icon_url": "https://db.universal-team.net/assets/images/icons/linux-with-wifi.png",
       "release_url": "https://github.com/KrisTheDog/3ds-linux-wifi/releases",
       "downloads": [
@@ -92217,7 +92217,7 @@
       "summary": "Meteo3DS - a polished bilingual (EN/DE) weather app for the Nintendo 3DS (Open-Meteo): live forecast, hourly/7-day, air quality & pollen, multi-city, citro2d UI",
       "author": "xPsycho999",
       "version": "v1.1.1",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/xPsycho999/Meteo3DS/main/icon.png",
       "release_url": "https://github.com/xPsycho999/Meteo3DS/releases",
       "downloads": [
@@ -92469,22 +92469,22 @@
       "name": "Metroid Zero Mission 3DS",
       "summary": "Native 3DS port of Metroid: Zero Mission from the decompilation: 60 fps, stereoscopic 3D, widescreen and a touch bottom screen",
       "author": "tinaut1986",
-      "version": "v0.9.2",
-      "license": "GNU General Public License v3.0",
+      "version": "v0.9.3",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/tinaut1986/mzm/main/platform/3ds/assets/icon-48.png",
       "release_url": "https://github.com/tinaut1986/mzm/releases",
       "downloads": [
         {
           "format": "cia",
-          "filename": "mzm-3ds-v0.9.2.cia",
-          "url": "https://github.com/tinaut1986/mzm/releases/download/v0.9.2/mzm-3ds-v0.9.2.cia",
-          "size": 3605440
+          "filename": "mzm-3ds-v0.9.3.cia",
+          "url": "https://github.com/tinaut1986/mzm/releases/download/v0.9.3/mzm-3ds-v0.9.3.cia",
+          "size": 3699648
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-23T23:18:08Z"
+      "updated_at": "2027-01-01T19:59:14Z"
     },
     {
       "id": "vitadbtoo-psp:2942",
@@ -94375,7 +94375,7 @@
       "summary": "Fork of zelda-tmc-3ds: dual-screen Minish Cap port at 60 fps on Old and New 3DS, with a wide view and stereoscopic 3D; installs as its own app",
       "author": "tinaut1986",
       "version": "v0.5.2",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/tinaut1986/zelda-tmc-3ds/main/platform/3ds/assets/icon-48.png",
       "release_url": "https://github.com/tinaut1986/zelda-tmc-3ds/releases",
       "downloads": [
@@ -99775,7 +99775,7 @@
       "summary": "Call of Duty: Zombies demake, powered by various Quake sourceports. https://docs.nzp.gay/",
       "author": "NZ:P Team & masterfeizz",
       "version": "nightly",
-      "license": null,
+      "license": "All Rights Reserved",
       "icon_url": "https://raw.githubusercontent.com/nzp-team/vril-engine/main/source/platform/ctr/art/icon.png",
       "release_url": "https://github.com/nzp-team/nzportable/releases",
       "downloads": [
@@ -102716,7 +102716,7 @@
       "name": "nexHEN",
       "summary": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
       "author": "",
-      "version": "v1.50",
+      "version": "v2.00",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/itsjokerzz/nexhen",
@@ -102724,15 +102724,15 @@
         {
           "format": "elf",
           "filename": "nexhen-ps5.elf",
-          "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
-          "sha256": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04"
+          "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v2.00/nexHEN-PS5.elf",
+          "sha256": "68c074a08ac87c850c8e875e790798c7efc0d2e5a5e39e26e298f558e4e0aa8e"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-25T08:31:52+08:00"
+      "updated_at": "2027-01-02T11:35:00+08:00"
     },
     {
       "id": "vitadbtoo-psp:2181",
@@ -104097,7 +104097,7 @@
       "summary": "Bandai WonderSwan (Color/Crystal) & Benesse PocketChallenge V2 emulator for the Nintendo DS(i)/3DS.",
       "author": "Fredrik Ahlström",
       "version": "v0.7.8",
-      "license": null,
+      "license": "All Rights Reserved",
       "icon_url": "https://db.universal-team.net/assets/images/icons/nitroswan.png",
       "release_url": "https://github.com/FluBBaOfWard/NitroSwan/releases",
       "downloads": [
@@ -105845,28 +105845,28 @@
       "name": "NSA",
       "summary": "Open source title manager for the Nintendo 3DS: install CIAs, manage titles and files, and send games to another 3DS. Based on FBI.",
       "author": "tinaut1986",
-      "version": "v1.1.18",
-      "license": "MIT License",
+      "version": "v1.1.19",
+      "license": "MIT",
       "icon_url": "https://raw.githubusercontent.com/tinaut1986/NSA/master/meta/icon_3ds.png",
       "release_url": "https://github.com/tinaut1986/NSA/releases",
       "downloads": [
         {
           "format": "3dsx",
-          "filename": "NSA-v1.1.18.3dsx",
-          "url": "https://github.com/tinaut1986/NSA/releases/download/v1.1.18/NSA-v1.1.18.3dsx",
-          "size": 5163624
+          "filename": "NSA-v1.1.19.3dsx",
+          "url": "https://github.com/tinaut1986/NSA/releases/download/v1.1.19/NSA-v1.1.19.3dsx",
+          "size": 5209204
         },
         {
           "format": "cia",
-          "filename": "NSA-v1.1.18.cia",
-          "url": "https://github.com/tinaut1986/NSA/releases/download/v1.1.18/NSA-v1.1.18.cia",
-          "size": 3998656
+          "filename": "NSA-v1.1.19.cia",
+          "url": "https://github.com/tinaut1986/NSA/releases/download/v1.1.19/NSA-v1.1.19.cia",
+          "size": 4019136
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-31T18:25:48Z"
+      "updated_at": "2027-01-02T00:10:42Z"
     },
     {
       "id": "vitadbtoo-vita:5675",
@@ -106036,7 +106036,7 @@
       "summary": "NTR Launcher - Bring back classic DS boot animation + boot older flashcarts! ",
       "author": "Apache Thunder",
       "version": "3.3",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://db.universal-team.net/assets/images/icons/ntr-launcher.png",
       "release_url": "https://github.com/ApacheThunder/NTR_Launcher/releases",
       "downloads": [
@@ -109907,30 +109907,30 @@
       "updated_at": "2018-05-24"
     },
     {
-      "id": "ps5-payloads-atlas:openleonidamenu-v0.8.1-f03d22a82.elf",
+      "id": "ps5-payloads-atlas:openleonidamenu-v0.8.3-08654e2.elf",
       "platforms": [
         "ps5"
       ],
       "name": "OpenLeonidaMenu",
       "summary": "",
       "author": "",
-      "version": "v0.8.1-menu",
+      "version": "v0.8.3-menu",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/jamesst20/openleonidamenu",
       "downloads": [
         {
           "format": "elf",
-          "filename": "openleonidamenu-v0.8.1-f03d22a82.elf",
-          "url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.1-menu/OpenLeonidaMenu-v0.8.1-f03d22a82.elf",
-          "sha256": "8162cce0c0c7d6e8f9bb1ab5b58c80441ddc3098c2b109f1feacadf328d121b1"
+          "filename": "openleonidamenu-v0.8.3-08654e2.elf",
+          "url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.3-menu/OpenLeonidaMenu-v0.8.3-08654e2.elf",
+          "sha256": "15c590a9d68d272b67d9a3426bdfc4d0360528b38923fbab776f63fdf2f26e8e"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2027-01-01T02:36:25+08:00"
+      "updated_at": "2027-01-02T07:02:30+08:00"
     },
     {
       "id": "vitadbtoo-vita:5231",
@@ -116416,22 +116416,22 @@
       "name": "PictoRelay",
       "summary": "Real online PictoChat between DS, 3DS, PC and Mobile",
       "author": "HollowOwl",
-      "version": "v1.7.13",
-      "license": null,
+      "version": "v1.7.14",
+      "license": "All Rights Reserved",
       "icon_url": "https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png",
       "release_url": "https://github.com/ShinMikite/PictoRelay-3DS/releases",
       "downloads": [
         {
           "format": "cia",
           "filename": "PictoRelay.cia",
-          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.13/PictoRelay.cia",
-          "size": 14291904
+          "url": "https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.14/PictoRelay.cia",
+          "size": 14312384
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2026-12-31T02:39:02Z"
+      "updated_at": "2027-01-01T21:22:25Z"
     },
     {
       "id": "vitadbtoo-vita:1429",
@@ -124435,60 +124435,6 @@
       "updated_at": "2011-02-06"
     },
     {
-      "id": "ps4-store:806548872",
-      "platforms": [
-        "ps4"
-      ],
-      "name": "PS4 Homebrew Store — homebrew.elf",
-      "summary": "* Overhaul Modern Approach\r\n\r\n* Fixed Crashes, Bypass CDN update, Stable 60 fps base PS4\r\n\r\n* Re-enable the CDN self-update, add release signing script\r\n\r\nStore-Loader again always runs the CDN's /update/homebrew.elf after the\r\nrevocation and RSA checks; the pkg's own elf no longer bypasses them.\r\nOffline start reuses only the last Store.self that passed those checks.\r\n\r\ntools/sign-elf.py signs homebrew.elf with the mbedtls key in keys/ and\r\nwrites homebrew.elf.sig and remote.md5, checking against the shipped\r\nrsa.pub. keys/, release/ and the signing outputs are git-ignored.\r\n\r\n* Grid view, music, settings, extra sources and offline loader\r\n\r\nStore UI\r\n- Grid view next to the carousel (touchpad switches, choice is kept)\r\n- Generative lo-fi background music (R3 toggles); libSceAudioOut is\r\n  loaded at runtime so a missing library can't stop the Store starting\r\n- Settings screen on Options: music, layout, sources, version, exit\r\n- Extra store sources: PKG-Zone style hosts (store.db) and FPKGi lists\r\n  (GAMES.json etc.), merged into one catalog, added with the system\r\n  keyboard; the catalog reloads when the source list changes\r\n- Primary fonts linked into homebrew.elf, since the CDN update replaces\r\n  only the elf and older pkgs lack them\r\n- Cover budget raised to 32 for the grid\r\n\r\nLoader\r\n- Offline mode at every CDN step: last verified Store.self, or the\r\n  pkg's own build on a first launch without a connection\r\n- make SKIP_UPDATE=1 builds a test loader that runs the pkg's elf",
-      "author": "LightningMods",
-      "version": "4.7",
-      "license": null,
-      "icon_url": null,
-      "release_url": "https://github.com/LightningMods/PS4-Store/releases/tag/4.7",
-      "downloads": [
-        {
-          "format": "elf",
-          "filename": "homebrew.elf",
-          "url": "https://github.com/LightningMods/PS4-Store/releases/download/4.7/homebrew.elf",
-          "size": 4312016,
-          "sha256": "e07aec036e6a41c3f0ff78488373bd9913448d706fb410cc9de76295742ffccf"
-        }
-      ],
-      "popularity": 7825,
-      "source": "PS4 Homebrew Store",
-      "source_url": "https://github.com/LightningMods/PS4-Store",
-      "license_url": null,
-      "updated_at": "2026-11-29T00:46:15Z"
-    },
-    {
-      "id": "ps4-hen:893637776",
-      "platforms": [
-        "ps4"
-      ],
-      "name": "PS4HEN — hen.bin",
-      "summary": "**Full Changelog**: https://github.com/Scene-Collective/ps4-hen/compare/pre-release-main-189...pre-release-main-190",
-      "author": "Scene-Collective",
-      "version": "pre-release-main-190",
-      "license": null,
-      "icon_url": null,
-      "release_url": "https://github.com/Scene-Collective/ps4-hen/releases/tag/pre-release-main-190",
-      "downloads": [
-        {
-          "format": "bin",
-          "filename": "hen.bin",
-          "url": "https://github.com/Scene-Collective/ps4-hen/releases/download/pre-release-main-190/hen.bin",
-          "size": 502656,
-          "sha256": "32f97d7ae665975a082a683dc97a9ed2aeb95241d1a18a90eaca19953cb6bceb"
-        }
-      ],
-      "popularity": 498,
-      "source": "PS4HEN",
-      "source_url": "https://github.com/Scene-Collective/ps4-hen",
-      "license_url": null,
-      "updated_at": "2026-12-17T02:43:44Z"
-    },
-    {
       "id": "vitadbtoo-vita:560",
       "platforms": [
         "psvita"
@@ -125040,6 +124986,32 @@
       "updated_at": "2026-12-26T05:30:20+08:00"
     },
     {
+      "id": "ps5-payloads-atlas:resident-fullscreen-v0.1.4.elf",
+      "platforms": [
+        "ps5"
+      ],
+      "name": "ps5-fullscreen-enabler",
+      "summary": "Make PS5 web browser opens in fullscreen mode.",
+      "author": "",
+      "version": "v0.1.4",
+      "license": null,
+      "icon_url": null,
+      "release_url": "https://github.com/rdx-sci01/ps5-fullscreen-enabler",
+      "downloads": [
+        {
+          "format": "elf",
+          "filename": "resident-fullscreen-v0.1.4.elf",
+          "url": "https://github.com/RDX-Sci01/ps5-fullscreen-enabler/releases/download/v0.1.4/resident-fullscreen-v0.1.4.elf",
+          "sha256": "cc910f379a29226d7eb97247bc2625d4feca6972f9cc4b9e4c392e8fe5bc3858"
+        }
+      ],
+      "source": "PS5 Payloads Atlas",
+      "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
+      "license_url": null,
+      "popularity": null,
+      "updated_at": "2027-01-02T12:00:10+08:00"
+    },
+    {
       "id": "ps5-payloads-atlas:game-compressor.elf",
       "platforms": [
         "ps5"
@@ -125196,30 +125168,30 @@
       "updated_at": "2026-12-06T07:34:48+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5-home-v0.2.0.elf",
+      "id": "ps5-payloads-atlas:ps5-home-v0.2.1.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5-home",
       "summary": "Automatically finds the web pages running on a jailbroken PS5 and lists them in one page, with icons and favorites, on your phone, PC or the console.",
       "author": "",
-      "version": "v0.2.0",
+      "version": "v0.2.1",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/eduruiz/ps5-home",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5-home-v0.2.0.elf",
-          "url": "https://github.com/Eduruiz/ps5-home/releases/download/v0.2.0/ps5-home-v0.2.0.elf",
-          "sha256": "bcfbd471ddb7100462e3eaee7b7cb96106c4347449260da1eb9bd26480f5ae12"
+          "filename": "ps5-home-v0.2.1.elf",
+          "url": "https://github.com/Eduruiz/ps5-home/releases/download/v0.2.1/ps5-home-v0.2.1.elf",
+          "sha256": "6279eadeb35aa2f0aca25bfd4e34237b1cf197777df0a76ec95d7f8090f73efa"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-18T08:31:16+08:00"
+      "updated_at": "2027-01-02T13:01:07+08:00"
     },
     {
       "id": "ps5-payloads-atlas:ps5-home-recorder.elf",
@@ -126449,30 +126421,30 @@
       "updated_at": "2026-10-08T09:26:07+08:00"
     },
     {
-      "id": "ps5-payloads-atlas:ps5upload-14.0.25.elf",
+      "id": "ps5-payloads-atlas:ps5upload-14.0.26.elf",
       "platforms": [
         "ps5"
       ],
       "name": "ps5upload",
       "summary": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
       "author": "",
-      "version": "v14.0.25",
+      "version": "v14.0.26",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/phantomptr/ps5upload",
       "downloads": [
         {
           "format": "elf",
-          "filename": "ps5upload-14.0.25.elf",
-          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/ps5upload-14.0.25.elf",
-          "sha256": "a44529c230d455c837d1d706c5f3f2ea48ad5a2265906343bb185c9c41b9ec78"
+          "filename": "ps5upload-14.0.26.elf",
+          "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.26/ps5upload-14.0.26.elf",
+          "sha256": "95654582521f1f68fe9ef1c757a7dae646bc9e15a91a1b37b04900908c9d5e39"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2027-01-01T22:29:35+08:00"
+      "updated_at": "2027-01-02T05:54:47+08:00"
     },
     {
       "id": "vitadbtoo-psp:3637",
@@ -140871,7 +140843,7 @@
       "name": "psstats",
       "summary": "PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation App themed PWA.",
       "author": "",
-      "version": "v0.3.4",
+      "version": "v0.3.5",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/chongchonghaoman/psstats",
@@ -140879,15 +140851,15 @@
         {
           "format": "elf",
           "filename": "psstats-connect.elf",
-          "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.4/psstats-connect.elf",
-          "sha256": "7cf59143a686e2ff1670615930d8c8b4463aafbdc931b60b25c3c7a4f71c1a55"
+          "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.5/psstats-connect.elf",
+          "sha256": "ad3cb887f51de2b8f15f3771a3440de24337aaeb878c1908fd965a79a61cb8da"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-31T02:13:29+08:00"
+      "updated_at": "2027-01-02T11:49:22+08:00"
     },
     {
       "id": "vitadbtoo-psp:4796",
@@ -152360,7 +152332,7 @@
       "summary": "A Sega 8bit systems emulator for Nintendo DS(i)/3DS",
       "author": "Fredrik Ahlström",
       "version": "v1.1.9",
-      "license": null,
+      "license": "All Rights Reserved",
       "icon_url": "https://db.universal-team.net/assets/images/icons/s8ds.png",
       "release_url": "https://github.com/FluBBaOfWard/S8DS/releases",
       "downloads": [
@@ -153687,10 +153659,10 @@
         "utilities"
       ],
       "description": "WiiU/vWii Save + Mii Manager\n\nOriginal by Ryuzaki-MrL - Mod by GabyPCGeek - WUT Port by DaThinkingChair - /ProcessMod + /SaveMyMiis by w3irDv\n\nThis homebrew allows you to back up your Wii U/vWii games savedata and your Miis to the SD card, and restore them later.\n\n/ProcessMod expands the capabilities of the original SaveMii:\n- allows you to manage titles in bulk. Multiple titles can be saved, restored, and deleted at once using batch functions.\n- allows you to easily move save data between Wii U profiles, simplifying the setup of Pretendo network.\n- allows you to backup & restore Wii U/vWii Mii databases, and import/export/transform Miis\n- copy saves from NAND-USB if title is installed to both, and export/import Loadiine savedata",
-      "added_at": "2026-11-01",
+      "added_at": "2027-01-01",
       "summary": "WiiU/vWii Save + Mii Manager",
       "author": "Ryuzaki-MrL (w3irDv mod)",
-      "version": "1.9.0",
+      "version": "1.9.1",
       "license": "GPLv3",
       "icon_url": null,
       "release_url": "https://github.com/w3irDv/savemii",
@@ -153699,8 +153671,8 @@
           "format": "hbas",
           "filename": "SaveMiiProcessMod.hbas",
           "url": "https://wiiu.cdn.fortheusers.org/packages/SaveMiiProcessMod/manifest.install",
-          "size": 3630,
-          "sha256": "4845a382e65ec1c0c94eb6f6804595a61ff92293e03c0ec58412d9121a35162f"
+          "size": 3888,
+          "sha256": "e19112586e5e819e343bd8cfb63fe7c99d1bb827ba5740b1f15f614c7367c163"
         }
       ],
       "popularity": 0,
@@ -153708,7 +153680,7 @@
       "source": "Homebrew App Store",
       "source_url": "https://hb-app.store/wiiu",
       "license_url": null,
-      "updated_at": "2026-11-08"
+      "updated_at": "2027-01-02"
     },
     {
       "id": "hbas-wiiu:SaveMiiModWUTPort",
@@ -154254,7 +154226,7 @@
       "summary": "Play Scratch games on your 3DS!",
       "author": "NateXS",
       "version": "2.0-alpha.1",
-      "license": "GNU Lesser General Public License v3.0",
+      "license": "LGPL 3.0",
       "icon_url": "https://github.com/ScratchEverywhere/ScratchEverywhere/raw/refs/heads/main/gfx/icon.png",
       "release_url": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases",
       "downloads": [
@@ -161292,7 +161264,7 @@
       "summary": "Native 3DS port of Super Mario World",
       "author": "VibeMonkey999",
       "version": "v1.2.1",
-      "license": "Other",
+      "license": "MIT",
       "icon_url": "https://raw.githubusercontent.com/VibeMonkey999/smw3ds/main/docs/images/icon.png",
       "release_url": "https://github.com/VibeMonkey999/smw3ds/releases",
       "downloads": [
@@ -163638,7 +163610,7 @@
       "summary": "Sonic Adventure (Dreamcast) recompilation project for the New 3DS",
       "author": "EthanB100",
       "version": "v0.5.2",
-      "license": "GNU General Public License v2.0",
+      "license": "GPL 2.0",
       "icon_url": "https://raw.githubusercontent.com/EthanB100/universal-db-images/main/icon%2048x48.png",
       "release_url": "https://github.com/EthanB100/SARecomp3DS/releases",
       "downloads": [
@@ -164005,7 +163977,7 @@
       "summary": "Sonic Mania port drawn by the 3DS GPU, aimed at running well on Old 3DS and 2DS as well as New 3DS",
       "author": "tinaut1986",
       "version": "v0.5.21",
-      "license": "Other",
+      "license": "RSDKv5 decompilation v2.1, noncommercial",
       "icon_url": "https://raw.githubusercontent.com/tinaut1986/RSDKv5-Decompilation/main/3ds/48x48.png",
       "release_url": "https://github.com/tinaut1986/RSDKv5-Decompilation/releases",
       "downloads": [
@@ -167940,7 +167912,7 @@
       "summary": "Native Nintendo 3DS port of Paper Mario (N64), built from the decompilation. Bring your own ROM.",
       "author": "SecondaryLifer",
       "version": "v1.4.1",
-      "license": null,
+      "license": "All Rights Reserved",
       "icon_url": "https://raw.githubusercontent.com/SecondaryLifer/StarHaven/main/port/3ds/cia/icon.png",
       "release_url": "https://github.com/SecondaryLifer/StarHaven/releases",
       "downloads": [
@@ -168779,7 +168751,7 @@
       "summary": "Atari 2600 emulator for DS (original code by AlekMaul). This is the PHOENIX EDITION which brings greater speed, compatibility and accuracy to the emulation on the DSi. New features such as instruction manuals and high score support included!",
       "author": "AlekMaul / wavemotion-dave",
       "version": "8.6",
-      "license": "GNU General Public License v2.0",
+      "license": "GPL 2.0",
       "icon_url": "https://db.universal-team.net/assets/images/icons/stellads.png",
       "release_url": "https://github.com/wavemotion-dave/StellaDS/releases",
       "downloads": [
@@ -171206,7 +171178,7 @@
       "summary": "Native 3DS port of Super Metroid: 60 fps, stereoscopic 3D and widescreen",
       "author": "tinaut1986",
       "version": "v1.0.14",
-      "license": "MIT License",
+      "license": "MIT",
       "icon_url": "https://raw.githubusercontent.com/tinaut1986/sm-3ds/main/resources/icon.png",
       "release_url": "https://github.com/tinaut1986/sm-3ds/releases",
       "downloads": [
@@ -174402,7 +174374,7 @@
       "summary": "Turn your Nintendo 3DS into a secondary PC hardware monitor, macro pad, and virtual gamepad controller.",
       "author": "Just-a-Spider",
       "version": "v0.4.0",
-      "license": "MIT License",
+      "license": "MIT",
       "icon_url": "https://raw.githubusercontent.com/Just-a-Spider/SysMon/refs/heads/main/sysmon-3ds/icon.png",
       "release_url": "https://github.com/Just-a-Spider/SysMon/releases",
       "downloads": [
@@ -177716,7 +177688,7 @@
       "summary": "Port of Touhou 6 for the 3DS with additional features. You will need to convert your original game files.",
       "author": "ItsPoofy",
       "version": "v1.4.0",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/ItsPoofy/th06-3ds/main/assets/icon.png",
       "release_url": "https://github.com/ItsPoofy/th06-3ds/releases",
       "downloads": [
@@ -177753,7 +177725,7 @@
       "summary": "A port of GensokyouClub's 東方紅魔郷　～ the Embodiment of Scarlet Devil (1.02h) (Touhou 6) decompilation to the Nintendo 3ds using Citro3d",
       "author": "Faveing2",
       "version": "v1.4.0",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/Faveing2/th06-3ds-native/main/icon.png",
       "release_url": "https://github.com/Faveing2/th06-3ds-native/releases",
       "downloads": [
@@ -180487,7 +180459,7 @@
       "summary": "A theme manager written from scratch for the Nintendo 3DS",
       "author": "Themezer",
       "version": "v1.4.1",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/ThemezerNX/Themezer-3DS/master/meta/icon.png",
       "release_url": "https://github.com/ThemezerNX/Themezer-3DS/releases",
       "downloads": [
@@ -180518,7 +180490,7 @@
       "summary": "Themora - theme downloader for 3DS: themes, splashes and badges from Themezer and Theme Plaza, for Anemone3DS",
       "author": "ronokopl",
       "version": "v2.5.1",
-      "license": null,
+      "license": "All Rights Reserved",
       "icon_url": "https://raw.githubusercontent.com/ronokopl/Themora-3DS/main/assets/icon.png",
       "release_url": "https://github.com/ronokopl/Themora-3DS/releases",
       "downloads": [
@@ -180642,7 +180614,7 @@
       "summary": "The full port of the SMBX engine from VB6 into C++ and SDL2, FreeImage and MixerX",
       "author": "TheXTech Developers",
       "version": "v1.7.4.3",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/TheXTech/TheXTech/main/resources/icon/thextech_48.png",
       "release_url": "https://github.com/TheXTech/TheXTech/releases",
       "downloads": [
@@ -182296,7 +182268,7 @@
       "summary": "TJAPlayer for 3DS - Music game of the TJA file.",
       "author": "TogeToge & MarioGames",
       "version": "v2.4.5C",
-      "license": null,
+      "license": "All Rights Reserved",
       "icon_url": "https://raw.githubusercontent.com/LuMariGames/TJAP_3DS/main/resource/icon.png",
       "release_url": "https://github.com/LuMariGames/TJAP_3DS/releases",
       "downloads": [
@@ -182946,7 +182918,7 @@
       "summary": "",
       "author": "Kiyoshi",
       "version": "v1.2.4",
-      "license": "MIT License",
+      "license": "MIT",
       "icon_url": "https://raw.githubusercontent.com/kiyoshithekidd/TomodachiLife_3DS_SaveEditior/main/icon.png",
       "release_url": "https://github.com/kiyoshithekidd/TomodachiLife_3DS_SaveEditior/releases",
       "downloads": [
@@ -183290,7 +183262,7 @@
       "summary": " topos — True SBS 3D (and normal 2D) Video Player for 3DS | RGB888, MVD Hardware Decode, Smooth & Clean ",
       "author": "mockmodular",
       "version": "0.12.3.6",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/mockmodular/topos_3ds-video-player/main/resource/icon.png",
       "release_url": "https://github.com/mockmodular/topos_3ds-video-player/releases",
       "downloads": [
@@ -183565,7 +183537,7 @@
       "summary": "Night racing roguelike on Japanese mountain roads.",
       "author": "noeljustin",
       "version": "v0.1.75",
-      "license": "Other",
+      "license": "All Rights Reserved",
       "icon_url": "https://raw.githubusercontent.com/njlent/tougelike-3ds-pub/main/assets/icon.png",
       "release_url": "https://github.com/njlent/tougelike-3ds-pub/releases",
       "downloads": [
@@ -185523,7 +185495,7 @@
       "summary": "An unofficial New 3DS port of The SpongeBob SquarePants Movie Videogame, built on its matching decompilation. Bring your own game files.",
       "author": "aidp2",
       "version": "v0.9.10",
-      "license": "Creative Commons Zero v1.0 Universal",
+      "license": "CC0 1.0",
       "icon_url": "https://raw.githubusercontent.com/aidp2/tssm-ports/3ds/dist/3ds/cia_icon.png",
       "release_url": "https://github.com/aidp2/tssm-ports/releases",
       "downloads": [
@@ -186285,7 +186257,7 @@
       "summary": "A fork of the Scratch Version of Nate Pong, built on the Scratch Everywhere! runtime. Based on Tux,the mascot for Linux,and Konqi,the mascot for KDE.",
       "author": "effL",
       "version": "v1.4",
-      "license": "Main App: GNU Lesser General Public License v3.0 / MIT License / Fonts: CC BY-SA 3.0 / SIL Open Font License ",
+      "license": "LGPL 3.0, MIT, CC BY-SA 3.0, OFL",
       "icon_url": "https://raw.githubusercontent.com/git-effl/Tux-Paddle/refs/heads/master/gfx/icon.png",
       "release_url": "https://github.com/git-effl/Tux-Paddle/releases",
       "downloads": [
@@ -190846,7 +190818,7 @@
       "summary": "An Animal Crossing New Leaf Modding Menu Overlay to use while playing the game.",
       "author": "RedShyGuy",
       "version": "v3.4.2",
-      "license": "Other",
+      "license": "PolyForm Noncommercial 1.0.0",
       "icon_url": "https://avatars.githubusercontent.com/u/43783060?v=4&size=128",
       "release_url": "https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/releases",
       "downloads": [
@@ -192072,28 +192044,28 @@
       "name": "vibe-machine",
       "summary": "Vibe Machine: a loud 90s pocket synth & groovebox for the Nintendo 3DS (homebrew), powered by AMY",
       "author": "Ronald Noble",
-      "version": "v0.6.1",
-      "license": "MIT License",
+      "version": "v0.7.0",
+      "license": "MIT",
       "icon_url": "https://raw.githubusercontent.com/noble1911/vibe-machine/main/cia/icon.png",
       "release_url": "https://github.com/noble1911/vibe-machine/releases",
       "downloads": [
         {
           "format": "3dsx",
           "filename": "vibe-machine.3dsx",
-          "url": "https://github.com/noble1911/vibe-machine/releases/download/v0.6.1/vibe-machine.3dsx",
-          "size": 5427080
+          "url": "https://github.com/noble1911/vibe-machine/releases/download/v0.7.0/vibe-machine.3dsx",
+          "size": 6240932
         },
         {
           "format": "cia",
           "filename": "vibe-machine.cia",
-          "url": "https://github.com/noble1911/vibe-machine/releases/download/v0.6.1/vibe-machine.cia",
-          "size": 5444544
+          "url": "https://github.com/noble1911/vibe-machine/releases/download/v0.7.0/vibe-machine.cia",
+          "size": 5960640
         }
       ],
       "source": "Universal-DB",
       "source_url": "https://db.universal-team.net/",
       "license_url": null,
-      "updated_at": "2027-01-01T15:51:31Z"
+      "updated_at": "2027-01-01T20:37:05Z"
     },
     {
       "id": "vitadbtoo-psp:3996",
@@ -199383,8 +199355,8 @@
           "format": "vpk",
           "filename": "VitaWoW.vpk",
           "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
-          "size": 26237803,
-          "md5": "af3b657ab16cac410266e7cbe5d31a1a"
+          "size": 26200589,
+          "md5": "5f6b6940327bd4089d6d3ba94d838cc1"
         }
       ],
       "popularity": 0,
@@ -200213,7 +200185,7 @@
       "summary": "Visual novel player for Nintendo 3DS: plays VNDS novels from DS, PS Vita (incl. Higurashi) and Android ports, with stereoscopic 3D.",
       "author": "Pedro8b",
       "version": "v1.1.0",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/Pedro8b/VN3DS/main/icon.png",
       "release_url": "https://github.com/Pedro8b/VN3DS/releases",
       "downloads": [
@@ -202091,7 +202063,7 @@
       "summary": "Use your Nintendo 3DS as a wireless controller for Android, Windows, and Linux devices over a local Wi-Fi connection.",
       "author": "Soka575-wawa",
       "version": "1.3",
-      "license": "GNU General Public License v3.0",
+      "license": "GPL 3.0",
       "icon_url": "https://raw.githubusercontent.com/soka575-wawa/WAWIctrl/main/WAWIctrl-source/3ds/assets/icon.png",
       "release_url": "https://github.com/soka575-wawa/WAWIctrl/releases",
       "downloads": [
@@ -202472,30 +202444,30 @@
       "updated_at": "2026-11-11"
     },
     {
-      "id": "ps5-payloads-atlas:wfm-7zip-helper-v26.06-1.elf",
+      "id": "ps5-payloads-atlas:wfm-7zip-helper-v26.07-0.elf",
       "platforms": [
         "ps5"
       ],
       "name": "wfm-7zip-helper",
       "summary": "A separate extraction helper based on 7zip for PS5 Web File Manager.",
       "author": "",
-      "version": "v26.06-1",
+      "version": "v26.07-0",
       "license": null,
       "icon_url": null,
       "release_url": "https://github.com/owendswang/wfm-7zip-helper",
       "downloads": [
         {
           "format": "elf",
-          "filename": "wfm-7zip-helper-v26.06-1.elf",
-          "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.06-1/wfm-7zip-helper-v26.06-1.elf",
-          "sha256": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e"
+          "filename": "wfm-7zip-helper-v26.07-0.elf",
+          "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.07-0/wfm-7zip-helper-v26.07-0.elf",
+          "sha256": "a67e978de362eac5f0b368fe86c8bfe9c8c60c06c6af573791d21992723137f8"
         }
       ],
       "source": "PS5 Payloads Atlas",
       "source_url": "https://github.com/lucaszhongsj/ps5-payloads-atlas",
       "license_url": null,
       "popularity": null,
-      "updated_at": "2026-12-23T01:38:27+08:00"
+      "updated_at": "2027-01-02T12:57:10+08:00"
     },
     {
       "id": "vitadbtoo-psp:2587",
@@ -202570,7 +202542,7 @@
       "summary": "A native WhatsApp client for the Nintendo 3DS. Less smartphone time, without losing touch.",
       "author": "KaykCaputo",
       "version": "v0.3.0",
-      "license": "Mozilla Public License 2.0",
+      "license": "MPL 2.0",
       "icon_url": "https://raw.githubusercontent.com/KaykCaputo/Whats3DS/master/assets/icon.png",
       "release_url": "https://github.com/KaykCaputo/Whats3DS/releases",
       "downloads": [
@@ -213192,5 +213164,18 @@
       "homepage": "https://github.com/Scene-Collective/ps4-hen"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "ps4-goldhen",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "source": "ps4-store",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "source": "ps4-hen",
+      "error": "HTTP Error 403: rate limit exceeded"
+    }
+  ]
 }
